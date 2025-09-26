@@ -1,0 +1,111 @@
+W0      @SCRATCH
+W0L     _RETURN_
+W0      @delay_ms1.P1
+W0 -W1  @READ_ROM_MEMORY.P2
+W0      @delay_us1.P3
+W0 -W1  @DIV3232B.P4
+W1      @SCRATCH
+W1      @READ_PACKED_MEMORY.P1
+W1      @WRITE_PACKED_MEMORY.P2
+W2      @READ_ROM_MEMORY.P1
+W2      @WRITE_PACKED_MEMORY.P2
+W2      @READ_PACKED_MEMORY.P3
+W2 -W3  @DIV3232B.P4
+W3      @READ_PACKED_MEMORY.P1
+W3      @WRITE_PACKED_MEMORY.P2
+W3      @READ_ROM_MEMORY.P3
+800-801 rs232_errors
+802-803 pfbus_tick
+804     pfbus_rx_count
+805     pfbus_rx_target
+806     pfbus_tx_count
+807     pfbus_group
+808-847 pfbus_rx_buff
+848-887 pfbus_tx_buff
+888     telegramm_type
+889     dsap_value
+88A     ssap_value
+88B     process_data
+88C     function_code
+88D     destination_add
+88E     source_add
+88F     slave_addr
+890     check_sum
+891     pdu_size
+892-8A1 pfbus_write_register
+8A2-8B1 pfbus_read_register
+8B2     pfbus_input_size
+8B3     pfbus_output_size
+8B4-8B5 systick_500ms
+8B6-8B7 systick_1000ms
+8B8     rx_char
+8BA     PROFIBUS_CyclicData.destination_add
+8BA     PROFIBUS_SetNumberInput.destination_add
+8BB     PROFIBUS_CyclicData.i
+8BB     PROFIBUS_SetNumberInput.number_input
+8BC     PROFIBUS_SetNumberInput.number_output
+8BC-8BD PROFIBUS_CyclicData.pin
+8BE-8BF PROFIBUS_CyclicData.pOut
+8C0     PROFIBUS_CyclicData.i
+8CA-8CB pfbus_transmitData.pData
+8CC     pfbus_transmitData.length
+8CD     pfbus_transmitData.i
+8CE-8CF pfbus_check_sum.data
+8D0     pfbus_check_sum.length
+8D1     pfbus_check_sum.csum
+8DC     PROFIBUS_GetRxData.data
+4780-47FF Stack
+
+ROM Allocation:
+000200  PROFIBUS_TickHandler
+000208  timer3_isr
+000230  @GETCH_BIU_1
+00023E  PROFIBUS_GetRxData
+00025C  rda_isr
+00028A  PROFIBUS_Init
+0002CA  PROFIBUS_SetNumberInput
+0002D4  pfbus_check_sum
+0002F4  pfbus_transmitData
+00033E  PROFIBUS_CyclicData
+00042E  @cinit1
+00042E  MAIN
+00046E  @cinit2
+
+Project Directory:
+    C:\Users\ngocm\Dropbox\Dspic_Conveyor\2.Firmware\2.MainKit\10.Profibus\
+
+Project Files:
+    main.c                                                  [30-Apr-21 13:20  CRC=9E282ABA]
+    main.h                                                  [28-Apr-21 20:52  CRC=1C5A6858]
+    ..\..\..\..\..\..\..\Program Files (x86)\PICC\Devices\33FJ128MC706.h [18-Apr-14 16:58  CRC=8B35BDC2]
+    ..\..\..\..\..\..\..\Program Files (x86)\PICC\Drivers\stdint.h [30-Dec-08 09:01  CRC=9F7F640F]
+    profibus_master.c                                       [30-Apr-21 13:20  CRC=54315F6A]
+    ..\..\..\..\..\..\..\Program Files (x86)\PICC\Drivers\stdbool.h [21-May-12 10:29  CRC=815AEDE8]
+    profibus_master.h                                       [21-Mar-21 14:00  CRC=49F7F576]
+    profibus_comm.h                                         [21-Mar-21 15:00  CRC=BE7E8E77]
+
+Source signature=81B91499
+
+Units:
+    main (main)
+
+Compiler Settings:
+    Processor:      DSPIC33FJ128MC706
+    Pointer Size:   16
+    ADC Range:      0-65535
+    Opt Level:      9
+    Short,Int,Long: SIGNED: 8,16,32
+    Float,Double:   32,64
+    Compile Mode:       CCS5
+
+Output Files:
+    XREF file:   main.xsym
+    Errors:      main.err
+    Ext Symbols: main.esym
+    INHX8:       main.hex
+    Symbols:     main.sym
+    List:        main.lst
+    Debug/COFF:  main.cof
+    Project:     main.ccspjt
+    Call Tree:   main.tre
+    Statistics:  main.STA

@@ -1,0 +1,73 @@
+[PROJECT]
+Target=main.hex
+Processor_Text=DSPIC33FJ128MC706
+CCSVerions=5.025
+Compiler=PCD
+CCSVersion=5.025
+[Target Data]
+FileList=main.c
+[Directories]
+Include=
+[C:\Users\ngocm\Dropbox\Dspic_Conveyor\2.Firmware\2.MainKit\8.Lora\main]
+Type=4
+[mru-list]
+1=main.c
+
+[ProjectLog]
+Days=5
+D1=17-03-2021
+D1_L=4
+D1_L1=[79165]Project Opened.
+D1_L2=[79266]Started Editing.
+D1_L3=[80057]Stopped Editing.
+D1_L4=[80328]Project Closed.
+D2=04-04-2021
+D2_L=6
+D2_L1=[73382]Project Opened.
+D2_L2=[73387]Project Closed.
+D2_L3=[73441]Project Opened.
+D2_L4=[73520]Started Editing.
+D2_L5=[73724]Stopped Editing.
+TotalEdit=14
+TotalDebug=0
+D2_E=4
+D2_D=0
+D2_L6=[73724]Project Closed.
+D3=11-04-2021
+D3_L=8
+D3_L1=[43198]Project Opened.
+D3_L2=[43375]Started Editing.
+D3_L3=[43833]Stopped Editing.
+D3_E=9
+D3_D=0
+D3_L4=[43833]Project Closed.
+D3_L5=[43870]Project Opened.
+D3_L6=[44021]Started Editing.
+D3_L7=[44055]Stopped Editing.
+D3_L8=[44055]Project Closed.
+D4=24-04-2021
+D4_L=6
+D4_L1=[83439]Project Opened.
+D4_L2=[85422]Project Closed.
+D4_L3=[86032]Project Opened.
+D4_L4=[86050]Started Editing.
+D4_L5=[86353]Stopped Editing.
+D4_E=1
+D4_D=0
+D4_L6=[86374]Project Closed.
+D5=30-04-2021
+D5_L=2
+D5_L1=[42877]Project Opened.
+D5_L2=[43071]Project Closed.
+
+[Opened Files]
+1=main.c
+2=mrf24j40.h
+3=mrf24j40.c
+4=main.h
+5=
+[main.c]
+Type=4
+[Units]
+Count=1
+1=main (main)

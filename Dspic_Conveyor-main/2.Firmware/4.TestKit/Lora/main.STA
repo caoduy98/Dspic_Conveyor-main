@@ -1,0 +1,87 @@
+
+ROM used:   3506/88064 (4%)
+            3506/88064 (4%) including unused fragments
+
+            1.9 Average locations per line
+            14.1 Average locations per statement
+
+RAM used:   271/16384 (2%) at main() level
+            420/16384 (3%) worst case
+
+Stack used: 82 worst case (30 in main + 52 for interrupts)
+Stack size: 128
+
+Lines Stmts  %   Files
+----- ----- ---  -----
+   70    32  13  main.c
+   55     0   0  main.h
+  965     0   0  C:\Program Files (x86)\PICC\Devices\33FJ128MC706.h
+  128    55  22  lcd_4bit.c
+  280   162  65  sx1278.c
+  225     0   0  sx1278.h
+  163     0   0  C:\Program Files (x86)\PICC\Drivers\stdint.h
+----- -----
+ 1886   249 Total
+
+Page ROM  %  RAM    Vol Diff  Functions:
+---- --- --- ---    --- ----  ----------
+0     16   0    2             @delay_ms1
+0     22   0    0     72  1.2  lcd_enable
+0     98   1    4    226  2.8  lcd_send_4bit_data
+0     40   1    4     84  1.7  lcd_send_command
+0     92   1    0    270  1.4  lcd_init
+0     70   1    3    391  4.2  lcd_gotoxy
+0     22   0    2     65  1.2  lcd_putchar
+0     30   0    4     72  1.8  lcd_puts
+0     16   0    0             @const866
+0     20   0    0             @const868
+0     22   0    0             @const870
+0     16   0    0             @const872
+0     14   0    0             @const874
+0     86   1    4    327  5.4  write_spi_data
+0     90   1    4    422  5.7  read_spi_data
+0      8   0    4     24  1.2  SX1278_hw_DelayMs
+0     40   1    0     88  1.2  SX1278_hw_Reset
+0     38   1    4    187  3.2  SX1278_SPIRead
+0     48   1    7    176  2.7  SX1278_SPIWrite
+0     82   1   10    387  6.6  SX1278_SPIBurstRead
+0     92   1   10    404  7.1  SX1278_SPIBurstWrite
+0     30   0    5     79  2.9  SX1278_sleep
+0     32   0    5     79  2.9  SX1278_standby
+0     18   0    2     48  1.9  SX1278_entryLoRa
+0     18   0    2     48  1.9  SX1278_clearLoRaIrq
+0    740  11   11   2633  8.4  SX1278_config
+0    178   3    0             @DIV6464A
+0     98   1    3    313  2.3  SX1278_LoRaEntryRx
+0     74   1    7    289  4.6  SX1287_GetRxPacket
+0     86   1   19    402  3.3  SX1278_init
+0     44   1    0     27  1.5  timer3_isr
+0     56   1    0     94  2.1  ext1_isr
+0    394   6    1    900  5.7  MAIN
+0     22   0    0    262  4.9  @const979
+0     24   0    0    147  3.8  @const980
+0     14   0    1    141  3.7  @SPRINTF
+0    204   3    0     27  1.5  @PRINTFU16_982
+ Inline         0    104  2.1  @cinit1
+
+Program metrics:
+    Functions               31
+    Statements              249
+    Comments                236
+    Volume (V)              15536
+    Difficulty (D)          103.5
+    Effort to implement (E) 1608034
+    Time to implement (T)   24 hours, 49 minutes
+    Est Delivered Bugs (B)  5
+    Cyclomatic Complexity   17
+    Maintainability (MI)    60
+
+ Segment     Used  Free
+-----------  ----  ----
+00000-00002     4  0  
+00004-001FE   508  0  
+00200-0FFFE  2994  62030  
+10000-157FE     0  22528  
+
+
+

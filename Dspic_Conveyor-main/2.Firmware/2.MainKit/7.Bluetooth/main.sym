@@ -1,0 +1,92 @@
+W0      @SCRATCH
+W0L     _RETURN_
+W0      @delay_us1.P1
+W0 -W1  @READ_ROM_MEMORY.P2
+W0L     @SPRINTF.P3
+W0      @delay_ms1.P4
+W0 -W1  @DIV3232B.P5
+W1      @SCRATCH
+W1      @READ_PACKED_MEMORY.P1
+W1      @WRITE_PACKED_MEMORY.P2
+W2 -W3  @DIV3232B.P1
+W2      @READ_PACKED_MEMORY.P2
+W2      @READ_ROM_MEMORY.P3
+W2      @WRITE_PACKED_MEMORY.P4
+W3      @READ_ROM_MEMORY.P1
+W3      @WRITE_PACKED_MEMORY.P2
+W3      @READ_PACKED_MEMORY.P3
+800-801 rs232_errors
+802-803 strtok.save
+804-823 hc_addr
+824-863 hc_rx_data
+864     hc_rx_count
+865     hc_command_length
+866-885 hc_command
+886-888 Res_OK
+889     char_rx
+88A-88B @sprintf_string
+88C-88D systick_10ms
+88E-88F systick_1000ms
+890-891 tick_rx
+892     bl_transmit_data
+894-895 HC05_SendCommand.pData
+896-897 HC05_SendCommand.length
+898-899 HC05_SendCommand.i
+4780-47FF Stack
+
+ROM Allocation:
+000200  @const961.call
+000220  @const965.call
+000238  @const966.call
+000254  @const967.call
+00026C  timer3_isr
+000290  rda2_isr
+0002B0  HC05_ClearRxBuffer
+0002BC  @SPRINTF
+0002CA  HC05_SendCommand
+0002F0  @delay_ms1
+000300  HC05_Init
+00040E  @cinit1
+00040E  MAIN
+000436  @cinit2
+
+Project Directory:
+    C:\Users\ngocm\Dropbox\Dspic_Conveyor\2.Firmware\2.MainKit\7.Bluetooth\
+
+Project Files:
+    main.c                                                  [24-Apr-21 22:52  CRC=49CAB302]
+    main.h                                                  [16-Mar-21 23:18  CRC=0A61943B]
+    ..\..\..\..\..\..\..\Program Files (x86)\PICC\Devices\33FJ128MC706.h [18-Apr-14 16:58  CRC=8B35BDC2]
+    ..\..\..\..\..\..\..\Program Files (x86)\PICC\Drivers\stdint.h [30-Dec-08 09:01  CRC=9F7F640F]
+    hc05.c                                                  [16-Mar-21 23:19  CRC=1F043EA0]
+    hc05.h                                                  [13-Mar-21 21:04  CRC=6C3464E6]
+    ..\..\..\..\..\..\..\Program Files (x86)\PICC\Drivers\stdbool.h [21-May-12 10:29  CRC=815AEDE8]
+    ..\..\..\..\..\..\..\Program Files (x86)\PICC\Drivers\string.h [10-Apr-14 09:04  CRC=662B2714]
+    ..\..\..\..\..\..\..\Program Files (x86)\PICC\Drivers\stddef.h [16-Jul-10 09:27  CRC=897CEC6C]
+    ..\..\..\..\..\..\..\Program Files (x86)\PICC\Drivers\ctype.h [03-Jan-08 13:55  CRC=2D1F019F]
+
+Source signature=D55B113A
+
+Units:
+    main (main)
+
+Compiler Settings:
+    Processor:      DSPIC33FJ128MC706
+    Pointer Size:   16
+    ADC Range:      0-65535
+    Opt Level:      9
+    Short,Int,Long: SIGNED: 8,16,32
+    Float,Double:   32,64
+    Compile Mode:       CCS5
+
+Output Files:
+    XREF file:   main.xsym
+    Errors:      main.err
+    Ext Symbols: main.esym
+    INHX8:       main.hex
+    Symbols:     main.sym
+    List:        main.lst
+    Debug/COFF:  main.cof
+    Project:     main.ccspjt
+    Call Tree:   main.tre
+    Statistics:  main.STA

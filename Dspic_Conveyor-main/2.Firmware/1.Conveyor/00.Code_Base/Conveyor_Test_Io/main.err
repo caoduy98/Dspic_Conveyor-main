@@ -1,0 +1,4 @@
+>>> Warning 202 "E:\2021\Dspic_Conveyor\2.Firmware\1.Conveyor\00.Code_Base\Conveyor_Test_Io\digital.c" Line 6(9,10): Variable never used:   c
+      Memory usage:   ROM=4%      RAM=2% - 2%
+      0 Errors,  1 Warnings.
+Build Successful.

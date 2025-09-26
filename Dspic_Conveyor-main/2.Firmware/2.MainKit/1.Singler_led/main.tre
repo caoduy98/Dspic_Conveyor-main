@@ -1,0 +1,15 @@
+읕2
+   읕main  0/254  Ram=3
+      쳐@cinit1  (Inline)  Ram=0
+      쳐@WRITEBITA  0/18  Ram=6
+      쳐@WRITEBITA  0/18  Ram=6
+      쳐@delay_ms1  0/16  Ram=2
+      쳐@WRITEBITA  0/18  Ram=6
+      쳐@WRITEBITA  0/18  Ram=6
+      쳐@delay_ms1  0/16  Ram=2
+      쳐@WRITEBITA  0/18  Ram=6
+      쳐@WRITEBITA  0/18  Ram=6
+      쳐@delay_ms1  0/16  Ram=2
+      쳐@WRITEBITA  0/18  Ram=6
+      쳐@WRITEBITA  0/18  Ram=6
+      읕@delay_ms1  0/16  Ram=2

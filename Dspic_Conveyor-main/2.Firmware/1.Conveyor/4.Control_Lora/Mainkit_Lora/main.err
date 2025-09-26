@@ -1,0 +1,6 @@
+>>> Warning 208 "E:\2021\Dspic_Conveyor\2.Firmware\1.Conveyor\4.Control_Lora\Mainkit_Lora\sx1278.c" Line 186(5,23): Function not void and does not return a value  SX1278_LoRaEntryRx
+>>> Warning 203 "E:\2021\Dspic_Conveyor\2.Firmware\1.Conveyor\4.Control_Lora\Mainkit_Lora\sx1278.c" Line 227(1,1): Condition always TRUE
+>>> Warning 207 "main.c" Line 25(1,1): Code has no effect
+      Memory usage:   ROM=4%      RAM=1% - 2%
+      0 Errors,  3 Warnings.
+Build Successful.

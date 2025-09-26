@@ -1,0 +1,108 @@
+#include <main.h>
+#include <system.c>
+#include <profibus_slave.c>
+
+volatile uint16_t tick10ms = 0;
+volatile uint16_t tick100ms = 0;
+volatile uint16_t tick500ms = 0;
+volatile uint16_t tick1000ms = 0;
+volatile uint32_t systick = 0;
+
+bool run_state = false;
+uint16_t speed_conveyor = 0;
+uint16_t all_object = 0;
+uint16_t magnetic_object = 0;
+bool set_speed = false;
+
+#INT_TIMER2
+void  timer2_isr(void) 
+{
+
+}
+
+#INT_TIMER3
+void  timer3_isr(void) 
+{
+   systick++;
+   tick10ms++;
+   tick100ms++;
+   tick500ms++;
+   tick1000ms++;
+}
+
+#INT_RDA
+void  rda_isr(void) 
+{
+   uint8_t ch = fgetc(UART_PROFIBUS);
+   PROFIBUS_GetRxData(ch);
+}
+
+#INT_IC7
+void  ic7_isr(void) 
+{
+
+}
+
+#INT_IC8
+void  ic8_isr(void) 
+{
+
+}
+
+#INT_RDA2
+void  rda2_isr(void) 
+{
+
+}
+
+
+
+void main()
+{
+
+   setup_timer2(TMR_INTERNAL | TMR_DIV_BY_8, 1000);   // timer tick
+   setup_timer3(TMR_INTERNAL | TMR_DIV_BY_1, 3688);   // system tick
+   
+   setup_motor_pwm(1, MPWM_FREE_RUN, 1, 0, 500); // PWM mode 1, free run mode, prescalar of 1, dat truoc bang 1, dem 500 tuong duong 50%
+   set_motor_unit(1, 1,MPWM_ENABLE_L | MPWM_FAULT_NO_CHANGE, 5, 5);
+   set_motor_pwm_duty(1, 1, 0);
+   
+   enable_interrupts(INT_TIMER3); // ngat system tick
+   enable_interrupts(INT_RDA);   // ngat nhan uart hardware 1
+   enable_interrupts(INT_IC7);   // ngat nhan input compare 1
+   enable_interrupts(INT_IC8);   // ngat nhan input compare 2
+   enable_interrupts(INT_RDA2);  // ngat nhan uart hardware 2
+   enable_interrupts(INTR_GLOBAL);  // interrupt global
+   
+   SYSTEM_Init();
+   PROFIBUS_Init();
+   
+   while(TRUE)
+   {
+      if(tick10ms >= 10)
+      {
+         tick10ms = 0;
+         PROFIBUS_Process();
+         SYSTEM_Process10ms();
+      }
+      
+      if(tick100ms >= 100)
+      {
+         tick100ms = 0;
+         SYSTEM_Process100ms();
+      }
+      
+      if(tick500ms >= 500)
+      {
+         tick500ms = 0;
+         SYSTEM_Process500ms();
+      }
+      
+      if(tick1000ms >= 1000)
+      {
+         tick1000ms = 0;
+         SYSTEM_Process1000ms();
+      }
+   }
+
+}

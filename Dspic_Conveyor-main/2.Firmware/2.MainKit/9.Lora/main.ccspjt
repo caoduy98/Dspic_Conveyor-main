@@ -1,0 +1,128 @@
+[PROJECT]
+Target=main.hex
+Processor_Text=DSPIC33FJ128MC706
+CCSVerions=5.025
+Compiler=PCD
+CCSVersion=5.025
+[Target Data]
+FileList=main.c
+[Directories]
+Include=
+[C:\Users\ngocm\Dropbox\Dspic_Conveyor\2.Firmware\2.MainKit\9.Lora\main]
+Type=4
+[mru-list]
+1=main.c
+
+[ProjectLog]
+Days=5
+D1=17-03-2021
+D1_L=8
+D1_L1=[80765]Project Opened.
+D1_L2=[80867]Started Editing.
+D1_L3=[81168]Stopped Editing.
+D1_L4=[81956]Started Editing.
+D1_L5=[82331]Stopped Editing.
+TotalEdit=99
+TotalDebug=0
+D1_E=2
+D1_D=0
+D1_L6=[84308]Project Closed.
+D1_L7=[84335]Project Opened.
+D1_L8=[85156]Project Closed.
+D2=04-04-2021
+D2_L=4
+D2_L1=[74740]Project Opened.
+D2_L2=[74787]Started Editing.
+D2_L3=[75557]Stopped Editing.
+D2_E=13
+D2_D=0
+D2_L4=[75558]Project Closed.
+D3=25-04-2021
+D3_L=36
+D3_L1=[50314]Project Opened.
+D3_L2=[50394]Started Editing.
+D3_L3=[50704]Stopped Editing.
+D3_E=57
+D3_D=0
+D3_L4=[51535]Project Closed.
+D3_L5=[52402]Project Opened.
+D3_L6=[52423]Started Editing.
+D3_L7=[52730]Stopped Editing.
+D3_L8=[52792]Started Editing.
+D3_L9=[52872]Stopped Editing.
+D3_L10=[52872]Project Closed.
+D3_L11=[55444]Project Opened.
+D3_L12=[55461]Started Editing.
+D3_L13=[56200]Stopped Editing.
+D3_L14=[56200]Project Closed.
+D3_L15=[56884]Project Opened.
+D3_L16=[56907]Started Editing.
+D3_L17=[57412]Stopped Editing.
+D3_L18=[57561]Started Editing.
+D3_L19=[57761]Stopped Editing.
+D3_L20=[57761]Project Closed.
+D3_L21=[58044]Project Opened.
+D3_L22=[58076]Started Editing.
+D3_L23=[58527]Stopped Editing.
+D3_L24=[58527]Project Closed.
+D3_L25=[59840]Project Opened.
+D3_L26=[61348]Project Closed.
+D3_L27=[64797]Project Opened.
+D3_L28=[65082]Project Closed.
+D3_L29=[65248]Project Opened.
+D3_L30=[65275]Started Editing.
+D3_L31=[65654]Stopped Editing.
+D3_L32=[65693]Started Editing.
+D3_L33=[66649]Stopped Editing.
+D3_L34=[69120]Started Editing.
+D3_L35=[69923]Stopped Editing.
+D3_L36=[69923]Project Closed.
+D4=28-04-2021
+D4_L=20
+D4_L1=[75211]Project Opened.
+D4_L2=[75381]Started Editing.
+D4_L3=[75988]Stopped Editing.
+D4_L4=[76186]Started Editing.
+D4_L5=[76579]Stopped Editing.
+D4_E=18
+D4_D=0
+D4_L6=[76579]Project Closed.
+D4_L7=[81313]Project Opened.
+D4_L8=[81380]Started Editing.
+D4_L9=[81502]Stopped Editing.
+D4_L10=[81502]Project Closed.
+D4_L11=[83024]Project Opened.
+D4_L12=[83062]Started Editing.
+D4_L13=[83433]Stopped Editing.
+D4_L14=[83764]Started Editing.
+D4_L15=[83863]Stopped Editing.
+D4_L16=[83863]Project Closed.
+D4_L17=[84433]Project Opened.
+D4_L18=[84769]Project Closed.
+D4_L19=[85162]Project Opened.
+D4_L20=[85445]Project Closed.
+D5=04-05-2021
+D5_L=4
+D5_L1=[78568]Project Opened.
+D5_L2=[78602]Started Editing.
+D5_L3=[79133]Stopped Editing.
+D5_E=9
+D5_D=0
+D5_L4=[79133]Project Closed.
+
+[Opened Files]
+1=main.c
+2=main.h
+3=sx1278.c
+4=sx1278.h
+5=
+[main.c]
+Type=4
+
+[ExtraIncludes]
+Count=2
+1=main=c:\users\ngocm\dropbox\dspic_conveyor\2.firmware\2.mainkit\9.lora\sx1278.h
+2=main=c:\users\ngocm\dropbox\dspic_conveyor\2.firmware\2.mainkit\9.lora\sx1278.c
+[Units]
+Count=1
+1=main (main)

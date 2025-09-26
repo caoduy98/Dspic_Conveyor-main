@@ -1,0 +1,129 @@
+ÀÄ2
+   ÃÄMAIN  0/278  Ram=3
+   ³  ÃÄ@cinit1  (Inline)  Ram=0
+   ³  ÃÄ@delay_ms1  0/16  Ram=2
+   ³  ÃÄSX1278_init  0/86  Ram=19
+   ³  ³  ÀÄSX1278_config  0/740  Ram=11
+   ³  ³     ÃÄSX1278_hw_Reset  0/40  Ram=0
+   ³  ³     ³  ÃÄSX1278_hw_DelayMs  0/8  Ram=4
+   ³  ³     ³  ³  ÀÄ@delay_ms1  0/16  Ram=2
+   ³  ³     ³  ÀÄSX1278_hw_DelayMs  0/8  Ram=4
+   ³  ³     ³     ÀÄ*
+   ³  ³     ÃÄSX1278_sleep  0/30  Ram=5
+   ³  ³     ³  ÀÄSX1278_SPIWrite  0/48  Ram=7
+   ³  ³     ³     ÃÄwrite_spi_data  0/86  Ram=4
+   ³  ³     ³     ÀÄwrite_spi_data  0/86  Ram=4
+   ³  ³     ÃÄSX1278_hw_DelayMs  0/8  Ram=4
+   ³  ³     ³  ÀÄ*
+   ³  ³     ÃÄSX1278_sleep  0/30  Ram=5
+   ³  ³     ³  ÀÄ*
+   ³  ³     ÃÄSX1278_hw_DelayMs  0/8  Ram=4
+   ³  ³     ³  ÀÄ*
+   ³  ³     ÃÄSX1278_entryLoRa  0/18  Ram=2
+   ³  ³     ³  ÀÄSX1278_SPIWrite  0/48  Ram=7
+   ³  ³     ³     ÀÄ*
+   ³  ³     ÃÄ@DIV6464A  0/178  Ram=0
+   ³  ³     ÃÄSX1278_SPIBurstWrite  0/92  Ram=10
+   ³  ³     ³  ÃÄwrite_spi_data  0/86  Ram=4
+   ³  ³     ³  ÀÄwrite_spi_data  0/86  Ram=4
+   ³  ³     ÃÄSX1278_SPIWrite  0/48  Ram=7
+   ³  ³     ³  ÀÄ*
+   ³  ³     ÃÄSX1278_SPIWrite  0/48  Ram=7
+   ³  ³     ³  ÀÄ*
+   ³  ³     ÃÄSX1278_SPIWrite  0/48  Ram=7
+   ³  ³     ³  ÀÄ*
+   ³  ³     ÃÄ@const976  0/16  Ram=0
+   ³  ³     ÃÄSX1278_SPIWrite  0/48  Ram=7
+   ³  ³     ³  ÀÄ*
+   ³  ³     ÃÄSX1278_SPIWrite  0/48  Ram=7
+   ³  ³     ³  ÀÄ*
+   ³  ³     ÃÄSX1278_SPIWrite  0/48  Ram=7
+   ³  ³     ³  ÀÄ*
+   ³  ³     ÃÄ@const978  0/20  Ram=0
+   ³  ³     ÃÄ@const980  0/22  Ram=0
+   ³  ³     ÃÄ@const982  0/16  Ram=0
+   ³  ³     ÃÄSX1278_SPIWrite  0/48  Ram=7
+   ³  ³     ³  ÀÄ*
+   ³  ³     ÃÄ@const978  0/20  Ram=0
+   ³  ³     ÃÄ@const984  0/14  Ram=0
+   ³  ³     ÃÄSX1278_SPIWrite  0/48  Ram=7
+   ³  ³     ³  ÀÄ*
+   ³  ³     ÃÄSX1278_SPIRead  0/38  Ram=4
+   ³  ³     ³  ÃÄwrite_spi_data  0/86  Ram=4
+   ³  ³     ³  ÀÄread_spi_data  0/90  Ram=4
+   ³  ³     ÃÄSX1278_SPIWrite  0/48  Ram=7
+   ³  ³     ³  ÀÄ*
+   ³  ³     ÃÄSX1278_SPIWrite  0/48  Ram=7
+   ³  ³     ³  ÀÄ*
+   ³  ³     ÃÄ@const980  0/22  Ram=0
+   ³  ³     ÃÄ@const982  0/16  Ram=0
+   ³  ³     ÃÄSX1278_SPIWrite  0/48  Ram=7
+   ³  ³     ³  ÀÄ*
+   ³  ³     ÃÄ@const978  0/20  Ram=0
+   ³  ³     ÃÄ@const984  0/14  Ram=0
+   ³  ³     ÃÄSX1278_SPIWrite  0/48  Ram=7
+   ³  ³     ³  ÀÄ*
+   ³  ³     ÃÄSX1278_SPIWrite  0/48  Ram=7
+   ³  ³     ³  ÀÄ*
+   ³  ³     ÃÄSX1278_SPIWrite  0/48  Ram=7
+   ³  ³     ³  ÀÄ*
+   ³  ³     ÃÄSX1278_SPIWrite  0/48  Ram=7
+   ³  ³     ³  ÀÄ*
+   ³  ³     ÃÄSX1278_SPIWrite  0/48  Ram=7
+   ³  ³     ³  ÀÄ*
+   ³  ³     ÃÄSX1278_SPIWrite  0/48  Ram=7
+   ³  ³     ³  ÀÄ*
+   ³  ³     ÀÄSX1278_standby  0/32  Ram=5
+   ³  ³        ÀÄSX1278_SPIWrite  0/48  Ram=7
+   ³  ³           ÀÄ*
+   ³  ÃÄDisplay_Process  0/104  Ram=0
+   ³  ³  ÃÄdisplay_7seg  0/234  Ram=9
+   ³  ³  ³  ÃÄconvert  0/328  Ram=1
+   ³  ³  ³  ÃÄconvert  0/328  Ram=1
+   ³  ³  ³  ÃÄconvert  0/328  Ram=1
+   ³  ³  ³  ÀÄconvert  0/328  Ram=1
+   ³  ³  ÀÄdisplay_7seg  0/234  Ram=9
+   ³  ³     ÀÄ*
+   ³  ÃÄKeyPad_Process  0/160  Ram=1
+   ³  ³  ÀÄread_key  0/262  Ram=5
+   ³  ³     ÃÄlow_row  0/112  Ram=1
+   ³  ³     ÃÄlow_row  0/112  Ram=1
+   ³  ³     ÃÄlow_row  0/112  Ram=1
+   ³  ³     ÀÄlow_row  0/112  Ram=1
+   ³  ÃÄSX1278_LoRaTxPacket  0/218  Ram=9
+   ³  ³  ÃÄSX1278_SPIWrite  0/48  Ram=7
+   ³  ³  ³  ÀÄ*
+   ³  ³  ÃÄSX1278_SPIWrite  0/48  Ram=7
+   ³  ³  ³  ÀÄ*
+   ³  ³  ÃÄSX1278_SPIWrite  0/48  Ram=7
+   ³  ³  ³  ÀÄ*
+   ³  ³  ÃÄSX1278_standby  0/32  Ram=5
+   ³  ³  ³  ÀÄ*
+   ³  ³  ÃÄSX1278_SPIBurstWrite  0/92  Ram=10
+   ³  ³  ³  ÀÄ*
+   ³  ³  ÃÄSX1278_SPIWrite  0/48  Ram=7
+   ³  ³  ³  ÀÄ*
+   ³  ³  ÃÄSX1278_SPIWrite  0/48  Ram=7
+   ³  ³  ³  ÀÄ*
+   ³  ³  ÃÄSX1278_SPIWrite  0/48  Ram=7
+   ³  ³  ³  ÀÄ*
+   ³  ³  ÃÄSX1278_SPIRead  0/38  Ram=4
+   ³  ³  ³  ÀÄ*
+   ³  ³  ÃÄSX1278_hw_GetDIO0  0/14  Ram=0
+   ³  ³  ÃÄSX1278_SPIRead  0/38  Ram=4
+   ³  ³  ³  ÀÄ*
+   ³  ³  ÃÄSX1278_clearLoRaIrq  0/18  Ram=2
+   ³  ³  ³  ÀÄSX1278_SPIWrite  0/48  Ram=7
+   ³  ³  ³     ÀÄ*
+   ³  ³  ÃÄSX1278_standby  0/32  Ram=5
+   ³  ³  ³  ÀÄ*
+   ³  ³  ÃÄSX1278_hw_Reset  0/40  Ram=0
+   ³  ³  ³  ÀÄ*
+   ³  ³  ÃÄSX1278_config  0/740  Ram=11
+   ³  ³  ³  ÀÄ*
+   ³  ³  ÀÄSX1278_hw_DelayMs  0/8  Ram=4
+   ³  ³     ÀÄ*
+   ³  ÃÄ@delay_ms1  0/16  Ram=2
+   ³  ÀÄSX1278_clearLoRaIrq  0/18  Ram=2
+   ³     ÀÄ*
+   ÀÄtimer3_isr  0/44  Ram=0

@@ -1,0 +1,13 @@
+ÀÄ2
+   ÃÄMAIN  0/162  Ram=2
+   ³  ÃÄ@cinit1  (Inline)  Ram=0
+   ³  ÃÄPROFIBUS_Init  0/64  Ram=0
+   ³  ÃÄPROFIBUS_SetNumberInput  0/10  Ram=3
+   ³  ÀÄPROFIBUS_CyclicData  0/240  Ram=12
+   ³     ÃÄpfbus_check_sum  0/32  Ram=4
+   ³     ÀÄpfbus_transmitData  0/74  Ram=5
+   ÃÄtimer3_isr  0/40  Ram=0
+   ³  ÀÄPROFIBUS_TickHandler  0/8  Ram=0
+   ÀÄrda_isr  0/46  Ram=0
+      ÃÄ@GETCH_BIU_1  0/14  Ram=0
+      ÀÄPROFIBUS_GetRxData  0/30  Ram=4

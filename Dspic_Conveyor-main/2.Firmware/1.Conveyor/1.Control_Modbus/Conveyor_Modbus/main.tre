@@ -1,0 +1,180 @@
+ÀÄ2
+   ÃÄMAIN  0/506  Ram=2
+   ³  ÃÄ@cinit1  (Inline)  Ram=0
+   ³  ÃÄSYSTEM_Init  0/242  Ram=0
+   ³  ³  ÃÄANALOG_Init  0/30  Ram=0
+   ³  ³  ÃÄDIGITAL_Init  0/62  Ram=0
+   ³  ³  ³  ÃÄDIGITAL_UpdateInputState  0/142  Ram=5
+   ³  ³  ³  ÀÄDIGITAL_UpdateOutputState  0/96  Ram=5
+   ³  ³  ÃÄtarget_init  0/50  Ram=8
+   ³  ³  ÃÄtarget_init  0/50  Ram=8
+   ³  ³  ÃÄtarget_init  0/50  Ram=8
+   ³  ³  ÃÄLCD_Init  0/92  Ram=0
+   ³  ³  ³  ÃÄlcd_send_4bit_data  0/98  Ram=4
+   ³  ³  ³  ÃÄlcd_enable  0/22  Ram=0
+   ³  ³  ³  ÃÄlcd_enable  0/22  Ram=0
+   ³  ³  ³  ÃÄlcd_enable  0/22  Ram=0
+   ³  ³  ³  ÃÄlcd_send_4bit_data  0/98  Ram=4
+   ³  ³  ³  ÃÄlcd_enable  0/22  Ram=0
+   ³  ³  ³  ÃÄlcd_send_command  0/40  Ram=4
+   ³  ³  ³  ³  ÃÄlcd_send_4bit_data  0/98  Ram=4
+   ³  ³  ³  ³  ÃÄlcd_enable  0/22  Ram=0
+   ³  ³  ³  ³  ÃÄlcd_send_4bit_data  0/98  Ram=4
+   ³  ³  ³  ³  ÀÄlcd_enable  0/22  Ram=0
+   ³  ³  ³  ÃÄlcd_send_command  0/40  Ram=4
+   ³  ³  ³  ³  ÀÄ*
+   ³  ³  ³  ÃÄlcd_send_command  0/40  Ram=4
+   ³  ³  ³  ³  ÀÄ*
+   ³  ³  ³  ÃÄlcd_send_command  0/40  Ram=4
+   ³  ³  ³  ³  ÀÄ*
+   ³  ³  ³  ÀÄlcd_send_command  0/40  Ram=4
+   ³  ³  ³     ÀÄ*
+   ³  ³  ÃÄLCD_Clear  0/14  Ram=0
+   ³  ³  ³  ÀÄlcd_send_command  0/40  Ram=4
+   ³  ³  ³     ÀÄ*
+   ³  ³  ÃÄ@const1087  0/30  Ram=0
+   ³  ³  ÃÄ@const1088  0/30  Ram=0
+   ³  ³  ÃÄLCD_Process  0/94  Ram=3
+   ³  ³  ³  ÃÄLCD_Gotoxy  0/70  Ram=3
+   ³  ³  ³  ³  ÀÄlcd_send_command  0/40  Ram=4
+   ³  ³  ³  ³     ÀÄ*
+   ³  ³  ³  ÃÄlcd_putchar  0/22  Ram=1
+   ³  ³  ³  ³  ÀÄlcd_send_command  0/40  Ram=4
+   ³  ³  ³  ³     ÀÄ*
+   ³  ³  ³  ÃÄLCD_Gotoxy  0/70  Ram=3
+   ³  ³  ³  ³  ÀÄ*
+   ³  ³  ³  ÀÄlcd_putchar  0/22  Ram=1
+   ³  ³  ³     ÀÄ*
+   ³  ³  ÃÄ@delay_ms1  0/16  Ram=2
+   ³  ³  ÃÄ@const1089  0/30  Ram=0
+   ³  ³  ÃÄ@const1090  0/30  Ram=0
+   ³  ³  ÃÄLCD_Process  0/94  Ram=3
+   ³  ³  ³  ÀÄ*
+   ³  ³  ÃÄ@delay_ms1  0/16  Ram=2
+   ³  ³  ÃÄDIGITAL_SetOutputState  0/92  Ram=7
+   ³  ³  ÃÄDIGITAL_SetOutputState  0/92  Ram=7
+   ³  ³  ÃÄDIGITAL_SetOutputState  0/92  Ram=7
+   ³  ³  ÃÄDIGITAL_SetOutputState  0/92  Ram=7
+   ³  ³  ÃÄDIGITAL_UpdateOutputState  0/96  Ram=5
+   ³  ³  ÃÄDIGITAL_GetInputState  0/38  Ram=6
+   ³  ³  ÀÄDIGITAL_GetInputState  0/38  Ram=6
+   ³  ÃÄMODBUS_Init  0/28  Ram=0
+   ³  ÃÄ@GETCH_4_  0/38  Ram=0
+   ³  ÃÄMODBUS_GetData  0/34  Ram=4
+   ³  ÃÄMODBUS_Procees  0/494  Ram=15
+   ³  ³  ÃÄmodbus_crc  0/96  Ram=12
+   ³  ³  ÃÄmudbus_responseFunc01  0/264  Ram=15
+   ³  ³  ³  ÃÄmodbus_crc  0/96  Ram=12
+   ³  ³  ³  ÀÄmodbus_transmitData  0/54  Ram=5
+   ³  ³  ³     ÀÄ@PUTCHAR_4_  0/36  Ram=1
+   ³  ³  ÃÄmodbus_responseFunc03  0/224  Ram=11
+   ³  ³  ³  ÃÄmodbus_crc  0/96  Ram=12
+   ³  ³  ³  ÀÄmodbus_transmitData  0/54  Ram=5
+   ³  ³  ³     ÀÄ*
+   ³  ³  ÃÄmodbus_responseFunc05  0/228  Ram=11
+   ³  ³  ³  ÃÄmodbus_crc  0/96  Ram=12
+   ³  ³  ³  ÀÄmodbus_transmitData  0/54  Ram=5
+   ³  ³  ³     ÀÄ*
+   ³  ³  ÃÄmodbus_responseFunc06  0/208  Ram=11
+   ³  ³  ³  ÃÄmodbus_crc  0/96  Ram=12
+   ³  ³  ³  ÀÄmodbus_transmitData  0/54  Ram=5
+   ³  ³  ³     ÀÄ*
+   ³  ³  ÃÄmodbus_clearRxBuff  0/12  Ram=0
+   ³  ³  ÃÄmodbus_clearRxBuff  0/12  Ram=0
+   ³  ³  ÀÄmodbus_clearRxBuff  0/12  Ram=0
+   ³  ÃÄSYSTEM_Process10ms  0/24  Ram=2
+   ³  ³  ÃÄDIGITAL_UpdateInputState  0/142  Ram=5
+   ³  ³  ÀÄANALOG_UpdateInputValue  0/2  Ram=0
+   ³  ÃÄSYSTEM_Process100ms  0/728  Ram=3
+   ³  ³  ÃÄDIGITAL_GetInputState  0/38  Ram=6
+   ³  ³  ÃÄDIGITAL_GetInputState  0/38  Ram=6
+   ³  ³  ÃÄDIGITAL_GetInputState  0/38  Ram=6
+   ³  ³  ÃÄDIGITAL_GetInputState  0/38  Ram=6
+   ³  ³  ÃÄDIGITAL_GetInputState  0/38  Ram=6
+   ³  ³  ÃÄDIGITAL_GetInputState  0/38  Ram=6
+   ³  ³  ÃÄDIGITAL_GetInputState  0/38  Ram=6
+   ³  ³  ÃÄDIGITAL_GetInputState  0/38  Ram=6
+   ³  ³  ÃÄsystem_control_auto  0/410  Ram=5
+   ³  ³  ³  ÃÄDIGITAL_SetOutputState  0/92  Ram=7
+   ³  ³  ³  ÃÄDIGITAL_UpdateOutputState  0/96  Ram=5
+   ³  ³  ³  ÃÄDIGITAL_SetOutputState  0/92  Ram=7
+   ³  ³  ³  ÃÄDIGITAL_UpdateOutputState  0/96  Ram=5
+   ³  ³  ³  ÃÄDIGITAL_SetOutputState  0/92  Ram=7
+   ³  ³  ³  ÃÄDIGITAL_SetOutputState  0/92  Ram=7
+   ³  ³  ³  ÃÄDIGITAL_UpdateOutputState  0/96  Ram=5
+   ³  ³  ³  ÃÄDIGITAL_SetOutputState  0/92  Ram=7
+   ³  ³  ³  ÃÄDIGITAL_SetOutputState  0/92  Ram=7
+   ³  ³  ³  ÀÄDIGITAL_UpdateOutputState  0/96  Ram=5
+   ³  ³  ÃÄ@const1105  0/30  Ram=0
+   ³  ³  ÃÄ@SPRINTF  0/14  Ram=1
+   ³  ³  ÃÄ@const1109  0/30  Ram=0
+   ³  ³  ÃÄ@SPRINTF  0/14  Ram=1
+   ³  ³  ÃÄLCD_Process  0/94  Ram=3
+   ³  ³  ³  ÀÄ*
+   ³  ³  ÃÄ@const1110  0/28  Ram=0
+   ³  ³  ÃÄ@SPRINTF  0/14  Ram=1
+   ³  ³  ÃÄ@PRINTFD16_1107  0/262  Ram=0
+   ³  ³  ³  ÃÄ@SPRINTF  0/14  Ram=1
+   ³  ³  ³  ÃÄ@SPRINTF  0/14  Ram=1
+   ³  ³  ³  ÃÄ@SPRINTF  0/14  Ram=1
+   ³  ³  ³  ÃÄ@SPRINTF  0/14  Ram=1
+   ³  ³  ³  ÃÄ@SPRINTF  0/14  Ram=1
+   ³  ³  ³  ÀÄ@SPRINTF  0/14  Ram=1
+   ³  ³  ÃÄ@const1114  0/28  Ram=0
+   ³  ³  ÃÄ@SPRINTF  0/14  Ram=1
+   ³  ³  ÃÄ@PRINTFD16_1107  0/262  Ram=0
+   ³  ³  ³  ÀÄ*
+   ³  ³  ÃÄ@const1115  0/30  Ram=0
+   ³  ³  ÃÄ@SPRINTF  0/14  Ram=1
+   ³  ³  ÃÄ@PRINTFD16_1107  0/262  Ram=0
+   ³  ³  ³  ÀÄ*
+   ³  ³  ÃÄ@const1115  0/30  Ram=0
+   ³  ³  ÃÄ@SPRINTF  0/14  Ram=1
+   ³  ³  ÃÄ@PRINTFD16_1107  0/262  Ram=0
+   ³  ³  ³  ÀÄ*
+   ³  ³  ÃÄLCD_Process  0/94  Ram=3
+   ³  ³  ³  ÀÄ*
+   ³  ³  ÃÄDIGITAL_GetInputState  0/38  Ram=6
+   ³  ³  ÃÄ@const1105  0/30  Ram=0
+   ³  ³  ÃÄ@SPRINTF  0/14  Ram=1
+   ³  ³  ÃÄ@const1109  0/30  Ram=0
+   ³  ³  ÃÄ@SPRINTF  0/14  Ram=1
+   ³  ³  ÃÄLCD_Process  0/94  Ram=3
+   ³  ³  ³  ÀÄ*
+   ³  ³  ÃÄ@const1110  0/28  Ram=0
+   ³  ³  ÃÄ@SPRINTF  0/14  Ram=1
+   ³  ³  ÃÄ@PRINTFD16_1107  0/262  Ram=0
+   ³  ³  ³  ÀÄ*
+   ³  ³  ÃÄ@const1114  0/28  Ram=0
+   ³  ³  ÃÄ@SPRINTF  0/14  Ram=1
+   ³  ³  ÃÄ@PRINTFD16_1107  0/262  Ram=0
+   ³  ³  ³  ÀÄ*
+   ³  ³  ÃÄ@const1115  0/30  Ram=0
+   ³  ³  ÃÄ@SPRINTF  0/14  Ram=1
+   ³  ³  ÃÄ@PRINTFD16_1107  0/262  Ram=0
+   ³  ³  ³  ÀÄ*
+   ³  ³  ÃÄ@const1115  0/30  Ram=0
+   ³  ³  ÃÄ@SPRINTF  0/14  Ram=1
+   ³  ³  ÃÄ@PRINTFD16_1107  0/262  Ram=0
+   ³  ³  ³  ÀÄ*
+   ³  ³  ÀÄLCD_Process  0/94  Ram=3
+   ³  ³     ÀÄ*
+   ³  ÃÄSYSTEM_Process500ms  0/180  Ram=0
+   ³  ³  ÃÄDIGITAL_GetInputState  0/38  Ram=6
+   ³  ³  ÃÄDIGITAL_SetOutputState  0/92  Ram=7
+   ³  ³  ÃÄDIGITAL_SetOutputState  0/92  Ram=7
+   ³  ³  ÃÄDIGITAL_SetOutputState  0/92  Ram=7
+   ³  ³  ÃÄDIGITAL_GetInputState  0/38  Ram=6
+   ³  ³  ÃÄDIGITAL_SetOutputState  0/92  Ram=7
+   ³  ³  ÃÄDIGITAL_SetOutputState  0/92  Ram=7
+   ³  ³  ÃÄDIGITAL_SetOutputState  0/92  Ram=7
+   ³  ³  ÃÄDIGITAL_GetInputState  0/38  Ram=6
+   ³  ³  ÃÄDIGITAL_SetOutputState  0/92  Ram=7
+   ³  ³  ÃÄDIGITAL_SetOutputState  0/92  Ram=7
+   ³  ³  ÃÄDIGITAL_SetOutputState  0/92  Ram=7
+   ³  ³  ÃÄDIGITAL_UpdateOutputState  0/96  Ram=5
+   ³  ³  ÀÄANALOG_UpdateOutputValue  0/240  Ram=6
+   ³  ÀÄSYSTEM_Process1000ms  0/2  Ram=0
+   ÃÄtimer3_isr  0/46  Ram=0
+   ÃÄrda_isr  0/32  Ram=0
+   ÀÄrda2_isr  0/32  Ram=0

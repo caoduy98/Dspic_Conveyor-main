@@ -1,0 +1,83 @@
+[PROJECT]
+Target=main.hex
+Processor_Text=DSPIC33FJ128MC706
+CCSVerions=5.025
+Compiler=PCD
+CCSVersion=5.025
+[Target Data]
+FileList=main.c
+[Directories]
+Include=
+[E:\2021\Dspic_Conveyor\2.Firmware\4.TestKit\Zigbee\main]
+Type=4
+[mru-list]
+1=main.c
+
+[ProjectLog]
+Days=5
+D1=13-03-2021
+D1_L=7
+D1_L1=[82089]Project Opened.
+D1_L2=[82122]Started Editing.
+D1_L3=[83370]Stopped Editing.
+D1_L4=[83539]Started Editing.
+D1_L5=[83868]Stopped Editing.
+D1_L6=[85635]Started Editing.
+D1_L7=[86359]Stopped Editing.
+D2=14-03-2021
+D2_L=7
+D2_L1=[30325]Started Editing.
+D2_L2=[30655]Stopped Editing.
+D2_L3=[30815]Started Editing.
+D2_L4=[31095]Stopped Editing.
+TotalEdit=71
+TotalDebug=0
+D2_E=29
+D2_D=0
+D2_L5=[31095]Project Closed.
+D2_L6=[32054]Project Opened.
+D2_L7=[32313]Project Closed.
+D3=04-04-2021
+D3_L=4
+D3_L1=[73755]Project Opened.
+D3_L2=[74360]Started Editing.
+D3_L3=[74704]Stopped Editing.
+D3_E=6
+D3_D=0
+D3_L4=[74704]Project Closed.
+D4=11-04-2021
+D4_L=4
+D4_L1=[41537]Project Opened.
+D4_L2=[41679]Started Editing.
+D4_L3=[43132]Stopped Editing.
+D4_E=25
+D4_D=0
+D4_L4=[43132]Project Closed.
+D5=24-04-2021
+D5_L=8
+D5_L1=[82914]Project Opened.
+D5_L2=[83114]Started Editing.
+D5_L3=[83405]Stopped Editing.
+D5_E=11
+D5_D=0
+D5_L4=[83405]Project Closed.
+D5_L5=[85462]Project Opened.
+D5_L6=[85649]Started Editing.
+D5_L7=[85986]Stopped Editing.
+D5_L8=[85986]Project Closed.
+
+[ExtraIncludes]
+Count=1
+1=main=e:\2021\dspic_conveyor\2.firmware\4.testkit\zigbee\lcd_4bit.c
+
+[Opened Files]
+1=main.c
+2=mrf24j40.c
+3=..\..\..\..\..\..\..\Program Files (x86)\PICC\Devices\33FJ128MC706.h
+4=main.h
+5=
+[main.c]
+Type=4
+[Units]
+Count=1
+1=main (main)

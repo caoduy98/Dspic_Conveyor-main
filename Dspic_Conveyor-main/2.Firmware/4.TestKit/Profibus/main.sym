@@ -1,0 +1,130 @@
+W0      @SCRATCH
+W0L     _RETURN_
+W0      @PRINTFU16_920.P1
+W0 -W1  @READ_ROM_MEMORY.P2
+W0 -W1  @DIV3232B.P3
+W0      @delay_ms1.P4
+W0      @delay_us1.P5
+W0L     @SPRINTF.P6
+W1      @SCRATCH
+W1      @READ_PACKED_MEMORY.P1
+W1      @WRITE_PACKED_MEMORY.P2
+W2      @READ_ROM_MEMORY.P1
+W2 -W3  @DIV3232B.P2
+W2      @READ_PACKED_MEMORY.P3
+W2      @WRITE_PACKED_MEMORY.P4
+W3      @READ_ROM_MEMORY.P1
+W3      @READ_PACKED_MEMORY.P2
+W3      @WRITE_PACKED_MEMORY.P3
+W4      @PRINTFU16_920.P1
+800-801 rs232_errors
+802     pfbus_tick
+803     pfbus_rx_count
+804     pfbus_tx_count
+805     pfbus_group
+806-845 pfbus_rx_buff
+846-885 pfbus_tx_buff
+886     telegramm_type
+887     dsap_value
+888     ssap_value
+889     process_data
+88A     function_code
+88B     destination_add
+88C     source_add
+88D     slave_addr
+88E     check_sum
+88F     pdu_size
+890-89F pfbus_write_register
+8A0-8AF pfbus_read_register
+8B0     pfbus_input_size
+8B1     pfbus_output_size
+8B2     rx_uart
+8B3     bbb
+8B4-8B5 systick10
+8B6-8B7 systick1000
+8B8-8CB buf_lcd
+8CC-8CD @sprintf_string
+8CE-8CF lcd_puts.s
+8CE     PROFIBUS_Process.cnt
+8CE     lcd_gotoxy.x
+8CF     PROFIBUS_Process.i
+8CF     lcd_gotoxy.y
+8D0     lcd_gotoxy.address
+8D0     pfbus_check_match.destination_add
+8D4-8D5 lcd_putchar.cX
+8D4-8D5 pfbus_transmitData.pData
+8D6     pfbus_transmitData.length
+8D7     pfbus_transmitData.i
+8D8     lcd_send_command.cX
+8D8-8D9 pfbus_check_sum.data
+8DA     pfbus_check_sum.length
+8DB     pfbus_check_sum.csum
+8DE     lcd_send_4bit_data.cX
+8EA     PROFIBUS_GetRxData.data
+4780-47FF Stack
+
+ROM Allocation:
+000200  @const917.call
+00021A  @const918.call
+000236  timer3_isr
+00025A  @GETCH_BIU_1
+000268  PROFIBUS_GetRxData
+00028C  rda_isr
+0002BC  @delay_ms1
+0002CC  lcd_send_4bit_data
+00032E  lcd_enable
+000344  lcd_send_command
+00036C  lcd_init
+0003C8  lcd_gotoxy
+000412  lcd_putchar
+000428  PROFIBUS_Init
+000472  pfbus_check_match
+00049E  pfbus_check_sum
+0004BE  pfbus_transmitData
+000514  PROFIBUS_Process
+0009DC  @SPRINTF
+0009EA  @PRINTFU16_920
+000AB6  lcd_puts
+000AD4  MAIN
+000AD4  @cinit1
+000B1C  @cinit2
+
+Project Directory:
+    C:\Users\ngocm\Dropbox\Dspic_Conveyor\2.Firmware\4.TestKit\Profibus\
+
+Project Files:
+    main.c                                                  [30-Apr-21 13:16  CRC=D1D9F3D9]
+    main.h                                                  [21-Mar-21 09:10  CRC=B39BD306]
+    ..\..\..\..\..\..\..\Program Files (x86)\PICC\Devices\33FJ128MC706.h [18-Apr-14 16:58  CRC=8B35BDC2]
+    lcd_4bit.c                                              [21-Mar-21 09:15  CRC=77636269]
+    profibus_slave.c                                        [30-Apr-21 13:11  CRC=1C9FD16C]
+    ..\..\..\..\..\..\..\Program Files (x86)\PICC\Drivers\stdint.h [30-Dec-08 09:01  CRC=9F7F640F]
+    ..\..\..\..\..\..\..\Program Files (x86)\PICC\Drivers\stdbool.h [21-May-12 10:29  CRC=815AEDE8]
+    profibus_slave.h                                        [21-Mar-21 14:14  CRC=25050BE1]
+    profibus_comm.h                                         [21-Mar-21 15:00  CRC=BE7E8E77]
+
+Source signature=678B333C
+
+Units:
+    main (main)
+
+Compiler Settings:
+    Processor:      DSPIC33FJ128MC706
+    Pointer Size:   16
+    ADC Range:      0-65535
+    Opt Level:      9
+    Short,Int,Long: SIGNED: 8,16,32
+    Float,Double:   32,64
+    Compile Mode:       CCS5
+
+Output Files:
+    XREF file:   main.xsym
+    Errors:      main.err
+    Ext Symbols: main.esym
+    INHX8:       main.hex
+    Symbols:     main.sym
+    List:        main.lst
+    Debug/COFF:  main.cof
+    Project:     main.ccspjt
+    Call Tree:   main.tre
+    Statistics:  main.STA

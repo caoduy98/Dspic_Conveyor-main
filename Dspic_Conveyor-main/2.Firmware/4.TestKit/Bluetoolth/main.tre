@@ -1,0 +1,47 @@
+ÀÄ2
+   ÃÄMAIN  0/364  Ram=0
+   ³  ÃÄ@cinit1  (Inline)  Ram=0
+   ³  ÃÄlcd_init  0/92  Ram=0
+   ³  ³  ÃÄlcd_send_4bit_data  0/98  Ram=4
+   ³  ³  ÃÄlcd_enable  0/22  Ram=0
+   ³  ³  ÃÄlcd_enable  0/22  Ram=0
+   ³  ³  ÃÄlcd_enable  0/22  Ram=0
+   ³  ³  ÃÄlcd_send_4bit_data  0/98  Ram=4
+   ³  ³  ÃÄlcd_enable  0/22  Ram=0
+   ³  ³  ÃÄlcd_send_command  0/40  Ram=4
+   ³  ³  ³  ÃÄlcd_send_4bit_data  0/98  Ram=4
+   ³  ³  ³  ÃÄlcd_enable  0/22  Ram=0
+   ³  ³  ³  ÃÄlcd_send_4bit_data  0/98  Ram=4
+   ³  ³  ³  ÀÄlcd_enable  0/22  Ram=0
+   ³  ³  ÃÄlcd_send_command  0/40  Ram=4
+   ³  ³  ³  ÀÄ*
+   ³  ³  ÃÄlcd_send_command  0/40  Ram=4
+   ³  ³  ³  ÀÄ*
+   ³  ³  ÃÄlcd_send_command  0/40  Ram=4
+   ³  ³  ³  ÀÄ*
+   ³  ³  ÀÄlcd_send_command  0/40  Ram=4
+   ³  ³     ÀÄ*
+   ³  ÃÄlcd_gotoxy  0/70  Ram=3
+   ³  ³  ÀÄlcd_send_command  0/40  Ram=4
+   ³  ³     ÀÄ*
+   ³  ÃÄ@const1002  0/22  Ram=0
+   ³  ÃÄlcd_putchar  0/22  Ram=2
+   ³  ³  ÀÄlcd_send_command  0/40  Ram=4
+   ³  ³     ÀÄ*
+   ³  ÃÄ@GETCH_1_  0/38  Ram=0
+   ³  ÃÄHC05_GetChar  0/32  Ram=4
+   ³  ÃÄ@const1003  0/24  Ram=0
+   ³  ÃÄ@SPRINTF  0/14  Ram=1
+   ³  ÃÄ@PRINTFD16_957  0/262  Ram=0
+   ³  ³  ÃÄ@SPRINTF  0/14  Ram=1
+   ³  ³  ÃÄ@SPRINTF  0/14  Ram=1
+   ³  ³  ÃÄ@SPRINTF  0/14  Ram=1
+   ³  ³  ÃÄ@SPRINTF  0/14  Ram=1
+   ³  ³  ÃÄ@SPRINTF  0/14  Ram=1
+   ³  ³  ÀÄ@SPRINTF  0/14  Ram=1
+   ³  ÃÄlcd_gotoxy  0/70  Ram=3
+   ³  ³  ÀÄ*
+   ³  ÀÄlcd_puts  0/30  Ram=4
+   ³     ÀÄlcd_putchar  0/22  Ram=2
+   ³        ÀÄ*
+   ÀÄtimer3_isr  0/50  Ram=0

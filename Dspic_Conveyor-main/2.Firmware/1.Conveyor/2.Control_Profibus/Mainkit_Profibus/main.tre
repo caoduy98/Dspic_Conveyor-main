@@ -1,0 +1,25 @@
+ÀÄ2
+   ÃÄMAIN  0/248  Ram=0
+   ³  ÃÄ@cinit1  (Inline)  Ram=0
+   ³  ÃÄ@delay_ms1  0/16  Ram=2
+   ³  ÃÄPROFIBUS_Init  0/64  Ram=0
+   ³  ÃÄPROFIBUS_SetNumberInput  0/10  Ram=3
+   ³  ÃÄDisplay_Process  0/104  Ram=0
+   ³  ³  ÃÄdisplay_7seg  0/234  Ram=9
+   ³  ³  ³  ÃÄconvert  0/328  Ram=1
+   ³  ³  ³  ÃÄconvert  0/328  Ram=1
+   ³  ³  ³  ÃÄconvert  0/328  Ram=1
+   ³  ³  ³  ÀÄconvert  0/328  Ram=1
+   ³  ³  ÀÄdisplay_7seg  0/234  Ram=9
+   ³  ³     ÀÄ*
+   ³  ÃÄKeyPad_Process  0/160  Ram=1
+   ³  ³  ÀÄread_key  0/262  Ram=5
+   ³  ³     ÃÄlow_row  0/112  Ram=1
+   ³  ³     ÃÄlow_row  0/112  Ram=1
+   ³  ³     ÃÄlow_row  0/112  Ram=1
+   ³  ³     ÀÄlow_row  0/112  Ram=1
+   ³  ÀÄPROFIBUS_CyclicData  0/240  Ram=12
+   ³     ÃÄpfbus_check_sum  0/32  Ram=4
+   ³     ÀÄpfbus_transmitData  0/74  Ram=5
+   ÀÄtimer3_isr  0/48  Ram=0
+      ÀÄPROFIBUS_TickHandler  0/8  Ram=0

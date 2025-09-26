@@ -1,0 +1,67 @@
+
+ROM used:   2054/88064 (2%)
+            2054/88064 (2%) including unused fragments
+
+            0.9 Average locations per line
+            6.0 Average locations per statement
+
+RAM used:   313/16384 (2%) at main() level
+            329/16384 (2%) worst case
+
+Stack used: 46 worst case (8 in main + 38 for interrupts)
+Stack size: 128
+
+Lines Stmts  %   Files
+----- ----- ---  -----
+   62    25   7  main.c
+   41     0   0  main.h
+  965     0   0  C:\Program Files (x86)\PICC\Devices\33FJ128MC706.h
+  163     0   0  C:\Program Files (x86)\PICC\Drivers\stdint.h
+   34     0   0  C:\Program Files (x86)\PICC\Drivers\stdbool.h
+   37     0   0  C:\Program Files (x86)\PICC\Drivers\stdio.h
+  423     0   0  C:\Program Files (x86)\PICC\Drivers\string.h
+   32     0   0  C:\Program Files (x86)\PICC\Drivers\stddef.h
+   28     0   0  C:\Program Files (x86)\PICC\Drivers\ctype.h
+  176   193  56  keyboard.c
+   85   105  31  display.c
+  124    21   6  hc05.c
+   26     0   0  hc05.h
+----- -----
+ 2196   344 Total
+
+Page ROM  %  RAM    Vol Diff  Functions:
+---- --- --- ---    --- ----  ----------
+0     16   0    2             @delay_ms1
+0    112   3    1    407  3.2  low_row
+0    262   6    5   1896  4.9  read_key
+0    160   4    1    624  7.7  KeyPad_Process
+0    328   8    1   1531  3.4  convert
+0    234   6    9    835  3.4  display_7seg
+0    104   3    0    441  3.8  Display_Process
+0     20   0    0     54  1.2  HC05_Init
+0     38   1    6    130  4.3  HC05_SendData
+0     44   1    0     35  1.6  timer3_isr
+0    224   5    0    521  5.7  MAIN
+ Inline         0             @cinit1
+
+Program metrics:
+    Functions               10
+    Statements              344
+    Comments                313
+    Volume (V)              9495
+    Difficulty (D)          40.6
+    Effort to implement (E) 385215
+    Time to implement (T)   5 hours, 57 minutes
+    Est Delivered Bugs (B)  2
+    Cyclomatic Complexity   49
+    Maintainability (MI)    111
+
+ Segment     Used  Free
+-----------  ----  ----
+00000-00002     4  0  
+00004-001FE   508  0  
+00200-0FFFE  1542  63482  
+10000-157FE     0  22528  
+
+
+

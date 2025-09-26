@@ -1,0 +1,118 @@
+W0      @SCRATCH
+W0L     _RETURN_
+W0      @delay_us1.P1
+W0 -W1  @READ_ROM_MEMORY.P2
+W0 -W1  @DIV3232B.P3
+W0      @delay_ms1.P4
+W1      @SCRATCH
+W1      @READ_PACKED_MEMORY.P1
+W1      @WRITE_PACKED_MEMORY.P2
+W2 -W3  @DIV3232B.P1
+W2      @READ_ROM_MEMORY.P2
+W2      @WRITE_PACKED_MEMORY.P3
+W2      @READ_PACKED_MEMORY.P4
+W3      @READ_PACKED_MEMORY.P1
+W3      @READ_ROM_MEMORY.P2
+W3      @WRITE_PACKED_MEMORY.P3
+800-801 myShortAdd
+802-803 myScShortAdd
+804-807 myLongAddL
+808-80B myLongAddH
+80C-80D myPANID
+80E     mychannel
+80F     statHandleIt
+810-81E rxbuffer
+81F     data
+820-823 data_rec
+824-832 txbuffer
+834-835 systick_1000
+836-837 val_send
+838-839 HAL_Delay.ms
+838-83B MRF24J40ME_SendData.value
+838     mrf_set_channel.channel
+838-839 spi_read_long_address.addr
+838-839 mrf_address_rf.shortAddr
+83A     spi_read_long_address.ret_reg
+83A-83D mrf_address_rf.longAddrHigh
+83E-841 mrf_address_rf.longAddrLow
+83E     read_spi_data.spi_data
+83F     read_spi_data.i
+840     send_data_buffer_crc.num_steps
+841     send_data_buffer_crc.frame_type
+842-843 mrf_address_rf.panID
+842     send_data_buffer_crc.securty
+843     send_data_buffer_crc.dsPANID
+844-845 send_data_buffer_crc.dsShortAdd
+846-849 send_data_buffer_crc.data
+84A-84B send_data_buffer_crc.crc_send
+856-857 send_data_txfifo.send_data
+858     send_data_txfifo.header_length
+859     send_data_txfifo.data_length
+85A-85B send_data_txfifo.crc
+85C     send_data_txfifo.j
+864     spi_write_short_address.addr
+865     spi_write_short_address.value
+868-869 spi_write_long_address.addr
+86A     spi_write_long_address.value
+86E-871 delay_loop_us.us
+872     write_spi_data.data
+873     write_spi_data.i
+4780-47FF Stack
+
+ROM Allocation:
+000200  timer3_isr
+000222  @delay_ms1
+000232  HAL_Delay
+00023A  write_spi_data
+000290  spi_write_short_address
+0002AE  mrf_address_rf
+0003BC  @delay_us1
+0003CE  delay_loop_us
+0003D6  spi_write_long_address
+00041E  read_spi_data
+000478  spi_read_long_address
+0004CC  mrf_set_channel
+00050C  MRF24J40ME_Init
+0006C4  send_data_txfifo
+00076A  send_data_buffer_crc
+000814  MRF24J40ME_SendData
+000836  MAIN
+000836  @cinit1
+00086E  @cinit2
+
+Project Directory:
+    C:\Users\ngocm\Dropbox\Dspic_Conveyor\2.Firmware\2.MainKit\8.Zigbee\
+
+Project Files:
+    main.c                                                  [24-Apr-21 23:54  CRC=0548A95E]
+    main.h                                                  [11-Apr-21 12:10  CRC=31BB9727]
+    ..\..\..\..\..\..\..\Program Files (x86)\PICC\Devices\33FJ128MC706.h [18-Apr-14 16:58  CRC=8B35BDC2]
+    ..\..\..\..\..\..\..\Program Files (x86)\PICC\Drivers\stdint.h [30-Dec-08 09:01  CRC=9F7F640F]
+    mrf24j40.c                                              [11-Apr-21 12:13  CRC=F5896392]
+    mrf24j40.h                                              [11-Apr-21 12:13  CRC=CB0FAF1D]
+
+Source signature=ED622422
+
+Units:
+    main (main)
+
+Compiler Settings:
+    Processor:      DSPIC33FJ128MC706
+    Pointer Size:   16
+    ADC Range:      0-65535
+    Opt Level:      9
+    Short,Int,Long: SIGNED: 8,16,32
+    Float,Double:   32,64
+    Compile Mode:       CCS5
+
+Output Files:
+    XREF file:   main.xsym
+    Errors:      main.err
+    Ext Symbols: main.esym
+    INHX8:       main.hex
+    Symbols:     main.sym
+    List:        main.lst
+    Debug/COFF:  main.cof
+    Project:     main.ccspjt
+    Call Tree:   main.tre
+    Statistics:  main.STA

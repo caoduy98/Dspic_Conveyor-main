@@ -1,0 +1,51 @@
+[PROJECT]
+Target=main.hex
+Processor_Text=DSPIC33FJ128MC706
+CCSVerions=5.025
+Compiler=PCD
+CCSVersion=5.025
+[Target Data]
+FileList=main.c
+[Directories]
+Include=
+[E:\2021\Dspic_Conveyor\2.Firmware\2.MainKit\5.Rs485\main]
+Type=4
+[mru-list]
+1=main.c
+
+[ProjectLog]
+Days=2
+D1=14-03-2021
+D1_L=6
+D1_L1=[45116]Project Opened.
+D1_L2=[45140]Started Editing.
+D1_L3=[45403]Stopped Editing.
+TotalEdit=11
+TotalDebug=0
+D1_E=5
+D1_D=0
+D1_L4=[45403]Project Closed.
+D1_L5=[47613]Project Opened.
+D1_L6=[48095]Project Closed.
+D2=24-04-2021
+D2_L=8
+D2_L1=[77008]Project Opened.
+D2_L2=[77052]Started Editing.
+D2_L3=[77423]Stopped Editing.
+D2_L4=[78310]Started Editing.
+D2_L5=[78861]Stopped Editing.
+D2_L6=[78885]Started Editing.
+D2_L7=[79201]Stopped Editing.
+D2_E=6
+D2_D=0
+D2_L8=[81187]Project Closed.
+
+[Opened Files]
+1=main.c
+2=main.h
+3=
+[main.c]
+Type=4
+[Units]
+Count=1
+1=main (main)

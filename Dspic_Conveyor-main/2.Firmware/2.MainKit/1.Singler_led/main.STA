@@ -1,0 +1,49 @@
+
+ROM used:   800/88064 (1%)
+            800/88064 (1%) including unused fragments
+
+            0.8 Average locations per line
+            44.4 Average locations per statement
+
+RAM used:   149/16384 (1%) at main() level
+            149/16384 (1%) worst case
+
+Stack used: 2 worst case (2 in main + 0 for interrupts)
+Stack size: 128
+
+Lines Stmts  %   Files
+----- ----- ---  -----
+   43    18 100  main.c
+   25     0   0  main.h
+  965     0   0  C:\Program Files (x86)\PICC\Devices\33FJ128MC706.h
+----- -----
+ 1033    18 Total
+
+Page ROM  %  RAM    Vol Diff  Functions:
+---- --- --- ---    --- ----  ----------
+0     16   1    2             @delay_ms1
+0    254  16    3    559  4.3  main
+0     18   1    6             @WRITEBITA
+ Inline         0             @cinit1
+
+Program metrics:
+    Functions               1
+    Statements              18
+    Comments                144
+    Volume (V)              567
+    Difficulty (D)          4.0
+    Effort to implement (E) 2272
+    Time to implement (T)   2 minutes
+    Est Delivered Bugs (B)  0
+    Cyclomatic Complexity   4
+    Maintainability (MI)    77
+
+ Segment     Used  Free
+-----------  ----  ----
+00000-00002     4  0  
+00004-001FE   508  0  
+00200-0FFFE   288  64736  
+10000-157FE     0  22528  
+
+
+

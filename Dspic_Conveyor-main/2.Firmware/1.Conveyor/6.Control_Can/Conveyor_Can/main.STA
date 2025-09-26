@@ -1,0 +1,113 @@
+
+ROM used:   7334/88064 (8%)
+            7334/88064 (8%) including unused fragments
+
+            0.9 Average locations per line
+            4.7 Average locations per statement
+
+RAM used:   790/16384 (5%) at main() level
+            889/16384 (5%) worst case
+
+Stack used: 60 worst case (22 in main + 38 for interrupts)
+Stack size: 128
+
+Lines Stmts  %   Files
+----- ----- ---  -----
+  132    56   4  main.c
+   59     0   0  main.h
+  965     0   0  C:\Program Files (x86)\PICC\Devices\33FJ128MC706.h
+  473   199  13  system.c
+  423     0   0  C:\Program Files (x86)\PICC\Drivers\string.h
+   32     0   0  C:\Program Files (x86)\PICC\Drivers\stddef.h
+   28     0   0  C:\Program Files (x86)\PICC\Drivers\ctype.h
+   92    36   2  system.h
+  163     0   0  C:\Program Files (x86)\PICC\Drivers\stdint.h
+   34     0   0  C:\Program Files (x86)\PICC\Drivers\stdbool.h
+   37     0   0  C:\Program Files (x86)\PICC\Drivers\stdio.h
+   90    40   3  analog.c
+   17     0   0  analog.h
+   90    38   2  digital.c
+   72     0   0  digital.h
+  144    64   4  lcd_4bit.c
+   13     0   0  lcd_4bit.h
+ 4236  1114  72  C:\Program Files (x86)\PICC\Drivers\can-PIC24.c
+  785     0   0  C:\Program Files (x86)\PICC\Drivers\can-PIC24.h
+----- -----
+ 7885  1547 Total
+
+Page ROM  %  RAM    Vol Diff  Functions:
+---- --- --- ---    --- ----  ----------
+0     16   0    2             @delay_ms1
+0     50   0    8    206  3.2  target_init
+0     30   0    0    134  2.2  ANALOG_Init
+0      2   0    0      5  1.0  ANALOG_UpdateInputValue
+0    240   2    6   1343  6.8  ANALOG_UpdateOutputValue
+0    142   1    5    442  7.5  DIGITAL_UpdateInputState
+0     96   1    5    313  6.3  DIGITAL_UpdateOutputState
+0     38   0    6     85  3.6  DIGITAL_GetInputState
+0     92   1    7    210  5.8  DIGITAL_SetOutputState
+0     62   0    0    274  1.9  DIGITAL_Init
+0     92   1    0    270  1.4  LCD_Init
+0     70   0    3    391  4.2  LCD_Gotoxy
+0     14   0    0     37  1.1  LCD_Clear
+0     94   1    3    302  4.2  LCD_Process
+0     22   0    1     59  1.2  lcd_putchar
+0     22   0    0     72  1.2  lcd_enable
+0     98   1    4    231  2.8  lcd_send_4bit_data
+0     40   0    4    110  0.6  lcd_send_command
+0    242   2    0    800  2.9  SYSTEM_Init
+0     30   0    0             @const1094
+0     30   0    0             @const1095
+0     30   0    0             @const1096
+0     30   0    0             @const1097
+0     24   0    2    112  3.0  SYSTEM_Process10ms
+0    410   3    5   1769  6.9  system_control_auto
+0    730   5    3   2169  5.4  SYSTEM_Process100ms
+0     30   0    0             @const1112
+0     14   0    1             @SPRINTF
+0     30   0    0             @const1116
+0     28   0    0             @const1117
+0    262   2    0             @PRINTFD16_1114
+0     28   0    0             @const1121
+0     30   0    0             @const1122
+0    182   1    0    940  3.4  SYSTEM_Process500ms
+0      2   0    0     15  0.0  SYSTEM_Process1000ms
+0    360   2    0   1479  3.4  can_init
+0     60   0    0    262  2.3  can_set_baud
+0     28   0    3     83  2.9  can_set_mode
+0    174   1   14    721  7.2  can_set_id
+0    146   1    1    458  3.8  can_set_buffer_size
+0     46   0    7    155  3.6  can_enable_filter
+0    344   2    2   1406  4.9  can_associate_filter_to_buffer
+ Inline        22  13280 11.4  can_getd
+0    130   1   15    698  7.2  can_get_id
+0    224   2    1   1205  5.4  can_enable_b_transfer
+0     56   0    0    287  3.3  can_config_DMA
+0     32   0    0      5  1.0  timer2_isr
+0     46   0    0     62  1.7  timer3_isr
+0     32   0    0      5  1.0  rda_isr
+0     32   0    0      5  1.0  rda2_isr
+0   1760  12    3   1885  7.6  MAIN
+ Inline         0             @cinit1
+
+Program metrics:
+    Functions               39
+    Statements              1547
+    Comments                1471
+    Volume (V)              50665
+    Difficulty (D)          146.1
+    Effort to implement (E) 7403090
+    Time to implement (T)   114 hours, 15 minutes
+    Est Delivered Bugs (B)  13
+    Cyclomatic Complexity   163
+    Maintainability (MI)    69
+
+ Segment     Used  Free
+-----------  ----  ----
+00000-00002     4  0  
+00004-001FE   508  0  
+00200-0FFFE  6822  58202  
+10000-157FE     0  22528  
+
+
+

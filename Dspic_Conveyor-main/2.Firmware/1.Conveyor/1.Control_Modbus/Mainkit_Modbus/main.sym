@@ -1,0 +1,123 @@
+W0      @SCRATCH
+W0L     _RETURN_
+W0      @delay_ms1.P1
+W0 -W1  @READ_ROM_MEMORY.P2
+W0      @delay_us1.P3
+W0 -W1  @DIV3232B.P4
+W1      @SCRATCH
+W1      @READ_PACKED_MEMORY.P1
+W1      @WRITE_PACKED_MEMORY.P2
+W2      @WRITE_PACKED_MEMORY.P1
+W2      @READ_ROM_MEMORY.P2
+W2      @READ_PACKED_MEMORY.P3
+W2 -W3  @DIV3232B.P4
+W3      @READ_PACKED_MEMORY.P1
+W3      @READ_ROM_MEMORY.P2
+W3      @WRITE_PACKED_MEMORY.P3
+800-801 rs232_errors
+802-803 strtok.save
+804-807 systick
+808-80B speed_control
+80C-80F speed_setup
+810     state_display
+811     send_mess
+812-821 matrix_key
+822     count_blink
+823.0   state_blink
+824-863 modbus_rx_buff
+864-8A3 modbus_tx_buff
+8A4     modbus_rx_count
+8A5     modbus_tx_count
+8A6     modbus_timeout
+8A8-8AB systick10ms
+8AC-8AF systick200ms
+8B0-8B1 display_7seg.num
+8B0     KeyPad_Process.g_key
+8B2     read_key.row
+8B2     display_7seg.nghin
+8B3     read_key.column
+8B3     display_7seg.tram
+8B4     low_row.row
+8B4     display_7seg.chuc
+8B4     MODBUS_WriteRegister.addr_slave
+8B5     MODBUS_WriteRegister.rx_count_taget
+8B5     display_7seg.donvi
+8B6-8B7 MODBUS_WriteRegister.addr_res
+8B8-8B9 MODBUS_WriteRegister.value
+8B8     convert.num
+8BA-8BB MODBUS_WriteRegister.crc_tx
+8C0-8C1 modbus_transmitData.pData
+8C0-8C1 modbus_crc.pData
+8C2     modbus_transmitData.length
+8C2     modbus_crc.length
+8C3     modbus_transmitData.i
+8C3     modbus_crc.i
+8C4-8C5 modbus_crc.temp
+8C6-8C7 modbus_crc.temp2
+8C8-8C9 modbus_crc.flag
+8CA     modbus_crc.j
+4780-47FF Stack
+
+ROM Allocation:
+000200  MODBUS_TickCheckMs
+000208  timer3_isr
+000238  @delay_ms1
+000248  MODBUS_Init
+000264  convert
+0003AC  display_7seg
+000496  Display_Process
+0004FE  low_row
+00056E  read_key
+000674  KeyPad_Process
+000714  modbus_crc
+000774  modbus_transmitData
+0007B8  MODBUS_WriteRegister
+00089C  MAIN
+00089C  @cinit1
+0008E0  @cinit2
+0136  check_key
+032E  check_key
+
+Project Directory:
+    E:\2021\Dspic_Conveyor\2.Firmware\1.Conveyor\1.Control_Modbus\Mainkit_Modbus\
+
+Project Files:
+    main.c                                                  [03-May-21 09:15  CRC=1B750C71]
+    main.h                                                  [03-May-21 09:17  CRC=B516032E]
+    C:\Program Files (x86)\PICC\Devices\33FJ128MC706.h      [18-Apr-14 16:58  CRC=8B35BDC2]
+    C:\Program Files (x86)\PICC\Drivers\stdint.h            [30-Dec-08 09:01  CRC=9F7F640F]
+    C:\Program Files (x86)\PICC\Drivers\stdbool.h           [21-May-12 10:29  CRC=815AEDE8]
+    C:\Program Files (x86)\PICC\Drivers\stdio.h             [31-Jul-07 13:24  CRC=4E4534F4]
+    C:\Program Files (x86)\PICC\Drivers\string.h            [10-Apr-14 09:04  CRC=662B2714]
+    C:\Program Files (x86)\PICC\Drivers\stddef.h            [16-Jul-10 09:27  CRC=897CEC6C]
+    C:\Program Files (x86)\PICC\Drivers\ctype.h             [03-Jan-08 13:55  CRC=2D1F019F]
+    keyboard.c                                              [09-May-21 14:53  CRC=156CDFC6]
+    display.c                                               [03-May-21 00:11  CRC=3138966B]
+    lib_modbus_master.c                                     [25-Apr-21 09:52  CRC=2AF8F3C1]
+    lib_modbus_master.h                                     [30-Apr-21 12:53  CRC=8E9CAC55]
+
+Source signature=767F2C07
+
+Units:
+    main (main)
+
+Compiler Settings:
+    Processor:      DSPIC33FJ128MC706
+    Pointer Size:   16
+    ADC Range:      0-65535
+    Opt Level:      9
+    Short,Int,Long: SIGNED: 8,16,32
+    Float,Double:   32,64
+    Compile Mode:       CCS5
+
+Output Files:
+    XREF file:   main.xsym
+    Errors:      main.err
+    Ext Symbols: main.esym
+    INHX8:       main.hex
+    Symbols:     main.sym
+    List:        main.lst
+    Debug/COFF:  main.cof
+    Project:     main.ccspjt
+    Call Tree:   main.tre
+    Statistics:  main.STA

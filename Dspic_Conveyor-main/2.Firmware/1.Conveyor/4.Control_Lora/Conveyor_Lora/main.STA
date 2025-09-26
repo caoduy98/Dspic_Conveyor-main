@@ -1,0 +1,126 @@
+
+ROM used:   6542/88064 (7%)
+            6542/88064 (7%) including unused fragments
+
+            2.0 Average locations per line
+            11.1 Average locations per statement
+
+RAM used:   322/16384 (2%) at main() level
+            460/16384 (3%) worst case
+
+Stack used: 82 worst case (30 in main + 52 for interrupts)
+Stack size: 128
+
+Lines Stmts  %   Files
+----- ----- ---  -----
+  142    51   9  main.c
+   58     0   0  main.h
+  965     0   0  C:\Program Files (x86)\PICC\Devices\33FJ128MC706.h
+  472   198  34  system.c
+  423     0   0  C:\Program Files (x86)\PICC\Drivers\string.h
+   32     0   0  C:\Program Files (x86)\PICC\Drivers\stddef.h
+   28     0   0  C:\Program Files (x86)\PICC\Drivers\ctype.h
+   91    36   6  system.h
+  163     0   0  C:\Program Files (x86)\PICC\Drivers\stdint.h
+   34     0   0  C:\Program Files (x86)\PICC\Drivers\stdbool.h
+   90    40   7  analog.c
+   17     0   0  analog.h
+   91    38   6  digital.c
+   72     0   0  digital.h
+  147    66  11  lcd_4bit.c
+   13     0   0  lcd_4bit.h
+  280   162  27  sx1278.c
+  226     0   0  sx1278.h
+----- -----
+ 3344   591 Total
+
+Page ROM  %  RAM    Vol Diff  Functions:
+---- --- --- ---    --- ----  ----------
+0     16   0    2             @delay_ms1
+0     50   0    8    206  3.2  target_init
+0     30   0    0    134  2.2  ANALOG_Init
+0      2   0    0      5  1.0  ANALOG_UpdateInputValue
+0    240   2    6   1343  6.8  ANALOG_UpdateOutputValue
+0    142   1    5    442  7.5  DIGITAL_UpdateInputState
+0     96   1    5    313  6.3  DIGITAL_UpdateOutputState
+0     38   0    6     85  3.6  DIGITAL_GetInputState
+0     92   1    7    210  5.8  DIGITAL_SetOutputState
+0     62   0    0    274  1.9  DIGITAL_Init
+0    112   1    0    375  1.9  LCD_Init
+0     70   1    3    391  4.2  LCD_Gotoxy
+0     14   0    0     37  1.1  LCD_Clear
+0     94   1    3    302  4.2  LCD_Process
+0     22   0    1     59  1.2  lcd_putchar
+0     22   0    0     72  1.2  lcd_enable
+0     98   1    4    231  2.8  lcd_send_4bit_data
+0     40   0    4    110  0.6  lcd_send_command
+0    242   2    0    800  2.9  SYSTEM_Init
+0     30   0    0             @const1091
+0     30   0    0             @const1092
+0     30   0    0             @const1093
+0     30   0    0             @const1094
+0     24   0    2    112  3.0  SYSTEM_Process10ms
+0    410   3    5   1769  6.9  system_control_auto
+0    728   6    3   2135  5.4  SYSTEM_Process100ms
+0     30   0    0             @const1109
+0     14   0    1             @SPRINTF
+0     30   0    0             @const1113
+0     28   0    0             @const1114
+0    262   2    0             @PRINTFD16_1111
+0     28   0    0             @const1118
+0     30   0    0             @const1119
+0    182   1    0    940  3.4  SYSTEM_Process500ms
+0      2   0    0     21  0.0  SYSTEM_Process1000ms
+0     16   0    0             @const1127
+0     20   0    0             @const1129
+0     22   0    0             @const1131
+0     16   0    0             @const1133
+0     14   0    0             @const1135
+0     86   1    4    327  5.4  write_spi_data
+0     90   1    4    422  5.7  read_spi_data
+0      8   0    4     24  1.2  SX1278_hw_DelayMs
+0     40   0    0     88  1.2  SX1278_hw_Reset
+0     38   0    4    187  3.2  SX1278_SPIRead
+0     48   0    7    176  2.7  SX1278_SPIWrite
+0     82   1   10    387  6.6  SX1278_SPIBurstRead
+0     92   1   10    404  7.1  SX1278_SPIBurstWrite
+0     30   0    5     79  2.9  SX1278_sleep
+0     32   0    5     79  2.9  SX1278_standby
+0     18   0    2     48  1.9  SX1278_entryLoRa
+0     18   0    2     48  1.9  SX1278_clearLoRaIrq
+0    742   6   11   2633  8.4  SX1278_config
+0    178   1    0             @DIV6464A
+0     98   1    3    313  2.3  SX1278_LoRaEntryRx
+0     74   1    7    289  4.6  SX1287_GetRxPacket
+0     88   1   19    402  3.3  SX1278_init
+0     32   0    0      5  1.0  timer2_isr
+0     46   0    0     62  1.7  timer3_isr
+0     32   0    0      5  1.0  rda_isr
+0     32   0    0      5  1.0  ic7_isr
+0     32   0    0      5  1.0  ic8_isr
+0     32   0    0      5  1.0  rda2_isr
+0     58   0    0    117  2.6  ext1_isr
+0    546   4    3   1518  7.8  MAIN
+ Inline         0             @cinit1
+
+Program metrics:
+    Functions               47
+    Statements              591
+    Comments                424
+    Volume (V)              32464
+    Difficulty (D)          144.4
+    Effort to implement (E) 4688800
+    Time to implement (T)   72 hours, 21 minutes
+    Est Delivered Bugs (B)  9
+    Cyclomatic Complexity   65
+    Maintainability (MI)    46
+
+ Segment     Used  Free
+-----------  ----  ----
+00000-00002     4  0  
+00004-001FE   508  0  
+00200-0FFFE  6030  58994  
+10000-157FE     0  22528  
+
+
+

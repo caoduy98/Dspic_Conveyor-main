@@ -1,0 +1,5 @@
+>>> Warning 202 "D:\file khác\Dspic_Conveyor-main\Dspic_Conveyor-main\2.Firmware\4.TestKit\Bluetoolth\hc05.c" Line 10(164,171): Variable never used:   hc_addr
+>>> Warning 202 "main.c" Line 16(20,22): Variable never used:   aa
+      Memory usage:   ROM=2%      RAM=2% - 2%
+      0 Errors,  2 Warnings.
+Build Successful.

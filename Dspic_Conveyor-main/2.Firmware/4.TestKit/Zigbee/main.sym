@@ -1,0 +1,143 @@
+W0      @SCRATCH
+W0L     _RETURN_
+W0 -W1  @PRINTFD32_946.P1
+W0 -W1  @READ_ROM_MEMORY.P2
+W0 -W1  @DIV3232B.P3
+W0      @delay_ms1.P4
+W0      @delay_us1.P5
+W0L     @SPRINTF.P6
+W1      @SCRATCH
+W1      @WRITE_PACKED_MEMORY.P1
+W1      @READ_PACKED_MEMORY.P2
+W2      @READ_PACKED_MEMORY.P1
+W2 -W3  @DIV3232B.P2
+W2      @READ_ROM_MEMORY.P3
+W2      @WRITE_PACKED_MEMORY.P4
+W3      @WRITE_PACKED_MEMORY.P1
+W3      @READ_ROM_MEMORY.P2
+W3      @READ_PACKED_MEMORY.P3
+W4      @PRINTFD32_946.P1
+800-801 myShortAdd
+802-803 myScShortAdd
+804-807 myLongAddL
+808-80B myLongAddH
+80C-80D myPANID
+80E     mychannel
+80F     statHandleIt
+810-81E rxbuffer
+81F     data
+820-823 data_rec
+824-832 txbuffer
+834-835 systick100
+836-837 systick1000
+838-839 value
+83A-84D buf_lcd
+84E-84F @sprintf_string
+850     mrf_set_channel.channel
+850-851 lcd_puts.s
+850     lcd_gotoxy.x
+850-851 HAL_Delay.ms
+850     MRF24J40ME_Process.set_framelength
+850-851 mrf_address_rf.shortAddr
+851     lcd_gotoxy.y
+851     MRF24J40ME_Process.framelength
+852     MRF24J40ME_Process.pan_id_low
+852-855 mrf_address_rf.longAddrHigh
+852     lcd_gotoxy.address
+853     MRF24J40ME_Process.pan_id_high
+854-855 MRF24J40ME_Process.pan_id
+856     MRF24J40ME_Process.j
+856-859 mrf_address_rf.longAddrLow
+856-857 lcd_putchar.cX
+856-857 spi_write_long_address.addr
+857     MRF24J40ME_Process.read_crc_low
+858     spi_write_long_address.value
+858     MRF24J40ME_Process.read_crc_high
+85A     lcd_send_command.cX
+85A-85B MRF24J40ME_Process.crc_return
+85A-85B mrf_address_rf.panID
+85C     spi_read_short_address.addr
+85D     spi_read_short_address.ret_reg
+860     lcd_send_4bit_data.cX
+862-863 spi_read_long_address.addr
+864     spi_read_long_address.ret_reg
+866     read_spi_data.spi_data
+866-869 delay_loop_us.us
+867     read_spi_data.i
+86E     spi_write_short_address.addr
+86F     spi_write_short_address.value
+872     write_spi_data.data
+873     write_spi_data.i
+4780-47FF Stack
+
+ROM Allocation:
+000200  @const943.call
+000218  @const944.call
+000234  timer3_isr
+000258  MRF24J40ME_InterruptHandle
+00025E  ext2_isr
+000286  @delay_ms1
+000296  lcd_send_4bit_data
+0002F8  lcd_enable
+00030E  lcd_send_command
+000336  lcd_init
+000392  lcd_gotoxy
+0003D8  lcd_putchar
+0003EE  HAL_Delay
+0003F6  write_spi_data
+00044C  spi_write_short_address
+00046A  mrf_address_rf
+000578  @delay_us1
+00058A  delay_loop_us
+000592  spi_write_long_address
+0005DA  read_spi_data
+000634  spi_read_long_address
+000688  mrf_set_channel
+0006C8  MRF24J40ME_Init
+000880  spi_read_short_address
+0008AA  MRF24J40ME_Process
+0009CA  @SPRINTF
+0009D8  @DIV3232B
+000A1C  @PRINTFD32_946
+000B40  lcd_puts
+000B5E  MAIN
+000B5E  @cinit1
+000B9A  @cinit2
+
+Project Directory:
+    C:\Users\ngocm\Dropbox\Dspic_Conveyor\2.Firmware\4.TestKit\Zigbee\
+
+Project Files:
+    main.c                                                  [24-Apr-21 23:51  CRC=99F5C0BA]
+    main.h                                                  [24-Apr-21 23:50  CRC=222849F7]
+    ..\..\..\..\..\..\..\Program Files (x86)\PICC\Devices\33FJ128MC706.h [18-Apr-14 16:58  CRC=8B35BDC2]
+    lcd_4bit.c                                              [13-Mar-21 22:48  CRC=77636269]
+    mrf24j40.c                                              [24-Apr-21 23:47  CRC=6B67BE1C]
+    mrf24j40.h                                              [11-Apr-21 12:02  CRC=CB0FAF1D]
+    ..\..\..\..\..\..\..\Program Files (x86)\PICC\Drivers\stdint.h [30-Dec-08 09:01  CRC=9F7F640F]
+
+Source signature=342D6033
+
+Units:
+    main (main)
+
+Compiler Settings:
+    Processor:      DSPIC33FJ128MC706
+    Pointer Size:   16
+    ADC Range:      0-65535
+    Opt Level:      9
+    Short,Int,Long: SIGNED: 8,16,32
+    Float,Double:   32,64
+    Compile Mode:       CCS5
+
+Output Files:
+    XREF file:   main.xsym
+    Errors:      main.err
+    Ext Symbols: main.esym
+    INHX8:       main.hex
+    Symbols:     main.sym
+    List:        main.lst
+    Debug/COFF:  main.cof
+    Project:     main.ccspjt
+    Call Tree:   main.tre
+    Statistics:  main.STA

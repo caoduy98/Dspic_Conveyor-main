@@ -1,0 +1,52 @@
+
+ROM used:   1334/88064 (2%)
+            1334/88064 (2%) including unused fragments
+
+            1.1 Average locations per line
+            14.2 Average locations per statement
+
+RAM used:   217/16384 (1%) at main() level
+            227/16384 (1%) worst case
+
+Stack used: 48 worst case (10 in main + 38 for interrupts)
+Stack size: 128
+
+Lines Stmts  %   Files
+----- ----- ---  -----
+   81    94 100  main.c
+   32     0   0  main.h
+  965     0   0  ..\..\..\..\..\..\..\Program Files (x86)\PICC\Devices\33FJ128MC706.h
+  163     0   0  ..\..\..\..\..\..\..\Program Files (x86)\PICC\Drivers\stdint.h
+----- -----
+ 1241    94 Total
+
+Page ROM  %  RAM    Vol Diff  Functions:
+---- --- --- ---    --- ----  ----------
+0     42   2    0     59  2.6  timer3_isr
+0    222   8    0    110  2.5  MAIN
+0     78   3    6    208  5.0  display
+0    240   9    4    956  3.4  scan_column
+0    240   9    4    956  3.4  putData_row
+ Inline         0             @cinit1
+
+Program metrics:
+    Functions               5
+    Statements              94
+    Comments                191
+    Volume (V)              3040
+    Difficulty (D)          17.5
+    Effort to implement (E) 53178
+    Time to implement (T)   49 minutes
+    Est Delivered Bugs (B)  0
+    Cyclomatic Complexity   18
+    Maintainability (MI)    82
+
+ Segment     Used  Free
+-----------  ----  ----
+00000-00002     4  0  
+00004-001FE   508  0  
+00200-0FFFE   822  64202  
+10000-157FE     0  22528  
+
+
+

@@ -1,0 +1,223 @@
+W0      @SCRATCH
+W0L     _RETURN_
+W0L     @SPRINTF.P1
+W0 -W1  @READ_ROM_MEMORY.P2
+W0      @delay_ms1.P3
+W0 -W1  @DIV3232B.P4
+W0      @delay_us1.P5
+W0      @PRINTFD16_1109.P6
+W1      @SCRATCH
+W1      @READ_PACKED_MEMORY.P1
+W1      @WRITE_PACKED_MEMORY.P2
+W2      @READ_PACKED_MEMORY.P1
+W2 -W3  @DIV3232B.P2
+W2      @READ_ROM_MEMORY.P3
+W2      @WRITE_PACKED_MEMORY.P4
+W3      @READ_PACKED_MEMORY.P1
+W3      @READ_ROM_MEMORY.P2
+W3      @WRITE_PACKED_MEMORY.P3
+W4      @PRINTFD16_1109.P1
+800-801 rs232_errors
+802-803 strtok.save
+804-807 analog_input_value
+808-80B analog_output_value
+80C-80E digital_input_state
+80F     last_state_ss_first
+810-812 digital_output_state
+813     last_state_ss_magnetic
+814-827 lcd_line1
+828-83B lcd_line2
+83C-83D speed_conveyor
+83E-83F all_object
+840-841 magnetic_object
+842-84B vtarget_magnetic
+84C-855 vtarget_tray_normal
+856-85F vtarget_tray_magnetic
+860-865 target_magnetic
+866-86B target_tray_normal
+86C-871 target_tray_magnetic
+872     count_full_tray
+873.0   is_full_tray
+873.1   run_state
+873.2   set_speed
+873.3   auto_detect_item
+873.4   auto_detect_item_magnetic
+873.5   auto_detect_ss_tray
+874     SYSTEM_Process10ms.count
+875     state_auto
+876-879 systick
+87A-87D auto_last_time_detect_item
+87E-881 auto_wait_tray_item
+882-885 time_wait
+886-887 @sprintf_string
+888-889 myShortAdd
+88A-88B myScShortAdd
+88C-88F myLongAddL
+890-893 myLongAddH
+894-895 myPANID
+896     mychannel
+897     statHandleIt
+898-8A6 rxbuffer
+8A7     data
+8A8-8AB data_rec
+8AC-8BA txbuffer
+8BC-8BD tick10ms
+8BE-8BF tick100ms
+8C0-8C1 tick500ms
+8C2-8C3 tick1000ms
+8C4-8C5 ANALOG_UpdateOutputValue.OutDAC
+8C4     DIGITAL_GetInputState.index
+8C4     MRF24J40ME_Process.set_framelength
+8C4     DIGITAL_SetOutputState.index
+8C4-8C5 HAL_Delay.ms
+8C4     mrf_set_channel.channel
+8C4     LCD_Process.i
+8C4-8C5 mrf_address_rf.shortAddr
+8C4-8C5 target_init.target
+8C4     DIGITAL_UpdateOutputState.i
+8C4     DIGITAL_UpdateInputState.i
+8C5     DIGITAL_SetOutputState.state
+8C5     MRF24J40ME_Process.framelength
+8C6     LCD_Gotoxy.x
+8C6     ANALOG_UpdateOutputValue.i
+8C6     MRF24J40ME_Process.pan_id_low
+8C6-8C9 mrf_address_rf.longAddrHigh
+8C6-8C7 target_init.pData
+8C7     MRF24J40ME_Process.pan_id_high
+8C7     LCD_Gotoxy.y
+8C8     lcd_putchar.cX
+8C8     target_init.sizeTarget
+8C8     LCD_Gotoxy.address
+8C8-8C9 MRF24J40ME_Process.pan_id
+8CA     lcd_send_command.cX
+8CA     MRF24J40ME_Process.j
+8CA-8CD mrf_address_rf.longAddrLow
+8CA-8CB spi_write_long_address.addr
+8CB     MRF24J40ME_Process.read_crc_low
+8CC     spi_write_long_address.value
+8CC     MRF24J40ME_Process.read_crc_high
+8CE-8CF MRF24J40ME_Process.crc_return
+8CE-8CF mrf_address_rf.panID
+8D0     lcd_send_4bit_data.cX
+8D0     spi_read_short_address.addr
+8D1     spi_read_short_address.ret_reg
+8D6-8D7 spi_read_long_address.addr
+8D8     spi_read_long_address.ret_reg
+8DA     read_spi_data.spi_data
+8DA-8DD delay_loop_us.us
+8DB     read_spi_data.i
+8E2     spi_write_short_address.addr
+8E3     spi_write_short_address.value
+8E6     write_spi_data.data
+8E7     write_spi_data.i
+4780-47FF Stack
+
+ROM Allocation:
+000200  @const1089.call
+00021E  @const1090.call
+00023C  @const1091.call
+00025A  @const1092.call
+000278  @const1107.call
+000296  @const1111.call
+0002B4  @const1112.call
+0002D0  @const1116.call
+0002EC  @const1117.call
+00030A  timer2_isr
+00032A  timer3_isr
+000358  rda_isr
+000378  ic7_isr
+000398  ic8_isr
+0003B8  rda2_isr
+0003D8  MRF24J40ME_InterruptHandle
+0003DE  ext2_isr
+000406  ANALOG_Init
+000424  DIGITAL_UpdateInputState
+0004B2  DIGITAL_UpdateOutputState
+000512  DIGITAL_Init
+000550  target_init
+000582  lcd_send_4bit_data
+0005E4  lcd_enable
+0005FA  lcd_send_command
+000622  LCD_Init
+00067E  LCD_Clear
+00068C  LCD_Gotoxy
+0006D2  lcd_putchar
+0006E8  LCD_Process
+000746  @delay_ms1
+000756  DIGITAL_SetOutputState
+0007B2  DIGITAL_GetInputState
+0007D8  SYSTEM_Init
+0008CA  HAL_Delay
+0008D2  write_spi_data
+000928  spi_write_short_address
+000946  mrf_address_rf
+000A54  @delay_us1
+000A66  delay_loop_us
+000A6E  spi_write_long_address
+000AB6  read_spi_data
+000B10  spi_read_long_address
+000B64  mrf_set_channel
+000BA4  MRF24J40ME_Init
+000D5C  spi_read_short_address
+000D86  MRF24J40ME_Process
+000EBC  ANALOG_UpdateInputValue
+000EBE  SYSTEM_Process10ms
+000ED6  system_control_auto
+001070  @SPRINTF
+00107E  @PRINTFD16_1109
+001184  SYSTEM_Process100ms
+00145E  ANALOG_UpdateOutputValue
+00154E  SYSTEM_Process500ms
+001604  SYSTEM_Process1000ms
+001606  @cinit1
+001606  MAIN
+0016A4  @cinit2
+
+Project Directory:
+    E:\2021\Dspic_Conveyor\2.Firmware\1.Conveyor\5.Control_Zigbee\Conveyor_Zigbee\
+
+Project Files:
+    main.c                                                  [09-May-21 16:59  CRC=68128242]
+    main.h                                                  [09-May-21 17:05  CRC=3D773CE6]
+    C:\Program Files (x86)\PICC\Devices\33FJ128MC706.h      [18-Apr-14 16:58  CRC=8B35BDC2]
+    system.c                                                [09-May-21 17:00  CRC=0D13E573]
+    C:\Program Files (x86)\PICC\Drivers\string.h            [10-Apr-14 09:04  CRC=662B2714]
+    C:\Program Files (x86)\PICC\Drivers\stddef.h            [16-Jul-10 09:27  CRC=897CEC6C]
+    C:\Program Files (x86)\PICC\Drivers\ctype.h             [03-Jan-08 13:55  CRC=2D1F019F]
+    system.h                                                [20-Mar-21 16:16  CRC=D6D7F297]
+    C:\Program Files (x86)\PICC\Drivers\stdint.h            [30-Dec-08 09:01  CRC=9F7F640F]
+    C:\Program Files (x86)\PICC\Drivers\stdbool.h           [21-May-12 10:29  CRC=815AEDE8]
+    analog.c                                                [30-Apr-21 08:36  CRC=9A6B5DD6]
+    analog.h                                                [04-Apr-21 08:41  CRC=D8102B21]
+    digital.c                                               [09-May-21 17:00  CRC=09C0F8C9]
+    digital.h                                               [30-Apr-21 07:42  CRC=3A1844B1]
+    lcd_4bit.c                                              [03-May-21 11:54  CRC=C9C3299E]
+    lcd_4bit.h                                              [03-May-21 11:54  CRC=D872A938]
+    mrf24j40.c                                              [09-May-21 17:05  CRC=E784F16E]
+    mrf24j40.h                                              [11-Apr-21 12:49  CRC=CB0FAF1D]
+
+Source signature=287BA4F9
+
+Units:
+    main (main)
+
+Compiler Settings:
+    Processor:      DSPIC33FJ128MC706
+    Pointer Size:   16
+    ADC Range:      0-255
+    Opt Level:      9
+    Short,Int,Long: SIGNED: 8,16,32
+    Float,Double:   32,64
+    Compile Mode:       CCS5
+
+Output Files:
+    XREF file:   main.xsym
+    Errors:      main.err
+    Ext Symbols: main.esym
+    INHX8:       main.hex
+    Symbols:     main.sym
+    List:        main.lst
+    Debug/COFF:  main.cof
+    Project:     main.ccspjt
+    Call Tree:   main.tre
+    Statistics:  main.STA

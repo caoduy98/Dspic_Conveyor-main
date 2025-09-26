@@ -1,0 +1,4 @@
+>>> Warning 202 "main.c" Line 13(9,23): Variable never used:   rs232_tx_count
+      Memory usage:   ROM=2%      RAM=2% - 2%
+      0 Errors,  1 Warnings.
+Build Successful.

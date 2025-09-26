@@ -1,0 +1,195 @@
+W0      @SCRATCH
+W0L     _RETURN_
+W0 -W1  @READ_ROM_MEMORY.P1
+W0      @delay_us1.P2
+W0 -W1  @DIV3232B.P3
+W0L     @SPRINTF.P4
+W0      @PRINTFD16_1116.P5
+W0      @delay_ms1.P6
+W0 -W1  @SPI_XFERM_1.P7
+W1      @SCRATCH
+W1      @READ_PACKED_MEMORY.P1
+W1      @WRITE_PACKED_MEMORY.P2
+W2 -W3  @DIV3232B.P1
+W2      @WRITE_PACKED_MEMORY.P2
+W2      @READ_ROM_MEMORY.P3
+W2      @READ_PACKED_MEMORY.P4
+W2      @SPI_XFERM_1.P5
+W3      @READ_PACKED_MEMORY.P1
+W3      @READ_ROM_MEMORY.P2
+W3      @WRITE_PACKED_MEMORY.P3
+W4      @PRINTFD16_1116.P1
+800-801 rs232_errors
+802-803 strtok.save
+804-807 analog_input_value
+808-80B analog_output_value
+80C-80E digital_input_state
+80F     last_state_ss_first
+810-812 digital_output_state
+813     last_state_ss_magnetic
+814-827 lcd_line1
+828-83B lcd_line2
+83C-83D speed_conveyor
+83E-83F distance
+840-841 all_object
+842-843 magnetic_object
+844-84D vtarget_magnetic
+84E-857 vtarget_tray_normal
+858-861 vtarget_tray_magnetic
+862-867 target_magnetic
+868-86D target_tray_normal
+86E-873 target_tray_magnetic
+874     count_full_tray
+875.0   is_full_tray
+875.1   run_state
+875.2   set_speed
+875.3   auto_detect_item
+875.4   auto_detect_item_magnetic
+875.5   auto_detect_ss_tray
+876     SYSTEM_Process10ms.count
+877     state_auto
+878-87B systick
+87C-87F auto_last_time_detect_item
+880-883 auto_wait_tray_item
+884-887 time_wait
+888-889 @sprintf_string
+88A-8A9 hc_addr
+8AA-8E9 hc_rx_data
+8EA-929 hc_tx_data
+92A     hc_rx_count
+92B     hc_command_length
+92C-94B hc_command
+94C     tickBT
+94D     char_rx
+94E-950 Res_OK
+952-953 tick10ms
+954-955 tick100ms
+956-957 tick500ms
+958-959 tick1000ms
+95A     DIGITAL_SetOutputState.index
+95A-95B ANALOG_UpdateOutputValue.OutDAC
+95A     HC05_GetChar.data
+95A     DIGITAL_UpdateOutputState.i
+95A     DIGITAL_GetInputState.index
+95A     LCD_Process.i
+95A     HC05_Process.len_tx
+95A     DIGITAL_UpdateInputState.i
+95A-95B target_init.target
+95B     DIGITAL_SetOutputState.state
+95C-95D target_init.pData
+95C     LCD_Gotoxy.x
+95C-95D HC05_SendData.pData
+95C     ANALOG_UpdateOutputValue.i
+95D     LCD_Gotoxy.y
+95E     lcd_putchar.cX
+95E     target_init.sizeTarget
+95E-95F HC05_SendData.length
+95E     LCD_Gotoxy.address
+960     lcd_send_command.cX
+960-961 HC05_SendData.i
+966     lcd_send_4bit_data.cX
+968     @PUTCHAR_4_.P1
+4780-47FF Stack
+
+ROM Allocation:
+000200  @const1096.call
+00021E  @const1097.call
+00023C  @const1098.call
+00025A  @const1099.call
+000278  @const1114.call
+000296  @const1118.call
+0002B4  @const1119.call
+0002D0  @const1123.call
+0002EC  @const1124.call
+00030A  timer2_isr
+00032A  timer3_isr
+000358  rda_isr
+000378  ic7_isr
+000398  ic8_isr
+0003B8  rda2_isr
+0003D8  ANALOG_Init
+0003F6  DIGITAL_UpdateInputState
+000484  DIGITAL_UpdateOutputState
+0004E4  DIGITAL_Init
+000522  target_init
+000554  lcd_send_4bit_data
+0005B6  lcd_enable
+0005CC  lcd_send_command
+0005F4  LCD_Init
+000650  LCD_Clear
+00065E  LCD_Gotoxy
+0006A4  lcd_putchar
+0006BA  LCD_Process
+000718  @delay_ms1
+000728  DIGITAL_SetOutputState
+000784  DIGITAL_GetInputState
+0007AA  SYSTEM_Init
+00089C  HC05_ClearRxBuffer
+0008A8  HC05_Init
+0008C0  @GETCH_4_
+0008E8  HC05_GetChar
+00090C  @SPRINTF
+00091A  @PRINTFD16_1116
+000A20  @PUTCHAR_4_
+000A46  HC05_SendData
+000A6C  HC05_Process
+000B1A  ANALOG_UpdateInputValue
+000B1C  SYSTEM_Process10ms
+000B34  system_control_auto
+000CCE  SYSTEM_Process100ms
+000FA8  ANALOG_UpdateOutputValue
+001098  SYSTEM_Process500ms
+00114E  SYSTEM_Process1000ms
+001150  @cinit1
+001150  MAIN
+0011DC  @cinit2
+
+Project Directory:
+    E:\2021\Dspic_Conveyor\2.Firmware\1.Conveyor\3.Control_Bluetooth\Conveyor_Bluetooth\
+
+Project Files:
+    main.c                                                  [09-May-21 17:14  CRC=6104C300]
+    main.h                                                  [09-May-21 16:54  CRC=A0F12CD0]
+    C:\Program Files (x86)\PICC\Devices\33FJ128MC706.h      [18-Apr-14 16:58  CRC=8B35BDC2]
+    system.c                                                [09-May-21 17:22  CRC=410B315D]
+    C:\Program Files (x86)\PICC\Drivers\string.h            [10-Apr-14 09:04  CRC=662B2714]
+    C:\Program Files (x86)\PICC\Drivers\stddef.h            [16-Jul-10 09:27  CRC=897CEC6C]
+    C:\Program Files (x86)\PICC\Drivers\ctype.h             [03-Jan-08 13:55  CRC=2D1F019F]
+    system.h                                                [30-Apr-21 11:51  CRC=F37AE89F]
+    C:\Program Files (x86)\PICC\Drivers\stdint.h            [30-Dec-08 09:01  CRC=9F7F640F]
+    C:\Program Files (x86)\PICC\Drivers\stdbool.h           [21-May-12 10:29  CRC=815AEDE8]
+    C:\Program Files (x86)\PICC\Drivers\stdio.h             [31-Jul-07 13:24  CRC=4E4534F4]
+    analog.c                                                [30-Apr-21 08:36  CRC=9A6B5DD6]
+    analog.h                                                [04-Apr-21 08:41  CRC=D8102B21]
+    digital.c                                               [09-May-21 17:13  CRC=30D41308]
+    digital.h                                               [30-Apr-21 07:42  CRC=3A1844B1]
+    lcd_4bit.c                                              [30-Apr-21 11:51  CRC=C9C3299E]
+    lcd_4bit.h                                              [30-Apr-21 11:51  CRC=D872A938]
+    hc05.c                                                  [09-May-21 16:52  CRC=F5E72907]
+    hc05.h                                                  [04-Apr-21 11:51  CRC=00000000]
+
+Source signature=C31D4025
+
+Units:
+    main (main)
+
+Compiler Settings:
+    Processor:      DSPIC33FJ128MC706
+    Pointer Size:   16
+    ADC Range:      0-255
+    Opt Level:      9
+    Short,Int,Long: SIGNED: 8,16,32
+    Float,Double:   32,64
+    Compile Mode:       CCS5
+
+Output Files:
+    XREF file:   main.xsym
+    Errors:      main.err
+    Ext Symbols: main.esym
+    INHX8:       main.hex
+    Symbols:     main.sym
+    List:        main.lst
+    Debug/COFF:  main.cof
+    Project:     main.ccspjt
+    Call Tree:   main.tre
+    Statistics:  main.STA

@@ -1,0 +1,118 @@
+
+ROM used:   6146/88064 (7%)
+            6146/88064 (7%) including unused fragments
+
+            1.8 Average locations per line
+            10.3 Average locations per statement
+
+RAM used:   323/16384 (2%) at main() level
+            389/16384 (2%) worst case
+
+Stack used: 62 worst case (22 in main + 40 for interrupts)
+Stack size: 128
+
+Lines Stmts  %   Files
+----- ----- ---  -----
+  124    43   7  main.c
+   58     0   0  main.h
+  965     0   0  C:\Program Files (x86)\PICC\Devices\33FJ128MC706.h
+  472   199  33  system.c
+  423     0   0  C:\Program Files (x86)\PICC\Drivers\string.h
+   32     0   0  C:\Program Files (x86)\PICC\Drivers\stddef.h
+   28     0   0  C:\Program Files (x86)\PICC\Drivers\ctype.h
+   91    36   6  system.h
+  163     0   0  C:\Program Files (x86)\PICC\Drivers\stdint.h
+   34     0   0  C:\Program Files (x86)\PICC\Drivers\stdbool.h
+   90    40   7  analog.c
+   17     0   0  analog.h
+   90    38   6  digital.c
+   72     0   0  digital.h
+  144    64  11  lcd_4bit.c
+   13     0   0  lcd_4bit.h
+  321   178  30  mrf24j40.c
+  203     0   0  mrf24j40.h
+----- -----
+ 3340   598 Total
+
+Page ROM  %  RAM    Vol Diff  Functions:
+---- --- --- ---    --- ----  ----------
+0     16   0    2             @delay_ms1
+0     18   0    2             @delay_us1
+0     50   0    8    206  3.2  target_init
+0     30   0    0    134  2.2  ANALOG_Init
+0      2   0    0      5  1.0  ANALOG_UpdateInputValue
+0    240   2    6   1343  6.8  ANALOG_UpdateOutputValue
+0    142   1    5    442  7.5  DIGITAL_UpdateInputState
+0     96   1    5    313  6.3  DIGITAL_UpdateOutputState
+0     38   0    6     85  3.6  DIGITAL_GetInputState
+0     92   1    7    210  5.8  DIGITAL_SetOutputState
+0     62   1    0    274  1.9  DIGITAL_Init
+0     92   1    0    270  1.4  LCD_Init
+0     70   1    3    391  4.2  LCD_Gotoxy
+0     14   0    0     37  1.1  LCD_Clear
+0     94   1    3    302  4.2  LCD_Process
+0     22   0    1     59  1.2  lcd_putchar
+0     22   0    0     72  1.2  lcd_enable
+0     98   1    4    231  2.8  lcd_send_4bit_data
+0     40   0    4    110  0.6  lcd_send_command
+0    242   2    0    800  2.9  SYSTEM_Init
+0     30   0    0             @const1089
+0     30   0    0             @const1090
+0     30   0    0             @const1091
+0     30   0    0             @const1092
+0     24   0    2    112  3.0  SYSTEM_Process10ms
+0    410   3    5   1769  6.9  system_control_auto
+0    730   6    3   2169  5.4  SYSTEM_Process100ms
+0     30   0    0             @const1107
+0     14   0    1             @SPRINTF
+0     30   0    0             @const1111
+0     28   0    0             @const1112
+0    262   2    0    326  2.8  @PRINTFD16_1109
+0     28   0    0     23  0.0  @const1116
+0     30   0    0     24  1.2  @const1117
+0    182   1    0    940  3.4  SYSTEM_Process500ms
+0      2   0    0     23  0.0  SYSTEM_Process1000ms
+0      8   0    4     24  1.2  delay_loop_us
+0      8   0    2     24  1.2  HAL_Delay
+0    440   4    3   1818  4.9  MRF24J40ME_Init
+0      6   0    0     23  1.0  MRF24J40ME_InterruptHandle
+0    310   3    5   1261  7.3  MRF24J40ME_Process
+0     64   1    4    218  5.0  mrf_set_channel
+0    270   2   17    969  2.9  mrf_address_rf
+0     86   1    4    327  5.4  write_spi_data
+0     90   1    4    422  5.7  read_spi_data
+0     72   1    6    247  3.5  spi_write_long_address
+0     84   1    6    279  4.2  spi_read_long_address
+0     30   0    2     98  1.6  spi_write_short_address
+0     42   0    2    149  2.2  spi_read_short_address
+0     32   0    0      5  1.0  timer2_isr
+0     46   0    0     62  1.7  timer3_isr
+0     32   0    0      5  1.0  rda_isr
+0     32   0    0      5  1.0  ic7_isr
+0     32   0    0      5  1.0  ic8_isr
+0     32   0    0      5  1.0  rda2_isr
+0     40   0    0     48  1.1  ext2_isr
+0    508   4    0   1055  4.4  MAIN
+ Inline         0             @cinit1
+
+Program metrics:
+    Functions               47
+    Statements              598
+    Comments                375
+    Volume (V)              32554
+    Difficulty (D)          112.4
+    Effort to implement (E) 3659123
+    Time to implement (T)   56 hours, 28 minutes
+    Est Delivered Bugs (B)  8
+    Cyclomatic Complexity   67
+    Maintainability (MI)    48
+
+ Segment     Used  Free
+-----------  ----  ----
+00000-00002     4  0  
+00004-001FE   508  0  
+00200-0FFFE  5634  59390  
+10000-157FE     0  22528  
+
+
+

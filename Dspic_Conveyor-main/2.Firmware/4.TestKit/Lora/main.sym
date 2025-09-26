@@ -1,0 +1,163 @@
+W0      @SCRATCH
+W0L     _RETURN_
+W0      @PRINTFU16_982.P1
+W0 -W1  @READ_ROM_MEMORY.P2
+W0 -W3  @DIV6464A.P3
+W0      @delay_ms1.P4
+W0 -W1  @DIV3232B.P5
+W0      @delay_us1.P6
+W0L     @SPRINTF.P7
+W1      @SCRATCH
+W1      @READ_PACKED_MEMORY.P1
+W1      @WRITE_PACKED_MEMORY.P2
+W2      @READ_PACKED_MEMORY.P1
+W2      @READ_ROM_MEMORY.P2
+W2 -W3  @DIV3232B.P3
+W2      @WRITE_PACKED_MEMORY.P4
+W3      @READ_ROM_MEMORY.P1
+W3      @READ_PACKED_MEMORY.P2
+W3      @WRITE_PACKED_MEMORY.P3
+W4 -W7  @DIV6464A.P1
+W4      @PRINTFU16_982.P2
+800-803 systick
+804-807 systick100
+808-827 uRxData
+828-83B buf_lcd
+83C-86B SX1278
+86C-88B buffer
+88C-88D @sprintf_string
+88E     MAIN.ret
+890-891 lcd_puts.s
+890     lcd_gotoxy.x
+890-891 SX1278_init.module
+891     lcd_gotoxy.y
+892     lcd_gotoxy.address
+892-899 SX1278_init.frequency
+896-897 lcd_putchar.cX
+89A     SX1278_init.power
+89A     lcd_send_command.cX
+89B     SX1278_init.LoRa_SF
+89C     SX1278_init.LoRa_BW
+89D     SX1278_init.LoRa_CR
+89E     SX1278_init.LoRa_CRC_sum
+89E     lcd_send_4bit_data.cX
+89F     SX1278_init.packetLength
+8B0-8B1 SX1278_config.module
+8B2-8B9 SX1278_config.freq
+8BA-8BC SX1278_config.freq_reg
+8BD     SX1278_config.tmp
+8C0-8C1 SX1278_entryLoRa.module
+8C0-8C1 SX1278_sleep.module
+8C0-8C3 SX1278_hw_DelayMs.time
+8C2-8C3 SX1278_SPIBurstWrite.module
+8C4     SX1278_SPIBurstWrite.addr
+8C5     SX1278_SPIBurstWrite.length
+8C6-8C7 SX1278_SPIBurstWrite.txBuf
+8C8     SX1278_SPIBurstWrite.i
+8F2-8F3 SX1278_LoRaEntryRx.module
+8F4     SX1278_LoRaEntryRx.length
+8F6-8F7 SX1287_GetRxPacket.module
+8F8     SX1287_GetRxPacket.tmp
+8F9     SX1287_GetRxPacket.nByte
+8FE-8FF SX1278_standby.module
+900-901 SX1278_clearLoRaIrq.module
+902-903 SX1278_SPIRead.module
+904     SX1278_SPIRead.addr
+905     SX1278_SPIRead.tmp
+908-909 SX1278_SPIWrite.module
+90A     SX1278_SPIWrite.addr
+90B     SX1278_SPIWrite.cmd
+90C-90D SX1278_SPIBurstRead.module
+90E     SX1278_SPIBurstRead.addr
+90F     SX1278_SPIBurstRead.length
+910-911 SX1278_SPIBurstRead.rxBuf
+912     SX1278_SPIBurstRead.i
+91E     write_spi_data.data
+91F     write_spi_data.i
+922     read_spi_data.spi_data
+923     read_spi_data.i
+4780-47FF Stack
+
+ROM Allocation:
+000200  SX1278_Power.call
+00020C  SX1278_Power.data
+000210  SX1278_SpreadFactor.call
+00021C  SX1278_SpreadFactor.data
+000224  SX1278_LoRaBandwidth.call
+000230  SX1278_LoRaBandwidth.data
+00023A  SX1278_CodingRate.call
+000246  SX1278_CodingRate.data
+00024A  SX1278_CRC_Sum.call
+000256  SX1278_CRC_Sum.data
+000258  @const979.call
+00026E  @const980.call
+000286  timer3_isr
+0002B2  write_spi_data
+000308  read_spi_data
+000362  SX1278_SPIRead
+000388  SX1278_SPIBurstRead
+0003DA  SX1278_SPIWrite
+00040A  SX1278_clearLoRaIrq
+00041C  SX1287_GetRxPacket
+000466  SX1278_standby
+000486  SX1278_LoRaEntryRx
+0004E8  ext1_isr
+000520  @delay_ms1
+000530  lcd_send_4bit_data
+000592  lcd_enable
+0005A8  lcd_send_command
+0005D0  lcd_init
+00062C  lcd_gotoxy
+000672  lcd_putchar
+000688  SX1278_hw_DelayMs
+000690  SX1278_hw_Reset
+0006B8  SX1278_sleep
+0006D6  SX1278_entryLoRa
+0006E8  @DIV6464A
+00079A  SX1278_SPIBurstWrite
+0007F6  SX1278_config
+000ADA  SX1278_init
+000B30  @SPRINTF
+000B3E  @PRINTFU16_982
+000C0A  lcd_puts
+000C28  MAIN
+000C28  @cinit1
+000C3E  @cinit2
+
+Project Directory:
+    E:\2021\Dspic_Conveyor\2.Firmware\4.TestKit\Lora\
+
+Project Files:
+    main.c                                                  [04-May-21 21:45  CRC=940559DA]
+    main.h                                                  [04-May-21 21:20  CRC=6AA3C0C5]
+    C:\Program Files (x86)\PICC\Devices\33FJ128MC706.h      [18-Apr-14 16:58  CRC=8B35BDC2]
+    lcd_4bit.c                                              [13-Mar-21 21:39  CRC=77636269]
+    sx1278.c                                                [04-May-21 21:43  CRC=6D091C6B]
+    sx1278.h                                                [28-Apr-21 21:58  CRC=6568907B]
+    C:\Program Files (x86)\PICC\Drivers\stdint.h            [30-Dec-08 09:01  CRC=9F7F640F]
+
+Source signature=12B2AFCE
+
+Units:
+    main (main)
+
+Compiler Settings:
+    Processor:      DSPIC33FJ128MC706
+    Pointer Size:   16
+    ADC Range:      0-65535
+    Opt Level:      9
+    Short,Int,Long: SIGNED: 8,16,32
+    Float,Double:   32,64
+    Compile Mode:       CCS5
+
+Output Files:
+    XREF file:   main.xsym
+    Errors:      main.err
+    Ext Symbols: main.esym
+    INHX8:       main.hex
+    Symbols:     main.sym
+    List:        main.lst
+    Debug/COFF:  main.cof
+    Project:     main.ccspjt
+    Call Tree:   main.tre
+    Statistics:  main.STA

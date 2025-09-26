@@ -1,0 +1,6 @@
+>>> Warning 203 "E:\2021\Dspic_Conveyor\2.Firmware\1.Conveyor\5.Control_Zigbee\Conveyor_Zigbee\system.c" Line 417(1,1): Condition always TRUE
+>>> Warning 203 "E:\2021\Dspic_Conveyor\2.Firmware\1.Conveyor\5.Control_Zigbee\Conveyor_Zigbee\mrf24j40.c" Line 73(1,1): Condition always TRUE
+>>> Warning 202 "E:\2021\Dspic_Conveyor\2.Firmware\1.Conveyor\5.Control_Zigbee\Conveyor_Zigbee\mrf24j40.c" Line 123(22,32): Variable never used:   crc_return
+      Memory usage:   ROM=7%      RAM=2% - 2%
+      0 Errors,  3 Warnings.
+Build Successful.

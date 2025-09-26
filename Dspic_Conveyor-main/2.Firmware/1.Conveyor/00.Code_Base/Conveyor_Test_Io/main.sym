@@ -1,0 +1,150 @@
+W0      @SCRATCH
+W0L     _RETURN_
+W0      @delay_ms1.P1
+W0 -W1  @READ_ROM_MEMORY.P2
+W0 -W1  @DIV3232B.P3
+W0      @delay_us1.P4
+W0 -W1  @SPI_XFERM_1.P5
+W1      @SCRATCH
+W1      @READ_PACKED_MEMORY.P1
+W1      @WRITE_PACKED_MEMORY.P2
+W2 -W3  @DIV3232B.P1
+W2      @READ_PACKED_MEMORY.P2
+W2      @SPI_XFERM_1.P3
+W2      @WRITE_PACKED_MEMORY.P4
+W2      @READ_ROM_MEMORY.P5
+W3      @READ_ROM_MEMORY.P1
+W3      @READ_PACKED_MEMORY.P2
+W3      @WRITE_PACKED_MEMORY.P3
+800-801 rs232_errors
+802-803 strtok.save
+804-807 analog_input_value
+808-80B analog_output_value
+80C-80E digital_input_state
+80F     c
+810-812 digital_output_state
+813.0   run_state
+814-827 lcd_line1
+828-83B lcd_line2
+83C-83D speed_conveyor
+83E-83F all_object
+840-841 magnetic_object
+842-843 distance
+844-84D vtarget_magnetic
+84E-857 vtarget_tray_normal
+858-861 vtarget_tray_magnetic
+862-867 target_magnetic
+868-86D target_tray_normal
+86E-873 target_tray_magnetic
+874     SYSTEM_Process100ms.countDisplayLcd
+876-877 tick10ms
+878-879 tick100ms
+87A-87B tick500ms
+87C-87D tick1000ms
+87E-87F ANALOG_UpdateOutputValue.OutDAC
+87E-87F target_Add.target
+87E     DIGITAL_UpdateOutputState.i
+87E     DIGITAL_GetInputState.index
+87E     LCD_Process.i
+87E     DIGITAL_UpdateInputState.i
+87E-87F target_init.target
+87E     ANALOG_SetOutputValue.chanel
+880     ANALOG_UpdateOutputValue.i
+880     LCD_Gotoxy.x
+880-881 target_init.pData
+880-881 target_Add.value
+880-881 ANALOG_SetOutputValue.value
+880     DIGITAL_SetOutputState.index
+881     DIGITAL_SetOutputState.state
+881     LCD_Gotoxy.y
+882     LCD_Gotoxy.address
+882     lcd_putchar.cX
+882     target_init.sizeTarget
+884     lcd_send_command.cX
+88A     lcd_send_4bit_data.cX
+4780-47FF Stack
+
+ROM Allocation:
+000200  @const1091.call
+00021E  @const1092.call
+00023C  timer2_isr
+00025C  timer3_isr
+000284  rda_isr
+0002A4  ic7_isr
+0002C4  ic8_isr
+0002E4  rda2_isr
+000304  @delay_ms1
+000314  ANALOG_Init
+000332  DIGITAL_UpdateInputState
+0003C0  DIGITAL_UpdateOutputState
+000420  DIGITAL_Init
+00045E  target_init
+000490  lcd_send_4bit_data
+0004F2  lcd_enable
+000508  lcd_send_command
+000530  LCD_Init
+00058C  LCD_Clear
+00059A  LCD_Gotoxy
+0005E0  lcd_putchar
+0005F6  LCD_Process
+000654  ANALOG_SetOutputValue
+000668  SYSTEM_Init
+0006F2  ANALOG_UpdateInputValue
+0006F4  DIGITAL_GetInputState
+00071A  target_Add
+0007A8  ANALOG_UpdateOutputValue
+000898  SYSTEM_Process100ms
+0008E8  DIGITAL_SetOutputState
+000944  SYSTEM_Process500ms
+000BB2  SYSTEM_Process1000ms
+000BB4  MAIN
+000BB4  @cinit1
+000C1C  @cinit2
+
+Project Directory:
+    E:\2021\Dspic_Conveyor\2.Firmware\1.Conveyor\00.Code_Base\Conveyor_Test_Io\
+
+Project Files:
+    main.c                                                  [04-May-21 20:35  CRC=A73C1CAB]
+    main.h                                                  [30-Apr-21 08:06  CRC=0C5D1A86]
+    C:\Program Files (x86)\PICC\Devices\33FJ128MC706.h      [18-Apr-14 16:58  CRC=8B35BDC2]
+    system.c                                                [04-May-21 20:39  CRC=AE9145A8]
+    system.h                                                [29-Apr-21 22:45  CRC=F37AE89F]
+    C:\Program Files (x86)\PICC\Drivers\stdint.h            [30-Dec-08 09:01  CRC=9F7F640F]
+    C:\Program Files (x86)\PICC\Drivers\stdbool.h           [21-May-12 10:29  CRC=815AEDE8]
+    C:\Program Files (x86)\PICC\Drivers\stdio.h             [31-Jul-07 13:24  CRC=4E4534F4]
+    C:\Program Files (x86)\PICC\Drivers\string.h            [10-Apr-14 09:04  CRC=662B2714]
+    C:\Program Files (x86)\PICC\Drivers\stddef.h            [16-Jul-10 09:27  CRC=897CEC6C]
+    C:\Program Files (x86)\PICC\Drivers\ctype.h             [03-Jan-08 13:55  CRC=2D1F019F]
+    analog.c                                                [30-Apr-21 08:36  CRC=9A6B5DD6]
+    analog.h                                                [04-Apr-21 08:41  CRC=D8102B21]
+    digital.c                                               [30-Apr-21 07:45  CRC=47FAB450]
+    digital.h                                               [30-Apr-21 07:42  CRC=3A1844B1]
+    lcd_4bit.c                                              [29-Apr-21 23:04  CRC=5FC2CBBD]
+    lcd_4bit.h                                              [29-Apr-21 23:04  CRC=D872A938]
+
+Source signature=71F85F69
+
+Units:
+    main (main)
+
+Compiler Settings:
+    Processor:      DSPIC33FJ128MC706
+    Pointer Size:   16
+    ADC Range:      0-255
+    Opt Level:      9
+    Short,Int,Long: SIGNED: 8,16,32
+    Float,Double:   32,64
+    Compile Mode:       CCS5
+
+Output Files:
+    XREF file:   main.xsym
+    Errors:      main.err
+    Ext Symbols: main.esym
+    INHX8:       main.hex
+    Symbols:     main.sym
+    List:        main.lst
+    Debug/COFF:  main.cof
+    Project:     main.ccspjt
+    Call Tree:   main.tre
+    Statistics:  main.STA

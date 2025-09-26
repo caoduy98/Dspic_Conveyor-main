@@ -1,0 +1,245 @@
+W0      @SCRATCH
+W0L     _RETURN_
+W0 -W1  @READ_ROM_MEMORY.P1
+W0L     @SPRINTF.P2
+W0      @delay_us1.P3
+W0 -W1  @DIV3232B.P4
+W0      @PRINTFD16_1111.P5
+W0      @delay_ms1.P6
+W0 -W3  @DIV6464A.P7
+W1      @SCRATCH
+W1      @READ_PACKED_MEMORY.P1
+W1      @WRITE_PACKED_MEMORY.P2
+W2      @WRITE_PACKED_MEMORY.P1
+W2      @READ_ROM_MEMORY.P2
+W2      @READ_PACKED_MEMORY.P3
+W2 -W3  @DIV3232B.P4
+W3      @WRITE_PACKED_MEMORY.P1
+W3      @READ_ROM_MEMORY.P2
+W3      @READ_PACKED_MEMORY.P3
+W4 -W7  @DIV6464A.P1
+W4      @PRINTFD16_1111.P2
+800-801 rs232_errors
+802-803 strtok.save
+804-807 analog_input_value
+808-80B analog_output_value
+80C-80E digital_input_state
+80F     c
+810-812 digital_output_state
+813     last_state_ss_first
+814-827 lcd_line1
+828-83B lcd_line2
+83C-83D speed_conveyor
+83E-83F distance
+840-841 all_object
+842-843 magnetic_object
+844-84D vtarget_magnetic
+84E-857 vtarget_tray_normal
+858-861 vtarget_tray_magnetic
+862-867 target_magnetic
+868-86D target_tray_normal
+86E-873 target_tray_magnetic
+874     last_state_ss_magnetic
+875     count_full_tray
+876.0   is_full_tray
+876.1   run_state
+876.2   set_speed
+876.3   auto_detect_item
+876.4   auto_detect_item_magnetic
+876.5   auto_detect_ss_tray
+876.6   flag_lora_hand
+877     SYSTEM_Process10ms.count
+878-87B systick
+87C     state_auto
+87E-881 auto_last_time_detect_item
+882-885 auto_wait_tray_item
+886-889 time_wait
+88A-88B @sprintf_string
+88C-88D tick10ms
+88E-88F tick100ms
+890-891 tick500ms
+892-893 tick1000ms
+894-8BF SX1278
+8C0     LCD_Process.i
+8C0     DIGITAL_SetOutputState.index
+8C0     DIGITAL_UpdateInputState.i
+8C0     DIGITAL_GetInputState.index
+8C0-8C1 ANALOG_UpdateOutputValue.OutDAC
+8C0     DIGITAL_UpdateOutputState.i
+8C0-8C1 target_init.target
+8C0-8C1 SX1278_init.module
+8C1     DIGITAL_SetOutputState.state
+8C2     ANALOG_UpdateOutputValue.i
+8C2-8C3 target_init.pData
+8C2     LCD_Gotoxy.x
+8C2-8C9 SX1278_init.frequency
+8C3     LCD_Gotoxy.y
+8C4     LCD_Gotoxy.address
+8C4     lcd_putchar.cX
+8C4     target_init.sizeTarget
+8C6     lcd_send_command.cX
+8CA     SX1278_init.power
+8CB     SX1278_init.LoRa_SF
+8CC     lcd_send_4bit_data.cX
+8CC     SX1278_init.LoRa_BW
+8CD     SX1278_init.LoRa_CR
+8CE     SX1278_init.LoRa_CRC_sum
+8CF     SX1278_init.packetLength
+8E0-8E1 SX1278_config.module
+8E2-8E9 SX1278_config.freq
+8EA-8EC SX1278_config.freq_reg
+8ED     SX1278_config.tmp
+8F0-8F1 SX1278_entryLoRa.module
+8F0-8F3 SX1278_hw_DelayMs.time
+8F0-8F1 SX1278_sleep.module
+8F4-8F5 SX1278_SPIBurstWrite.module
+8F6     SX1278_SPIBurstWrite.addr
+8F7     SX1278_SPIBurstWrite.length
+8F8-8F9 SX1278_SPIBurstWrite.txBuf
+8FA     SX1278_SPIBurstWrite.i
+91C-91D SX1278_LoRaEntryRx.module
+91E-91F SX1287_GetRxPacket.module
+91E     SX1278_LoRaEntryRx.length
+920     SX1287_GetRxPacket.tmp
+921     SX1287_GetRxPacket.nByte
+926-927 SX1278_standby.module
+928-929 SX1278_SPIRead.module
+92A     SX1278_SPIRead.addr
+92B     SX1278_SPIRead.tmp
+92C-92D SX1278_clearLoRaIrq.module
+932-933 SX1278_SPIWrite.module
+934-935 SX1278_SPIBurstRead.module
+934     SX1278_SPIWrite.addr
+935     SX1278_SPIWrite.cmd
+936     SX1278_SPIBurstRead.addr
+937     SX1278_SPIBurstRead.length
+938-939 SX1278_SPIBurstRead.rxBuf
+93A     SX1278_SPIBurstRead.i
+948     write_spi_data.data
+949     write_spi_data.i
+94C     read_spi_data.spi_data
+94D     read_spi_data.i
+4780-47FF Stack
+
+ROM Allocation:
+000200  @const1091.call
+00021E  @const1092.call
+00023C  @const1093.call
+00025A  @const1094.call
+000278  @const1109.call
+000296  @const1113.call
+0002B4  @const1114.call
+0002D0  @const1118.call
+0002EC  @const1119.call
+00030A  SX1278_Power.call
+000316  SX1278_Power.data
+00031A  SX1278_SpreadFactor.call
+000326  SX1278_SpreadFactor.data
+00032E  SX1278_LoRaBandwidth.call
+00033A  SX1278_LoRaBandwidth.data
+000344  SX1278_CodingRate.call
+000350  SX1278_CodingRate.data
+000354  SX1278_CRC_Sum.call
+000360  SX1278_CRC_Sum.data
+000362  timer2_isr
+000382  timer3_isr
+0003B0  rda_isr
+0003D0  ic7_isr
+0003F0  ic8_isr
+000410  rda2_isr
+000430  write_spi_data
+000486  read_spi_data
+0004E0  SX1278_SPIRead
+000506  SX1278_SPIBurstRead
+000558  SX1278_SPIWrite
+000588  SX1278_clearLoRaIrq
+00059A  SX1287_GetRxPacket
+0005E4  SX1278_standby
+000604  SX1278_LoRaEntryRx
+000666  ext1_isr
+0006A0  @delay_ms1
+0006B0  ANALOG_Init
+0006CE  DIGITAL_UpdateInputState
+00075C  DIGITAL_UpdateOutputState
+0007BC  DIGITAL_Init
+0007FA  target_init
+00082C  lcd_send_4bit_data
+00088E  lcd_enable
+0008A4  lcd_send_command
+0008CC  LCD_Init
+00093C  LCD_Clear
+00094A  LCD_Gotoxy
+000990  lcd_putchar
+0009A6  LCD_Process
+000A04  DIGITAL_SetOutputState
+000A60  DIGITAL_GetInputState
+000A86  SYSTEM_Init
+000B78  SX1278_hw_DelayMs
+000B80  SX1278_hw_Reset
+000BA8  SX1278_sleep
+000BC6  SX1278_entryLoRa
+000BD8  @DIV6464A
+000C8A  SX1278_SPIBurstWrite
+000CE6  SX1278_config
+000FCC  SX1278_init
+001024  ANALOG_UpdateInputValue
+001026  SYSTEM_Process10ms
+00103E  system_control_auto
+0011D8  @SPRINTF
+0011E6  @PRINTFD16_1111
+0012EC  SYSTEM_Process100ms
+0015C4  ANALOG_UpdateOutputValue
+0016B4  SYSTEM_Process500ms
+00176A  SYSTEM_Process1000ms
+00176C  @cinit1
+00176C  MAIN
+0017E8  @cinit2
+
+Project Directory:
+    E:\2021\Dspic_Conveyor\2.Firmware\1.Conveyor\4.Control_Lora\Conveyor_Lora\
+
+Project Files:
+    main.c                                                  [09-May-21 16:43  CRC=F01F4CDA]
+    main.h                                                  [09-May-21 16:42  CRC=7F4BF65F]
+    C:\Program Files (x86)\PICC\Devices\33FJ128MC706.h      [18-Apr-14 16:58  CRC=8B35BDC2]
+    system.c                                                [09-May-21 16:43  CRC=2732F1CC]
+    C:\Program Files (x86)\PICC\Drivers\string.h            [10-Apr-14 09:04  CRC=662B2714]
+    C:\Program Files (x86)\PICC\Drivers\stddef.h            [16-Jul-10 09:27  CRC=897CEC6C]
+    C:\Program Files (x86)\PICC\Drivers\ctype.h             [03-Jan-08 13:55  CRC=2D1F019F]
+    system.h                                                [20-Mar-21 16:16  CRC=D6D7F297]
+    C:\Program Files (x86)\PICC\Drivers\stdint.h            [30-Dec-08 09:01  CRC=9F7F640F]
+    C:\Program Files (x86)\PICC\Drivers\stdbool.h           [21-May-12 10:29  CRC=815AEDE8]
+    analog.c                                                [30-Apr-21 08:36  CRC=9A6B5DD6]
+    analog.h                                                [04-Apr-21 08:41  CRC=D8102B21]
+    digital.c                                               [30-Apr-21 07:45  CRC=47FAB450]
+    digital.h                                               [30-Apr-21 07:42  CRC=3A1844B1]
+    lcd_4bit.c                                              [30-Apr-21 09:15  CRC=33B1B9A9]
+    lcd_4bit.h                                              [04-May-21 22:52  CRC=D872A938]
+    sx1278.c                                                [04-May-21 22:39  CRC=6D091C6B]
+    sx1278.h                                                [03-May-21 21:36  CRC=6568907B]
+
+Source signature=6EDA6EAE
+
+Units:
+    main (main)
+
+Compiler Settings:
+    Processor:      DSPIC33FJ128MC706
+    Pointer Size:   16
+    ADC Range:      0-255
+    Opt Level:      9
+    Short,Int,Long: SIGNED: 8,16,32
+    Float,Double:   32,64
+    Compile Mode:       CCS5
+
+Output Files:
+    XREF file:   main.xsym
+    Errors:      main.err
+    Ext Symbols: main.esym
+    INHX8:       main.hex
+    Symbols:     main.sym
+    List:        main.lst
+    Debug/COFF:  main.cof
+    Project:     main.ccspjt
+    Call Tree:   main.tre
+    Statistics:  main.STA

@@ -1,0 +1,8 @@
+>>> Warning 203 "E:\2021\Dspic_Conveyor\2.Firmware\1.Conveyor\3.Control_Bluetooth\Conveyor_Bluetooth\system.c" Line 418(1,1): Condition always TRUE
+>>> Warning 202 "E:\2021\Dspic_Conveyor\2.Firmware\1.Conveyor\3.Control_Bluetooth\Conveyor_Bluetooth\system.c" Line 43(10,18): Variable never used:   distance
+>>> Warning 202 "E:\2021\Dspic_Conveyor\2.Firmware\1.Conveyor\3.Control_Bluetooth\Conveyor_Bluetooth\hc05.c" Line 18(9,16): Variable never used:   hc_addr
+>>> Warning 202 "E:\2021\Dspic_Conveyor\2.Firmware\1.Conveyor\3.Control_Bluetooth\Conveyor_Bluetooth\hc05.c" Line 22(9,19): Variable never used:   hc_command
+>>> Warning 202 "E:\2021\Dspic_Conveyor\2.Firmware\1.Conveyor\3.Control_Bluetooth\Conveyor_Bluetooth\hc05.c" Line 23(9,26): Variable never used:   hc_command_length
+      Memory usage:   ROM=6%      RAM=3% - 3%
+      0 Errors,  5 Warnings.
+Build Successful.

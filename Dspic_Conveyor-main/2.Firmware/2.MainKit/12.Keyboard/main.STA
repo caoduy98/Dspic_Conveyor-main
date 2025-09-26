@@ -1,0 +1,62 @@
+
+ROM used:   1462/88064 (2%)
+            1462/88064 (2%) including unused fragments
+
+            0.8 Average locations per line
+            5.7 Average locations per statement
+
+RAM used:   289/16384 (2%) at main() level
+            291/16384 (2%) worst case
+
+Stack used: 46 worst case (6 in main + 40 for interrupts)
+Stack size: 128
+
+Lines Stmts  %   Files
+----- ----- ---  -----
+  152   130  51  main.c
+   27     0   0  main.h
+  965     0   0  ..\..\..\..\..\..\..\Program Files (x86)\PICC\Devices\33FJ128MC706.h
+  163     0   0  ..\..\..\..\..\..\..\Program Files (x86)\PICC\Drivers\stdint.h
+   34     0   0  ..\..\..\..\..\..\..\Program Files (x86)\PICC\Drivers\stdbool.h
+   37     0   0  ..\..\..\..\..\..\..\Program Files (x86)\PICC\Drivers\stdio.h
+  423   125  49  ..\..\..\..\..\..\..\Program Files (x86)\PICC\Drivers\string.h
+   32     0   0  ..\..\..\..\..\..\..\Program Files (x86)\PICC\Drivers\stddef.h
+   28     0   0  ..\..\..\..\..\..\..\Program Files (x86)\PICC\Drivers\ctype.h
+----- -----
+ 1861   255 Total
+
+Page ROM  %  RAM    Vol Diff  Functions:
+---- --- --- ---    --- ----  ----------
+0     16   1    2             @delay_ms1
+0     14   0    0             @GETCH_BIU_1
+0     34   1    0     17  1.3  timer3_isr
+0     64   2    3    133  3.9  rda_isr
+0    136   5    1    517  3.3  low_row
+0    262   9    3   1886  4.9  read_data
+0    342  12    3    719  5.2  MAIN
+0     38   1    0             @const967
+0     30   1    0             @const968
+0     14   0    1             @SPRINTF
+ Inline         0             @cinit1
+
+Program metrics:
+    Functions               5
+    Statements              255
+    Comments                383
+    Volume (V)              4202
+    Difficulty (D)          19.0
+    Effort to implement (E) 79698
+    Time to implement (T)   1 hours, 14 minutes
+    Est Delivered Bugs (B)  1
+    Cyclomatic Complexity   25
+    Maintainability (MI)    113
+
+ Segment     Used  Free
+-----------  ----  ----
+00000-00002     4  0  
+00004-001FE   508  0  
+00200-0FFFE   950  64074  
+10000-157FE     0  22528  
+
+
+

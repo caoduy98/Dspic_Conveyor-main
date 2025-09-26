@@ -1,0 +1,5 @@
+>>> Warning 203 "D:\file khác\Dspic_Conveyor-main\Dspic_Conveyor-main\2.Firmware\1.Conveyor\1.Control_Modbus\Conveyor_Modbus\system.c" Line 417(1,1): Condition always TRUE
+>>> Warning 202 "D:\file khác\Dspic_Conveyor-main\Dspic_Conveyor-main\2.Firmware\1.Conveyor\1.Control_Modbus\Conveyor_Modbus\system.c" Line 43(12,20): Variable never used:   distance
+      Memory usage:   ROM=7%      RAM=3% - 3%
+      0 Errors,  2 Warnings.
+Build Successful.

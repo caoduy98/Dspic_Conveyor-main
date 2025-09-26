@@ -1,0 +1,63 @@
+
+ROM used:   1920/88064 (2%)
+            1920/88064 (2%) including unused fragments
+
+            0.9 Average locations per line
+            4.4 Average locations per statement
+
+RAM used:   172/16384 (1%) at main() level
+            184/16384 (1%) worst case
+
+Stack used: 46 worst case (8 in main + 38 for interrupts)
+Stack size: 128
+
+Lines Stmts  %   Files
+----- ----- ---  -----
+   55    20   5  main.c
+   42     0   0  main.h
+  965     0   0  C:\Program Files (x86)\PICC\Devices\33FJ128MC706.h
+  163     0   0  C:\Program Files (x86)\PICC\Drivers\stdint.h
+   34     0   0  C:\Program Files (x86)\PICC\Drivers\stdbool.h
+   37     0   0  C:\Program Files (x86)\PICC\Drivers\stdio.h
+  423   125  28  C:\Program Files (x86)\PICC\Drivers\string.h
+   32     0   0  C:\Program Files (x86)\PICC\Drivers\stddef.h
+   28     0   0  C:\Program Files (x86)\PICC\Drivers\ctype.h
+  175   191  43  keyboard.c
+   85   105  24  display.c
+----- -----
+ 2039   441 Total
+
+Page ROM  %  RAM    Vol Diff  Functions:
+---- --- --- ---    --- ----  ----------
+0     16   0    2             @delay_ms1
+0    112   3    1    407  3.2  low_row
+0    262   7    5   1896  4.9  read_key
+0    130   3    1    550  6.7  KeyPad_Process
+0    328   9    1   1531  3.4  convert
+0    234   6    9    835  3.4  display_7seg
+0    104   3    0    415  5.2  Display_Process
+0     44   1    0     35  1.6  timer3_isr
+0    178   5    0    308  4.2  MAIN
+ Inline         0             @cinit1
+
+Program metrics:
+    Functions               8
+    Statements              441
+    Comments                391
+    Volume (V)              8533
+    Difficulty (D)          33.3
+    Effort to implement (E) 283980
+    Time to implement (T)   4 hours, 23 minutes
+    Est Delivered Bugs (B)  1
+    Cyclomatic Complexity   46
+    Maintainability (MI)    19
+
+ Segment     Used  Free
+-----------  ----  ----
+00000-00002     4  0  
+00004-001FE   508  0  
+00200-0FFFE  1408  63616  
+10000-157FE     0  22528  
+
+
+

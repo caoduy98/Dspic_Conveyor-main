@@ -1,0 +1,212 @@
+W0      @SCRATCH
+W0L     _RETURN_
+W0      @delay_us1.P1
+W0 -W1  @READ_ROM_MEMORY.P2
+W0      @delay_ms1.P3
+W0      @PRINTFD16_1114.P4
+W0 -W1  @DIV3232B.P5
+W0 -W1  @SPI_XFERM_1.P6
+W0L     @SPRINTF.P7
+W1      @SCRATCH
+W1      @WRITE_PACKED_MEMORY.P1
+W1      @READ_PACKED_MEMORY.P2
+W2      @WRITE_PACKED_MEMORY.P1
+W2      @READ_ROM_MEMORY.P2
+W2      @READ_PACKED_MEMORY.P3
+W2      @SPI_XFERM_1.P4
+W2 -W3  @DIV3232B.P5
+W3      @READ_ROM_MEMORY.P1
+W3      @READ_PACKED_MEMORY.P2
+W3      @WRITE_PACKED_MEMORY.P3
+W4      @PRINTFD16_1114.P1
+800-801 rs232_errors
+802-803 strtok.save
+804-807 analog_input_value
+808-80B analog_output_value
+80C-80E digital_input_state
+80F     last_state_ss_first
+810-812 digital_output_state
+813     last_state_ss_magnetic
+814-827 lcd_line1
+828-83B lcd_line2
+83C-83D speed_conveyor
+83E-83F distance
+840-841 all_object
+842-843 magnetic_object
+844-84D vtarget_magnetic
+84E-857 vtarget_tray_normal
+858-861 vtarget_tray_magnetic
+862-867 target_magnetic
+868-86D target_tray_normal
+86E-873 target_tray_magnetic
+874     count_full_tray
+875.0   is_full_tray
+875.1   run_state
+875.2   set_speed
+875.3   auto_detect_item
+875.4   auto_detect_item_magnetic
+875.5   auto_detect_ss_tray
+876     SYSTEM_Process10ms.count
+877     state_auto
+878-87B systick
+87C-87F auto_last_time_detect_item
+880-883 auto_wait_tray_item
+884-887 time_wait
+888-889 @sprintf_string
+88A     pfbus_tick
+88B     pfbus_rx_count
+88C     pfbus_tx_count
+88D     pfbus_group
+88E-8CD pfbus_rx_buff
+8CE-90D pfbus_tx_buff
+90E     telegramm_type
+90F     dsap_value
+910     ssap_value
+911     process_data
+912     function_code
+913     destination_add
+914     source_add
+915     slave_addr
+916     check_sum
+917     pdu_size
+918-927 pfbus_write_register
+928-937 pfbus_read_register
+938     pfbus_input_size
+939     pfbus_output_size
+93A-93B tick10ms
+93C-93D tick100ms
+93E-93F tick500ms
+940-941 tick1000ms
+942     DIGITAL_UpdateInputState.i
+942-943 ANALOG_UpdateOutputValue.OutDAC
+942     DIGITAL_GetInputState.index
+942     DIGITAL_SetOutputState.index
+942     PROFIBUS_Process.cnt
+942-943 target_init.target
+942     DIGITAL_UpdateOutputState.i
+942     LCD_Process.i
+943     DIGITAL_SetOutputState.state
+943     PROFIBUS_Process.i
+944     ANALOG_UpdateOutputValue.i
+944-945 target_init.pData
+944     pfbus_check_match.destination_add
+944     LCD_Gotoxy.x
+945     LCD_Gotoxy.y
+946     lcd_putchar.cX
+946     LCD_Gotoxy.address
+946     target_init.sizeTarget
+948-949 pfbus_transmitData.pData
+948     lcd_send_command.cX
+94A     pfbus_transmitData.length
+94B     pfbus_transmitData.i
+94C-94D pfbus_check_sum.data
+94E     lcd_send_4bit_data.cX
+94E     pfbus_check_sum.length
+94F     pfbus_check_sum.csum
+964     rda_isr.ch
+966     PROFIBUS_GetRxData.data
+4780-47FF Stack
+
+ROM Allocation:
+000200  @const1094.call
+00021E  @const1095.call
+00023C  @const1096.call
+00025A  @const1097.call
+000278  @const1112.call
+000296  @const1116.call
+0002B4  @const1117.call
+0002D0  @const1121.call
+0002EC  @const1122.call
+00030A  timer2_isr
+00032A  timer3_isr
+000358  @GETCH_BIU_1
+000366  PROFIBUS_GetRxData
+00038A  rda_isr
+0003B8  ic7_isr
+0003D8  ic8_isr
+0003F8  rda2_isr
+000418  ANALOG_Init
+000436  DIGITAL_UpdateInputState
+0004C4  DIGITAL_UpdateOutputState
+000524  DIGITAL_Init
+000562  target_init
+000594  lcd_send_4bit_data
+0005F6  lcd_enable
+00060C  lcd_send_command
+000634  LCD_Init
+000690  LCD_Clear
+00069E  LCD_Gotoxy
+0006E4  lcd_putchar
+0006FA  LCD_Process
+000758  @delay_ms1
+000768  DIGITAL_SetOutputState
+0007C4  DIGITAL_GetInputState
+0007EA  SYSTEM_Init
+0008DC  PROFIBUS_Init
+000926  pfbus_check_match
+000952  pfbus_check_sum
+000972  pfbus_transmitData
+0009B8  PROFIBUS_Process
+000E92  ANALOG_UpdateInputValue
+000E94  SYSTEM_Process10ms
+000EAC  system_control_auto
+001046  @SPRINTF
+001054  @PRINTFD16_1114
+00115A  SYSTEM_Process100ms
+001432  ANALOG_UpdateOutputValue
+001522  SYSTEM_Process500ms
+0015D8  SYSTEM_Process1000ms
+0015DA  @cinit1
+0015DA  MAIN
+00167E  @cinit2
+
+Project Directory:
+    E:\2021\Dspic_Conveyor\2.Firmware\1.Conveyor\2.Control_Profibus\Conveyor_Profibus\
+
+Project Files:
+    main.c                                                  [09-May-21 15:34  CRC=0C0D59E2]
+    main.h                                                  [09-May-21 16:38  CRC=D075D379]
+    C:\Program Files (x86)\PICC\Devices\33FJ128MC706.h      [18-Apr-14 16:58  CRC=8B35BDC2]
+    system.c                                                [09-May-21 16:37  CRC=FB074758]
+    C:\Program Files (x86)\PICC\Drivers\string.h            [10-Apr-14 09:04  CRC=662B2714]
+    C:\Program Files (x86)\PICC\Drivers\stddef.h            [16-Jul-10 09:27  CRC=897CEC6C]
+    C:\Program Files (x86)\PICC\Drivers\ctype.h             [03-Jan-08 13:55  CRC=2D1F019F]
+    system.h                                                [30-Apr-21 13:30  CRC=F37AE89F]
+    C:\Program Files (x86)\PICC\Drivers\stdint.h            [30-Dec-08 09:01  CRC=9F7F640F]
+    C:\Program Files (x86)\PICC\Drivers\stdbool.h           [21-May-12 10:29  CRC=815AEDE8]
+    C:\Program Files (x86)\PICC\Drivers\stdio.h             [31-Jul-07 13:24  CRC=4E4534F4]
+    analog.c                                                [30-Apr-21 08:36  CRC=9A6B5DD6]
+    analog.h                                                [04-Apr-21 08:41  CRC=D8102B21]
+    digital.c                                               [09-May-21 15:34  CRC=09C0F8C9]
+    digital.h                                               [30-Apr-21 07:42  CRC=3A1844B1]
+    lcd_4bit.c                                              [30-Apr-21 13:30  CRC=C9C3299E]
+    lcd_4bit.h                                              [30-Apr-21 13:29  CRC=D872A938]
+    profibus_slave.c                                        [09-May-21 15:33  CRC=7C0E7195]
+    profibus_slave.h                                        [21-Mar-21 14:14  CRC=25050BE1]
+    profibus_comm.h                                         [21-Mar-21 15:00  CRC=BE7E8E77]
+
+Source signature=58BCEAC9
+
+Units:
+    main (main)
+
+Compiler Settings:
+    Processor:      DSPIC33FJ128MC706
+    Pointer Size:   16
+    ADC Range:      0-255
+    Opt Level:      9
+    Short,Int,Long: SIGNED: 8,16,32
+    Float,Double:   32,64
+    Compile Mode:       CCS5
+
+Output Files:
+    XREF file:   main.xsym
+    Errors:      main.err
+    Ext Symbols: main.esym
+    INHX8:       main.hex
+    Symbols:     main.sym
+    List:        main.lst
+    Debug/COFF:  main.cof
+    Project:     main.ccspjt
+    Call Tree:   main.tre
+    Statistics:  main.STA

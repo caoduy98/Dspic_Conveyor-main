@@ -1,0 +1,6 @@
+>>> Warning 203 "C:\Users\ngocm\Dropbox\Dspic_Conveyor\2.Firmware\4.TestKit\Zigbee\mrf24j40.c" Line 73(1,1): Condition always TRUE
+>>> Warning 202 "C:\Users\ngocm\Dropbox\Dspic_Conveyor\2.Firmware\4.TestKit\Zigbee\mrf24j40.c" Line 120(22,32): Variable never used:   crc_return
+>>> Warning 202 "main.c" Line 9(10,15): Variable never used:   value
+      Memory usage:   ROM=4%      RAM=1% - 2%
+      0 Errors,  3 Warnings.
+Build Successful.

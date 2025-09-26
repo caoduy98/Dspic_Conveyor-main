@@ -1,0 +1,132 @@
+[PROJECT]
+Target=main.hex
+Processor_Text=DSPIC33FJ128MC706
+CCSVerions=5.025
+Compiler=PCD
+CCSVersion=5.025
+[Target Data]
+FileList=main.c
+[Directories]
+Include=
+[C:\Users\ngocm\Dropbox\Base_Project_Conveyor\main]
+Type=4
+[mru-list]
+1=main.c
+
+[Opened Files]
+1=main.c
+2=lcd_4bit.c
+3=digital.c
+4=lcd_4bit.h
+5=system.c
+6=system.h
+7=digital.h
+8=mrf24j40.h
+9=mrf24j40.c
+10=main.h
+11=
+12=mrf24j40.c
+13=
+[main.c]
+Type=4
+
+[ProjectLog]
+Days=8
+D1=22-03-2021
+D1_L=1
+D1_L1=[81803]Project Closed.
+D2=31-03-2021
+D2_L=1
+D2_L1=[82648]Project Opened.
+D3=01-04-2021
+D3_L=3
+D3_L1=[2056]Project Closed.
+D3_L2=[78636]Project Opened.
+D3_L3=[81926]Project Closed.
+D4=04-04-2021
+D4_L=19
+D4_L1=[30298]Project Opened.
+D4_L2=[30471]Started Editing.
+D4_L3=[30763]Stopped Editing.
+TotalEdit=124
+TotalDebug=0
+D4_E=32
+D4_D=0
+D4_L4=[30844]Project Closed.
+D4_L5=[31089]Project Opened.
+D4_L6=[31218]Started Editing.
+D4_L7=[31996]Project Closed.
+D4_L8=[32027]Project Opened.
+D4_L9=[32143]Project Closed.
+D4_L10=[48473]Project Opened.
+D4_L11=[48498]Started Editing.
+D4_L12=[49390]Stopped Editing.
+D4_L13=[57422]Started Editing.
+D4_L14=[57892]Stopped Editing.
+D4_L15=[58454]Started Editing.
+D4_L16=[58754]Stopped Editing.
+D4_L17=[59352]Started Editing.
+D4_L18=[60169]Stopped Editing.
+D4_L19=[60169]Project Closed.
+D5=11-04-2021
+D5_L=4
+D5_L1=[45262]Project Opened.
+D5_L2=[46120]Started Editing.
+D5_L3=[46865]Stopped Editing.
+D5_E=13
+D5_D=0
+D5_L4=[46865]Project Closed.
+D6=30-04-2021
+D6_L=8
+D6_L1=[42479]Project Opened.
+D6_L2=[42536]Started Editing.
+D6_L3=[42843]Stopped Editing.
+D6_E=24
+D6_D=0
+D6_L4=[42843]Project Closed.
+D6_L5=[43116]Project Opened.
+D6_L6=[43192]Started Editing.
+D6_L7=[44236]Stopped Editing.
+D6_L8=[44236]Project Closed.
+D7=03-05-2021
+D7_L=14
+D7_L1=[41517]Project Opened.
+D7_L2=[41532]Started Editing.
+D7_L3=[41653]Stopped Editing.
+D7_E=32
+D7_D=0
+D7_L4=[41653]Project Closed.
+D7_L5=[41690]Project Opened.
+D7_L6=[41738]Started Editing.
+D7_L7=[42994]Stopped Editing.
+D7_L8=[42994]Project Closed.
+D7_L9=[45238]Project Opened.
+D7_L10=[45261]Started Editing.
+D7_L11=[45716]Stopped Editing.
+D7_L12=[45716]Project Closed.
+D7_L13=[45751]Project Opened.
+D7_L14=[45765]Project Closed.
+D8=09-05-2021
+D8_L=4
+D8_L1=[61101]Project Opened.
+D8_L2=[61140]Started Editing.
+D8_L3=[61616]Stopped Editing.
+D8_E=8
+D8_D=0
+D8_L4=[61616]Project Closed.
+
+[ExtraIncludes]
+Count=0
+1=main=c:\users\ngocm\dropbox\dspic_conveyor\2.firmware\1.conveyor\5.control_zigbee\conveyor_zigbee\mrf24j40.c
+2=main=c:\users\ngocm\dropbox\dspic_conveyor\2.firmware\1.conveyor\5.control_zigbee\conveyor_zigbee\mrf24j40.c
+3=main=c:\users\ngocm\dropbox\dspic_conveyor\2.firmware\1.conveyor\5.control_zigbee\conveyor_zigbee\mrf24j40.c
+4=main=c:\users\ngocm\dropbox\dspic_conveyor\2.firmware\1.conveyor\5.control_zigbee\conveyor_zigbee\mrf24j40.c
+5=main=c:\users\ngocm\dropbox\dspic_conveyor\2.firmware\1.conveyor\5.control_zigbee\conveyor_zigbee\mrf24j40.c
+6=main=c:\users\ngocm\dropbox\dspic_conveyor\2.firmware\1.conveyor\5.control_zigbee\conveyor_zigbee\mrf24j40.c
+7=main=c:\users\ngocm\dropbox\dspic_conveyor\2.firmware\1.conveyor\5.control_zigbee\conveyor_zigbee\mrf24j40.c
+8=main=c:\users\ngocm\dropbox\dspic_conveyor\2.firmware\1.conveyor\5.control_zigbee\conveyor_zigbee\mrf24j40.c
+9=main=c:\users\ngocm\dropbox\dspic_conveyor\2.firmware\1.conveyor\5.control_zigbee\conveyor_zigbee\mrf24j40.c
+10=main=c:\users\ngocm\dropbox\dspic_conveyor\2.firmware\1.conveyor\5.control_zigbee\conveyor_zigbee\mrf24j40.c
+[Units]
+Count=1
+1=main (main)

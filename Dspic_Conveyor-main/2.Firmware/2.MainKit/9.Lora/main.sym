@@ -1,0 +1,130 @@
+W0      @SCRATCH
+W0L     _RETURN_
+W0 -W1  @READ_ROM_MEMORY.P1
+W0      @delay_ms1.P2
+W0      @delay_us1.P3
+W0 -W1  @DIV3232B.P4
+W0 -W3  @DIV6464A.P5
+W1      @SCRATCH
+W1      @WRITE_PACKED_MEMORY.P1
+W1      @READ_PACKED_MEMORY.P2
+W2 -W3  @DIV3232B.P1
+W2      @WRITE_PACKED_MEMORY.P2
+W2      @READ_ROM_MEMORY.P3
+W2      @READ_PACKED_MEMORY.P4
+W3      @WRITE_PACKED_MEMORY.P1
+W3      @READ_PACKED_MEMORY.P2
+W3      @READ_ROM_MEMORY.P3
+W4 -W7  @DIV6464A.P1
+800-801 systick
+802-803 systick1000
+804     value_send
+806-825 lora_tx_data
+826-855 SX1278
+856-857 SX1278_init.module
+858-85F SX1278_init.frequency
+85A-85B SX1278_LoRaTxPacket.module
+85C-85D SX1278_LoRaTxPacket.txBuffer
+85E     SX1278_LoRaTxPacket.length
+860     SX1278_init.power
+860-863 SX1278_LoRaTxPacket.timeout
+861     SX1278_init.LoRa_SF
+862     SX1278_init.LoRa_BW
+863     SX1278_init.LoRa_CR
+864     SX1278_init.LoRa_CRC_sum
+865     SX1278_init.packetLength
+86C-86D SX1278_clearLoRaIrq.module
+876-877 SX1278_config.module
+878-87F SX1278_config.freq
+880-882 SX1278_config.freq_reg
+883     SX1278_config.tmp
+886-887 SX1278_SPIRead.module
+886-887 SX1278_entryLoRa.module
+886-889 SX1278_hw_DelayMs.time
+886-887 SX1278_standby.module
+886-887 SX1278_sleep.module
+888     SX1278_SPIRead.addr
+889     SX1278_SPIRead.tmp
+88A-88B SX1278_SPIBurstWrite.module
+88A-88B SX1278_SPIWrite.module
+88C     SX1278_SPIWrite.addr
+88C     SX1278_SPIBurstWrite.addr
+88D     SX1278_SPIBurstWrite.length
+88D     SX1278_SPIWrite.cmd
+88E-88F SX1278_SPIBurstWrite.txBuf
+88E     read_spi_data.spi_data
+88F     read_spi_data.i
+890     SX1278_SPIBurstWrite.i
+89A     write_spi_data.data
+89B     write_spi_data.i
+4780-47FF Stack
+
+ROM Allocation:
+000200  SX1278_Power.call
+00020C  SX1278_Power.data
+000210  SX1278_SpreadFactor.call
+00021C  SX1278_SpreadFactor.data
+000224  SX1278_LoRaBandwidth.call
+000230  SX1278_LoRaBandwidth.data
+00023A  SX1278_CodingRate.call
+000246  SX1278_CodingRate.data
+00024A  SX1278_CRC_Sum.call
+000256  SX1278_CRC_Sum.data
+000258  timer3_isr
+00027C  @delay_ms1
+00028C  SX1278_hw_DelayMs
+000294  SX1278_hw_Reset
+0002BC  write_spi_data
+000312  SX1278_SPIWrite
+000342  SX1278_sleep
+000360  SX1278_entryLoRa
+000372  @DIV6464A
+000424  SX1278_SPIBurstWrite
+000480  read_spi_data
+0004DA  SX1278_SPIRead
+000500  SX1278_standby
+000520  SX1278_config
+000804  SX1278_init
+00085A  SX1278_hw_GetDIO0
+00086A  SX1278_clearLoRaIrq
+00087C  SX1278_LoRaTxPacket
+000956  MAIN
+000956  @cinit1
+00096A  @cinit2
+
+Project Directory:
+    E:\2021\Dspic_Conveyor\2.Firmware\2.MainKit\9.Lora\
+
+Project Files:
+    main.c                                                  [04-May-21 21:55  CRC=D99594D3]
+    main.h                                                  [04-May-21 21:52  CRC=848494FE]
+    C:\Program Files (x86)\PICC\Devices\33FJ128MC706.h      [18-Apr-14 16:58  CRC=8B35BDC2]
+    C:\Program Files (x86)\PICC\Drivers\stdint.h            [30-Dec-08 09:01  CRC=9F7F640F]
+    sx1278.c                                                [04-May-21 21:51  CRC=6D091C6B]
+    sx1278.h                                                [04-May-21 21:53  CRC=6568907B]
+
+Source signature=C0A98903
+
+Units:
+    main (main)
+
+Compiler Settings:
+    Processor:      DSPIC33FJ128MC706
+    Pointer Size:   16
+    ADC Range:      0-65535
+    Opt Level:      9
+    Short,Int,Long: SIGNED: 8,16,32
+    Float,Double:   32,64
+    Compile Mode:       CCS5
+
+Output Files:
+    XREF file:   main.xsym
+    Errors:      main.err
+    Ext Symbols: main.esym
+    INHX8:       main.hex
+    Symbols:     main.sym
+    List:        main.lst
+    Debug/COFF:  main.cof
+    Project:     main.ccspjt
+    Call Tree:   main.tre
+    Statistics:  main.STA

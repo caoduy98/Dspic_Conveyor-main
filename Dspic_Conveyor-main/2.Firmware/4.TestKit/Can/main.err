@@ -1,0 +1,4 @@
+>>> Warning 202 "main.c" Line 13(15,16): Variable never used:   i
+      Memory usage:   ROM=5%      RAM=4% - 5%
+      0 Errors,  1 Warnings.
+Build Successful.

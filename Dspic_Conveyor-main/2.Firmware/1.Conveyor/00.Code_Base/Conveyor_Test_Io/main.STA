@@ -1,0 +1,93 @@
+
+ROM used:   3308/88064 (4%)
+            3308/88064 (4%) including unused fragments
+
+            1.3 Average locations per line
+            11.2 Average locations per statement
+
+RAM used:   253/16384 (2%) at main() level
+            283/16384 (2%) worst case
+
+Stack used: 56 worst case (18 in main + 38 for interrupts)
+Stack size: 128
+
+Lines Stmts  %   Files
+----- ----- ---  -----
+  109    26   9  main.c
+   55     0   0  main.h
+  965     0   0  C:\Program Files (x86)\PICC\Devices\33FJ128MC706.h
+  236    92  31  system.c
+   92    36  12  system.h
+  163     0   0  C:\Program Files (x86)\PICC\Drivers\stdint.h
+   34     0   0  C:\Program Files (x86)\PICC\Drivers\stdbool.h
+   37     0   0  C:\Program Files (x86)\PICC\Drivers\stdio.h
+  423     0   0  C:\Program Files (x86)\PICC\Drivers\string.h
+   32     0   0  C:\Program Files (x86)\PICC\Drivers\stddef.h
+   28     0   0  C:\Program Files (x86)\PICC\Drivers\ctype.h
+   90    40  14  analog.c
+   17     0   0  analog.h
+   91    38  13  digital.c
+   72     0   0  digital.h
+  145    64  22  lcd_4bit.c
+   13     0   0  lcd_4bit.h
+----- -----
+ 2602   296 Total
+
+Page ROM  %  RAM    Vol Diff  Functions:
+---- --- --- ---    --- ----  ----------
+0     16   0    2             @delay_ms1
+0     50   1    8    206  3.2  target_init
+0    142   2    9    481  6.2  target_Add
+0     30   0    0    134  2.2  ANALOG_Init
+0      2   0    0      5  1.0  ANALOG_UpdateInputValue
+0    240   4    6   1343  6.8  ANALOG_UpdateOutputValue
+0     20   0    6     60  1.1  ANALOG_SetOutputValue
+0    142   2    5    442  7.5  DIGITAL_UpdateInputState
+0     96   1    5    313  6.3  DIGITAL_UpdateOutputState
+0     38   1    6     85  3.6  DIGITAL_GetInputState
+0     92   1    7    210  5.8  DIGITAL_SetOutputState
+0     62   1    0    274  1.9  DIGITAL_Init
+0     92   1    0    270  1.4  LCD_Init
+0     70   1    3    391  4.2  LCD_Gotoxy
+0     14   0    0     37  1.1  LCD_Clear
+0     94   1    3    302  4.2  LCD_Process
+0     22   0    1     59  1.2  lcd_putchar
+0     22   0    0     72  1.2  lcd_enable
+0     98   1    4    231  2.8  lcd_send_4bit_data
+0     40   1    4    100  0.9  lcd_send_command
+0    138   2    0    389  2.3  SYSTEM_Init
+0     30   0    0             @const1091
+0     30   0    0             @const1092
+0     80   1    2    290  4.6  SYSTEM_Process100ms
+0    622   9    2   1218  2.0  SYSTEM_Process500ms
+0      2   0    0      5  1.0  SYSTEM_Process1000ms
+0     32   0    0      5  1.0  timer2_isr
+0     40   1    0     50  1.7  timer3_isr
+0     32   0    0      5  1.0  rda_isr
+0     32   0    0      5  1.0  ic7_isr
+0     32   0    0      5  1.0  ic8_isr
+0     32   0    0      5  1.0  rda2_isr
+0    312   5    0    421  4.2  MAIN
+ Inline         0      5  1.0  @cinit1
+
+Program metrics:
+    Functions               31
+    Statements              296
+    Comments                365
+    Volume (V)              13190
+    Difficulty (D)          84.4
+    Effort to implement (E) 1112653
+    Time to implement (T)   17 hours, 10 minutes
+    Est Delivered Bugs (B)  4
+    Cyclomatic Complexity   23
+    Maintainability (MI)    62
+
+ Segment     Used  Free
+-----------  ----  ----
+00000-00002     4  0  
+00004-001FE   508  0  
+00200-0FFFE  2796  62228  
+10000-157FE     0  22528  
+
+
+

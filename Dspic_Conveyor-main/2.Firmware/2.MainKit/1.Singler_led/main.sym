@@ -1,0 +1,63 @@
+W0      @SCRATCH
+W0L     _RETURN_
+W0      @WRITEBITA.P1
+W0 -W1  @READ_ROM_MEMORY.P2
+W0 -W1  @DIV3232B.P3
+W0      @delay_ms1.P4
+W0      @delay_us1.P5
+W1      @SCRATCH
+W1      @WRITEBITA.P1
+W1      @READ_PACKED_MEMORY.P2
+W1      @WRITE_PACKED_MEMORY.P3
+W2      @READ_ROM_MEMORY.P1
+W2 -W3  @DIV3232B.P2
+W2      @WRITE_PACKED_MEMORY.P3
+W2      @READ_PACKED_MEMORY.P4
+W2      @WRITEBITA.P5
+W3      @READ_ROM_MEMORY.P1
+W3      @WRITE_PACKED_MEMORY.P2
+W3      @READ_PACKED_MEMORY.P3
+800-80F pin_led
+810-811 index_led
+4780-47FF Stack
+
+ROM Allocation:
+000200  @WRITEBITA
+000212  @delay_ms1
+000222  main
+000222  @cinit1
+000232  @cinit2
+
+Project Directory:
+    E:\2021\Dspic_Conveyor\2.Firmware\2.MainKit\1.Singler_led\
+
+Project Files:
+    main.c                                                  [14-Mar-21 09:05  CRC=1765E533]
+    main.h                                                  [14-Mar-21 08:58  CRC=462414EA]
+    C:\Program Files (x86)\PICC\Devices\33FJ128MC706.h      [18-Apr-14 16:58  CRC=8B35BDC2]
+
+Source signature=73F575A1
+
+Units:
+    main (main)
+
+Compiler Settings:
+    Processor:      DSPIC33FJ128MC706
+    Pointer Size:   16
+    ADC Range:      0-65535
+    Opt Level:      9
+    Short,Int,Long: SIGNED: 8,16,32
+    Float,Double:   32,64
+    Compile Mode:       CCS5
+
+Output Files:
+    XREF file:   main.xsym
+    Errors:      main.err
+    Ext Symbols: main.esym
+    INHX8:       main.hex
+    Symbols:     main.sym
+    List:        main.lst
+    Debug/COFF:  main.cof
+    Project:     main.ccspjt
+    Call Tree:   main.tre
+    Statistics:  main.STA

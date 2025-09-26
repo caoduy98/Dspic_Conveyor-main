@@ -1,0 +1,112 @@
+
+ROM used:   6192/88064 (7%)
+            6192/88064 (7%) including unused fragments
+
+            1.9 Average locations per line
+            10.7 Average locations per statement
+
+RAM used:   484/16294 (3%) at main() level
+            558/16294 (3%) worst case
+
+Stack size: 30
+
+Lines Stmts  %   Files
+----- ----- ---  -----
+   96    42   7  main.c
+   54     0   0  main.h
+  960     0   0  C:\Program Files (x86)\PICC\Devices\33FJ128MC706.h
+  470   197  34  system.c
+  423     0   0  C:\Program Files (x86)\PICC\Drivers\string.h
+   32     0   0  C:\Program Files (x86)\PICC\Drivers\stddef.h
+   28     0   0  C:\Program Files (x86)\PICC\Drivers\ctype.h
+   91    36   6  system.h
+  163     0   0  C:\Program Files (x86)\PICC\Drivers\stdint.h
+   34     0   0  C:\Program Files (x86)\PICC\Drivers\stdbool.h
+   37     0   0  C:\Program Files (x86)\PICC\Drivers\stdio.h
+   90    40   7  analog.c
+   17     0   0  analog.h
+   90    38   7  digital.c
+   72     0   0  digital.h
+  144    64  11  lcd_4bit.c
+   13     0   0  lcd_4bit.h
+  335   160  28  lib_modbus.c
+   38     0   0  lib_modbus.h
+----- -----
+ 3187   577 Total
+
+Page ROM  %  RAM   Vol Diff  Functions:
+---- --- --- ---   --- ----  ----------
+0     16   0    2             @delay_ms1
+0     36   0    1             @PUTCHAR_4_
+0     38   0    0             @GETCH_4_
+0     50   0    8   206  3.2  target_init
+0     30   0    0   134  2.2  ANALOG_Init
+0      2   0    0     5  1.0  ANALOG_UpdateInputValue
+0    240   2    6  1343  6.8  ANALOG_UpdateOutputValue
+0    142   1    5   442  7.5  DIGITAL_UpdateInputState
+0     96   1    5   313  6.3  DIGITAL_UpdateOutputState
+0     38   0    6    85  3.6  DIGITAL_GetInputState
+0     92   1    7   210  5.8  DIGITAL_SetOutputState
+0     62   1    0   274  1.9  DIGITAL_Init
+0     92   1    0   270  1.4  LCD_Init
+0     70   1    3   391  4.2  LCD_Gotoxy
+0     14   0    0    37  1.1  LCD_Clear
+0     94   1    3   302  4.2  LCD_Process
+0     22   0    1    59  1.2  lcd_putchar
+0     22   0    0    72  1.2  lcd_enable
+0     98   1    4   231  2.8  lcd_send_4bit_data
+0     40   0    4   110  0.6  lcd_send_command
+0    242   2    0   800  2.9  SYSTEM_Init
+0     30   0    0             @const1087
+0     30   0    0             @const1088
+0     30   0    0             @const1089
+0     30   0    0             @const1090
+0     24   0    2   112  3.0  SYSTEM_Process10ms
+0    410   3    5  1769  6.9  system_control_auto
+0    728   6    3  2135  5.4  SYSTEM_Process100ms
+0     30   0    0             @const1105
+0     14   0    1             @SPRINTF
+0     30   0    0             @const1109
+0     28   0    0             @const1110
+0    262   2    0             @PRINTFD16_1107
+0     28   0    0             @const1114
+0     30   0    0             @const1115
+0    180   1    0   909  3.4  SYSTEM_Process500ms
+0      2   0    0    14  0.0  SYSTEM_Process1000ms
+0     28   0    0   138  2.2  MODBUS_Init
+0     34   0    4   116  3.4  MODBUS_GetData
+0    494   4   15  2794 11.8  MODBUS_Procees
+0    264   2   15  1164 10.7  mudbus_responseFunc01
+0    224   2   11   700  6.3  modbus_responseFunc03
+0    228   2   11   844  7.7  modbus_responseFunc05
+0    208   2   11   673  4.3  modbus_responseFunc06
+0     54   0    5   186  4.5  modbus_transmitData
+0     96   1   12   582 10.0  modbus_crc
+0     12   0    0    57  1.9  modbus_clearRxBuff
+0     46   0    0    62  1.7  timer3_isr
+0     32   0    0     5  1.0  rda_isr
+0     32   0    0     5  1.0  rda2_isr
+0    506   4    2  1099  4.4  MAIN
+ Inline         0             @cinit1
+
+Program metrics:
+    Functions               37
+    Statements              577
+    Comments                396
+    Volume (V)              32363
+    Difficulty (D)          145.8
+    Effort to implement (E) 4717485
+    Time to implement (T)   72 hours, 48 minutes
+    Est Delivered Bugs (B)  9
+    Cyclomatic Complexity   83
+    Maintainability (MI)    44
+
+ Segment     Used  Free
+-----------  ----  ----
+00000-00002     4  0  
+00004-001FE   508  0  
+00200-0FFFE  5680  59344  
+10000-157FE     0  22528  
+
+
+

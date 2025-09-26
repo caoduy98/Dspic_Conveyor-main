@@ -1,0 +1,17 @@
+ÀÄ2
+   ÃÄMAIN  0/146  Ram=0
+   ³  ÃÄ@cinit1  (Inline)  Ram=0
+   ³  ÃÄMODBUS_Init  0/28  Ram=0
+   ³  ÃÄMODBUS_WriteCoils  0/240  Ram=15
+   ³  ³  ÃÄmodbus_crc  0/96  Ram=12
+   ³  ³  ÀÄmodbus_transmitData  0/68  Ram=5
+   ³  ³     ÀÄ@delay_ms1  0/16  Ram=2
+   ³  ÀÄMODBUS_WriteRegister  0/228  Ram=13
+   ³     ÃÄmodbus_crc  0/96  Ram=12
+   ³     ÀÄmodbus_transmitData  0/68  Ram=5
+   ³        ÀÄ*
+   ÃÄtimer3_isr  0/40  Ram=0
+   ³  ÀÄMODBUS_TickCheckMs  0/8  Ram=0
+   ÀÄrda2_isr  0/46  Ram=0
+      ÃÄ@GETCH_BIU_1  0/14  Ram=0
+      ÀÄMODBUS_GetData  0/30  Ram=4

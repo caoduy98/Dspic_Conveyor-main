@@ -1,0 +1,6 @@
+>>> Warning 202 "C:\Users\ngocm\Dropbox\Dspic_Conveyor\2.Firmware\2.MainKit\7.Bluetooth\hc05.c" Line 10(9,16): Variable never used:   hc_addr
+>>> Warning 202 "main.c" Line 7(19,26): Variable never used:   tick_rx
+>>> Warning 202 "main.c" Line 9(9,16): Variable never used:   char_rx
+      Memory usage:   ROM=1%      RAM=2% - 2%
+      0 Errors,  3 Warnings.
+Build Successful.

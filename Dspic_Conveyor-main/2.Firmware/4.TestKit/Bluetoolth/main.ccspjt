@@ -1,0 +1,151 @@
+[PROJECT]
+Target=main.hex
+Processor_Text=DSPIC33FJ128MC706
+CCSVerions=5.025
+Compiler=PCD
+CCSVersion=5.015
+[Target Data]
+FileList=main.c
+[Directories]
+Include=
+[E:\2021\Dspic_Conveyor\2.Firmware\4.TestKit\Bluetool\main]
+Type=4
+[mru-list]
+1=main.c
+
+[ProjectLog]
+Days=5
+D1=13-03-2021
+D1_L=6
+D1_L1=[70725]Project Opened.
+D1_L2=[72210]Started Editing.
+D1_L3=[73497]Stopped Editing.
+D1_L4=[73948]Started Editing.
+D1_L5=[76138]Stopped Editing.
+TotalEdit=79
+TotalDebug=0
+D1_E=48
+D1_D=0
+D1_L6=[77941]Project Closed.
+D2=04-04-2021
+D2_L=4
+D2_L1=[77060]Project Opened.
+D2_L2=[77094]Started Editing.
+D2_L3=[77258]Stopped Editing.
+D2_E=3
+D2_D=0
+D2_L4=[77258]Project Closed.
+D3=22-04-2021
+D3_L=4
+D3_L1=[85002]Project Opened.
+D3_L2=[85060]Started Editing.
+D3_L3=[85605]Stopped Editing.
+D3_L4=[85743]Started Editing.
+D4=23-04-2021
+D4_L=8
+D4_L1=[284]Stopped Editing.
+D4_E=27
+D4_D=0
+D4_L2=[284]Project Closed.
+D4_L3=[344]Project Opened.
+D4_L4=[591]Project Closed.
+D4_L5=[676]Project Opened.
+D4_L6=[722]Started Editing.
+D4_L7=[1430]Stopped Editing.
+D4_L8=[2648]Project Closed.
+D5=24-04-2021
+D5_L=4
+D5_L1=[82403]Project Opened.
+D5_L2=[82442]Started Editing.
+D5_L3=[82782]Stopped Editing.
+D5_E=1
+D5_D=0
+D5_L4=[82877]Project Closed.
+
+[Opened Files]
+1=main.c
+2=main.h
+3=hc05.h
+4=hc05.c
+5=lcd_4bit.c
+6=
+[main.c]
+Type=4
+
+[ExtraIncludes]
+Count=3
+1=main=e:\2021\dspic_conveyor\2.firmware\4.testkit\bluetool\hc05.c
+2=main=e:\2021\dspic_conveyor\2.firmware\4.testkit\bluetool\hc05.h
+3=main=e:\2021\dspic_conveyor\2.firmware\4.testkit\bluetool\lcd_4bit.c
+[E:\2021\Dspic_Conveyor\2.Firmware\4.TestKit\Bluetool\main]
+Type=4
+[mru-list]
+1=main.c
+
+[ProjectLog]
+Days=5
+D1=13-03-2021
+D1_L=6
+D1_L1=[70725]Project Opened.
+D1_L2=[72210]Started Editing.
+D1_L3=[73497]Stopped Editing.
+D1_L4=[73948]Started Editing.
+D1_L5=[76138]Stopped Editing.
+TotalEdit=79
+TotalDebug=0
+D1_E=48
+D1_D=0
+D1_L6=[77941]Project Closed.
+D2=04-04-2021
+D2_L=4
+D2_L1=[77060]Project Opened.
+D2_L2=[77094]Started Editing.
+D2_L3=[77258]Stopped Editing.
+D2_E=3
+D2_D=0
+D2_L4=[77258]Project Closed.
+D3=22-04-2021
+D3_L=4
+D3_L1=[85002]Project Opened.
+D3_L2=[85060]Started Editing.
+D3_L3=[85605]Stopped Editing.
+D3_L4=[85743]Started Editing.
+D4=23-04-2021
+D4_L=8
+D4_L1=[284]Stopped Editing.
+D4_E=27
+D4_D=0
+D4_L2=[284]Project Closed.
+D4_L3=[344]Project Opened.
+D4_L4=[591]Project Closed.
+D4_L5=[676]Project Opened.
+D4_L6=[722]Started Editing.
+D4_L7=[1430]Stopped Editing.
+D4_L8=[2648]Project Closed.
+D5=24-04-2021
+D5_L=4
+D5_L1=[82403]Project Opened.
+D5_L2=[82442]Started Editing.
+D5_L3=[82782]Stopped Editing.
+D5_E=1
+D5_D=0
+D5_L4=[82877]Project Closed.
+
+[Opened Files]
+1=main.c
+2=main.h
+3=hc05.h
+4=hc05.c
+5=lcd_4bit.c
+6=
+[main.c]
+Type=4
+
+[ExtraIncludes]
+Count=3
+1=main=e:\2021\dspic_conveyor\2.firmware\4.testkit\bluetool\hc05.c
+2=main=e:\2021\dspic_conveyor\2.firmware\4.testkit\bluetool\hc05.h
+3=main=e:\2021\dspic_conveyor\2.firmware\4.testkit\bluetool\lcd_4bit.c
+[Units]
+Count=1
+1=main (main)

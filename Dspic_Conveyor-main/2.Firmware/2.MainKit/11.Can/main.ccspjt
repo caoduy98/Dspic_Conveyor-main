@@ -1,0 +1,59 @@
+[PROJECT]
+Target=main.hex
+Processor_Text=DSPIC33FJ128MC706
+CCSVerions=5.025
+Compiler=PCD
+CCSVersion=5.025
+[Target Data]
+FileList=main.c
+[Directories]
+Include=
+[C:\Users\ngocm\Dropbox\Dspic_Conveyor\2.Firmware\2.MainKit\11.Can\main]
+Type=4
+[mru-list]
+1=main.c
+
+[ProjectLog]
+Days=2
+D1=06-04-2021
+D1_L=6
+D1_L1=[78509]Project Opened.
+D1_L2=[78570]Started Editing.
+D1_L3=[79292]Stopped Editing.
+D1_L4=[79985]Started Editing.
+D1_L5=[80224]Stopped Editing.
+TotalEdit=16
+TotalDebug=0
+D1_E=12
+D1_D=0
+D1_L6=[80225]Project Closed.
+D2=25-04-2021
+D2_L=14
+D2_L1=[44274]Project Opened.
+D2_L2=[44304]Started Editing.
+D2_L3=[44350]Stopped Editing.
+D2_E=4
+D2_D=0
+D2_L4=[44350]Project Closed.
+D2_L5=[45252]Project Opened.
+D2_L6=[45271]Started Editing.
+D2_L7=[45571]Stopped Editing.
+D2_L8=[46601]Started Editing.
+D2_L9=[46636]Stopped Editing.
+D2_L10=[46636]Project Closed.
+D2_L11=[49011]Project Opened.
+D2_L12=[49020]Started Editing.
+D2_L13=[49112]Stopped Editing.
+D2_L14=[49112]Project Closed.
+
+[Opened Files]
+1=main.c
+2=main.h
+3=..\..\..\..\..\..\..\Program Files (x86)\PICC\Drivers\can-PIC24.h
+4=..\..\..\..\..\..\..\Program Files (x86)\PICC\Drivers\can-PIC24.c
+5=
+[main.c]
+Type=4
+[Units]
+Count=1
+1=main (main)

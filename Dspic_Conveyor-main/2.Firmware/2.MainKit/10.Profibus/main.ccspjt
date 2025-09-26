@@ -1,0 +1,104 @@
+[PROJECT]
+Target=main.hex
+Processor_Text=DSPIC33FJ128MC706
+CCSVerions=5.025
+Compiler=PCD
+CCSVersion=5.025
+[Target Data]
+FileList=main.c
+[Directories]
+Include=
+[C:\Users\ngocm\Dropbox\Dspic_Conveyor\2.Firmware\2.MainKit\10.Profibus\main]
+Type=4
+[mru-list]
+1=main.c
+
+[ProjectLog]
+Days=6
+D1=21-03-2021
+D1_L=11
+D1_L1=[72765]Started Editing.
+D1_L2=[73309]Stopped Editing.
+D1_L3=[73886]Started Editing.
+D1_L4=[74084]Stopped Editing.
+TotalEdit=56
+TotalDebug=0
+D1_E=9
+D1_D=0
+D1_L5=[74107]Project Closed.
+D1_L6=[74138]Project Opened.
+D1_L7=[74158]Started Editing.
+D1_L8=[74458]Stopped Editing.
+D1_L9=[75739]Project Closed.
+D1_L10=[76595]Project Opened.
+D1_L11=[77182]Project Closed.
+D2=22-03-2021
+D2_L=2
+D2_L1=[78415]Project Opened.
+D2_L2=[81784]Project Closed.
+D3=04-04-2021
+D3_L=4
+D3_L1=[70067]Project Opened.
+D3_L2=[70270]Started Editing.
+D3_L3=[70645]Stopped Editing.
+D3_E=7
+D3_D=0
+D3_L4=[70645]Project Closed.
+D4=25-04-2021
+D4_L=16
+D4_L1=[36986]Project Opened.
+D4_L2=[37422]Started Editing.
+D4_L3=[37582]Stopped Editing.
+D4_E=27
+D4_D=0
+D4_L4=[37582]Project Closed.
+D4_L5=[38625]Project Opened.
+D4_L6=[39041]Started Editing.
+D4_L7=[39495]Stopped Editing.
+D4_L8=[39495]Project Closed.
+D4_L9=[39665]Project Opened.
+D4_L10=[39696]Started Editing.
+D4_L11=[39824]Stopped Editing.
+D4_L12=[39824]Project Closed.
+D4_L13=[43402]Project Opened.
+D4_L14=[43446]Started Editing.
+D4_L15=[44211]Stopped Editing.
+D4_L16=[44211]Project Closed.
+D5=28-04-2021
+D5_L=4
+D5_L1=[75077]Project Opened.
+D5_L2=[75098]Started Editing.
+D5_L3=[75180]Stopped Editing.
+D5_E=2
+D5_D=0
+D5_L4=[75180]Project Closed.
+D6=30-04-2021
+D6_L=8
+D6_L1=[45853]Project Opened.
+D6_L2=[45949]Project Closed.
+D6_L3=[46695]Project Opened.
+D6_L4=[46816]Project Closed.
+D6_L5=[47909]Project Opened.
+D6_L6=[47926]Started Editing.
+D6_L7=[48101]Stopped Editing.
+D6_E=3
+D6_D=0
+D6_L8=[48101]Project Closed.
+
+[Opened Files]
+1=main.c
+2=main.h
+3=profibus_master.c
+4=
+5=
+[main.c]
+Type=4
+
+[ExtraIncludes]
+Count=0
+1=main=c:\users\ngocm\dropbox\dspic_conveyor\2.firmware\4.testkit\profibus\profibus_master.c
+2=main=c:\users\ngocm\dropbox\dspic_conveyor\2.firmware\4.testkit\profibus\profibus_master.c
+3=main=c:\users\ngocm\dropbox\dspic_conveyor\2.firmware\4.testkit\profibus\profibus_master.c
+[Units]
+Count=1
+1=main (main)

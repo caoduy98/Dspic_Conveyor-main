@@ -1,0 +1,17 @@
+*** Error 12 "D:\file khác\Dspic_Conveyor-main\Dspic_Conveyor-main\2.Firmware\4.TestKit\Modbus\lib_modbus.c" Line 153(157,162): Undefined identifier   LED_1
+*** Error 12 "D:\file khác\Dspic_Conveyor-main\Dspic_Conveyor-main\2.Firmware\4.TestKit\Modbus\lcd_4bit.c" Line 18(28,34): Undefined identifier   LCD_EN
+*** Error 12 "D:\file khác\Dspic_Conveyor-main\Dspic_Conveyor-main\2.Firmware\4.TestKit\Modbus\lcd_4bit.c" Line 20(76,82): Undefined identifier   LCD_EN
+*** Error 12 "D:\file khác\Dspic_Conveyor-main\Dspic_Conveyor-main\2.Firmware\4.TestKit\Modbus\lcd_4bit.c" Line 27(218,224): Undefined identifier   LCD_D4
+*** Error 12 "D:\file khác\Dspic_Conveyor-main\Dspic_Conveyor-main\2.Firmware\4.TestKit\Modbus\lcd_4bit.c" Line 28(251,255): Undefined identifier   LCD_D5
+*** Error 12 "D:\file khác\Dspic_Conveyor-main\Dspic_Conveyor-main\2.Firmware\4.TestKit\Modbus\lcd_4bit.c" Line 29(27,33): Undefined identifier   LCD_D6
+*** Error 12 "D:\file khác\Dspic_Conveyor-main\Dspic_Conveyor-main\2.Firmware\4.TestKit\Modbus\lcd_4bit.c" Line 30(59,65): Undefined identifier   LCD_D7
+*** Error 12 "D:\file khác\Dspic_Conveyor-main\Dspic_Conveyor-main\2.Firmware\4.TestKit\Modbus\lcd_4bit.c" Line 50(224,230): Undefined identifier   LCD_RS
+*** Error 12 "D:\file khác\Dspic_Conveyor-main\Dspic_Conveyor-main\2.Firmware\4.TestKit\Modbus\lcd_4bit.c" Line 51(249,255): Undefined identifier   LCD_RW
+*** Error 12 "D:\file khác\Dspic_Conveyor-main\Dspic_Conveyor-main\2.Firmware\4.TestKit\Modbus\lcd_4bit.c" Line 52(15,21): Undefined identifier   LCD_EN
+*** Error 12 "D:\file khác\Dspic_Conveyor-main\Dspic_Conveyor-main\2.Firmware\4.TestKit\Modbus\lcd_4bit.c" Line 93(6,12): Undefined identifier   LCD_RS
+*** Error 12 "D:\file khác\Dspic_Conveyor-main\Dspic_Conveyor-main\2.Firmware\4.TestKit\Modbus\lcd_4bit.c" Line 95(61,67): Undefined identifier   LCD_RS
+*** Error 12 "main.c" Line 60(139,144): Undefined identifier   LED_3
+*** Error 12 "main.c" Line 64(202,207): Undefined identifier   LED_3
+*** Error 12 "main.c" Line 76(225,230): Undefined identifier   LED_2
+      15 Errors,  0 Warnings.
+Build Failed.

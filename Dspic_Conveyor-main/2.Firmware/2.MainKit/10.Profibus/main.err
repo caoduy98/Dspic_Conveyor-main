@@ -1,0 +1,4 @@
+>>> Warning 202 "C:\Users\ngocm\Dropbox\Dspic_Conveyor\2.Firmware\2.MainKit\10.Profibus\profibus_master.c" Line 25(9,20): Variable never used:   pfbus_group
+      Memory usage:   ROM=1%      RAM=2% - 2%
+      0 Errors,  1 Warnings.
+Build Successful.

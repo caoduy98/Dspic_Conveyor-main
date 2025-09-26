@@ -1,0 +1,63 @@
+[PROJECT]
+Target=main.hex
+Processor_Text=DSPIC33FJ128MC706
+CCSVerions=5.025
+Compiler=PCD
+CCSVersion=5.025
+[Target Data]
+FileList=main.c
+[Directories]
+Include=
+[E:\2021\Dspic_Conveyor\2.Firmware\2.MainKit\7.Bluetooth\main]
+Type=4
+[mru-list]
+1=main.c
+
+[ProjectLog]
+Days=3
+D1=16-03-2021
+D1_L=4
+D1_L1=[83029]Project Opened.
+D1_L2=[83045]Started Editing.
+D1_L3=[84000]Stopped Editing.
+TotalEdit=34
+TotalDebug=0
+D1_E=16
+D1_D=0
+D1_L4=[84000]Project Closed.
+D2=04-04-2021
+D2_L=6
+D2_L1=[73181]Project Opened.
+D2_L2=[73348]Project Closed.
+D2_L3=[76081]Project Opened.
+D2_L4=[76905]Started Editing.
+D2_L5=[77032]Stopped Editing.
+D2_E=3
+D2_D=0
+D2_L6=[77032]Project Closed.
+D3=24-04-2021
+D3_L=4
+D3_L1=[81399]Project Opened.
+D3_L2=[81493]Started Editing.
+D3_L3=[82357]Stopped Editing.
+D3_E=15
+D3_D=0
+D3_L4=[82357]Project Closed.
+
+[Opened Files]
+1=main.c
+2=hc05.h
+3=hc05.c
+4=main.h
+5=..\..\..\..\..\..\..\Program Files (x86)\PICC\Devices\33FJ128MC706.h
+6=
+[main.c]
+Type=4
+
+[ExtraIncludes]
+Count=2
+1=main=e:\2021\dspic_conveyor\2.firmware\2.mainkit\7.bluetooth\hc05.c
+2=main=e:\2021\dspic_conveyor\2.firmware\2.mainkit\7.bluetooth\hc05.h
+[Units]
+Count=1
+1=main (main)

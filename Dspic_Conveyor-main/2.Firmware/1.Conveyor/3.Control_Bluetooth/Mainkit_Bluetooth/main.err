@@ -1,0 +1,7 @@
+>>> Warning 207 "main.c" Line 24(1,1): Code has no effect
+>>> Warning 202 "E:\2021\Dspic_Conveyor\2.Firmware\1.Conveyor\3.Control_Bluetooth\Mainkit_Bluetooth\hc05.c" Line 10(9,16): Variable never used:   hc_addr
+>>> Warning 202 "E:\2021\Dspic_Conveyor\2.Firmware\1.Conveyor\3.Control_Bluetooth\Mainkit_Bluetooth\hc05.c" Line 13(9,19): Variable never used:   hc_command
+>>> Warning 202 "E:\2021\Dspic_Conveyor\2.Firmware\1.Conveyor\3.Control_Bluetooth\Mainkit_Bluetooth\hc05.c" Line 14(9,26): Variable never used:   hc_command_length
+      Memory usage:   ROM=2%      RAM=2% - 2%
+      0 Errors,  4 Warnings.
+Build Successful.

@@ -1,0 +1,196 @@
+W0      @SCRATCH
+W0L     _RETURN_
+W0 -W1  @READ_ROM_MEMORY.P1
+W0      @delay_ms1.P2
+W0      @delay_us1.P3
+W0 -W1  @DIV3232B.P4
+W0      @PRINTFU16_1421.P5
+W0L     @SPRINTF.P6
+W1      @SCRATCH
+W1      @WRITE_PACKED_MEMORY.P1
+W1      @READ_PACKED_MEMORY.P2
+W2      @READ_PACKED_MEMORY.P1
+W2      @WRITE_PACKED_MEMORY.P2
+W2 -W3  @DIV3232B.P3
+W2      @READ_ROM_MEMORY.P4
+W3      @WRITE_PACKED_MEMORY.P1
+W3      @READ_PACKED_MEMORY.P2
+W3      @READ_ROM_MEMORY.P3
+W4      @PRINTFU16_1421.P1
+400-401 C1CTRL1
+402-403 C1CTRL2
+404-405 C1VEC
+406-407 C1FCTRL
+408-409 C1FIFO
+40A-40B C1INTF
+40C-40D C1INTE
+40E-40F C1EC
+410-411 C1CFG1
+412-413 C1CFG2
+414     C1FEN1
+418-419 C1FMSKSEL1
+41A-41B C1FMSKSEL2
+420-421 C1RXFUL1
+420-421 C1BUFPNT1
+422-423 C1RXFUL2
+422-423 C1BUFPNT2
+424-425 C1BUFPNT3
+426-427 C1BUFPNT4
+428-429 C1RXOVF1
+42A-42B C1RXOVF2
+430-431 C1TR01CON
+430     C1RXM0SID
+432-433 C1TR23CON
+432     C1RXM0
+434-435 C1TR45CON
+434     C1RXM1SID
+436-437 C1TR67CON
+436     C1RXM2
+436     C1RXM1
+438     C1RXM2SID
+440     C1RXD
+440     C1RXF0SID
+442     C1TXD
+442     C1RXF0
+444     C1RXF1SID
+446     C1RXF1
+448     C1RXF2SID
+44A     C1RXF2
+44C     C1RXF3SID
+44E     C1RXF3
+450     C1RXF4SID
+452     C1RXF4
+454     C1RXF5SID
+456     C1RXF5
+458     C1RXF6SID
+45A     C1RXF6
+45C     C1RXF7SID
+45E     C1RXF7
+460     C1RXF8SID
+462     C1RXF8
+464     C1RXF9SID
+466     C1RXF9
+468     C1RXF10SID
+46A     C1RXF10
+46C     C1RXF11SID
+46E     C1RXF11
+470     C1RXF12SID
+472     C1RXF12
+474     C1RXF13SID
+476     C1RXF13
+478     C1RXF14SID
+47A     C1RXF14
+47C     C1RXF15SID
+47E     C1RXF15
+800     curmode
+801     i
+802-803 systick
+804-805 systick1000
+806-819 buf_lcd
+81A-81B @sprintf_string
+81C-81E MAIN.rxstat
+81C-81D can_fifo_getd.data
+81E-81F can_fifo_getd.i
+81F     MAIN.rx_len
+820-823 MAIN.rx_id
+820-821 can_fifo_getd.temp1
+822-823 can_fifo_getd.ptr
+824.0   can_fifo_getd.temp
+824-82B MAIN.BUFFER
+82E     can_set_buffer_size.size
+82E     lcd_gotoxy.x
+82E-82F can_enable_filter.filter
+82E     can_associate_filter_to_buffer.BUFFER
+82E     can_enable_b_transfer.b
+82E-82F can_set_id.addr
+82E-82F lcd_puts.s
+82E-82F can_getd.data
+82F     can_associate_filter_to_buffer.filter
+82F     lcd_gotoxy.y
+830-831 can_getd.i
+830     lcd_gotoxy.address
+830-831 can_enable_filter.ptr
+830-833 can_set_id.id
+832-833 can_getd.ptr
+834     can_set_id.ext
+834.0   can_getd.temp
+834-835 lcd_putchar.cX
+836-837 can_set_id.temp
+838     lcd_send_command.cX
+83C     lcd_send_4bit_data.cX
+83E     can_set_mode.mode
+840     can_get_id.BUFFER
+841     can_get_id.ext
+842-845 can_get_id.ret
+846-847 can_get_id.ptr
+848-849 can_get_id.temp
+84A-84B can_get_id.temp1
+4000-41FF ecan1_message_buffer
+4780-47FF Stack
+
+ROM Allocation:
+000200  @const1418.call
+000216  @const1419.call
+00022E  timer3_isr
+000252  can_set_mode
+00026E  can_set_baud
+0002AA  can_set_buffer_size
+00033C  can_config_DMA
+000374  can_set_id
+000422  can_associate_filter_to_buffer
+00057A  can_enable_filter
+0005A8  can_init
+000710  can_enable_b_transfer
+0007F0  @delay_ms1
+000800  lcd_send_4bit_data
+000862  lcd_enable
+000878  lcd_send_command
+0008A0  lcd_init
+0008FC  lcd_gotoxy
+000942  lcd_putchar
+000958  can_get_id
+0009DA  @SPRINTF
+0009E8  @PRINTFU16_1421
+000AB4  lcd_puts
+000AD2  MAIN
+000AD2  @cinit1
+000AE4  @cinit2
+000B6E  can_getd
+
+Project Directory:
+    C:\Users\ngocm\Dropbox\Dspic_Conveyor\2.Firmware\4.TestKit\Can\
+
+Project Files:
+    main.c                                                  [25-Apr-21 13:41  CRC=78682AB8]
+    main.h                                                  [06-Apr-21 22:24  CRC=E0654B75]
+    ..\..\..\..\..\..\..\Program Files (x86)\PICC\Devices\33FJ128MC706.h [18-Apr-14 16:58  CRC=8B35BDC2]
+    lcd_4bit.c                                              [14-Mar-21 20:43  CRC=77636269]
+    ..\..\..\..\..\..\..\Program Files (x86)\PICC\Drivers\can-PIC24.c [31-Jul-13 11:53  CRC=41315D03]
+    ..\..\..\..\..\..\..\Program Files (x86)\PICC\Drivers\stdint.h [30-Dec-08 09:01  CRC=9F7F640F]
+    ..\..\..\..\..\..\..\Program Files (x86)\PICC\Drivers\can-PIC24.h [31-Jul-13 11:52  CRC=85EB2643]
+
+Source signature=47EDA3F0
+
+Units:
+    main (main)
+
+Compiler Settings:
+    Processor:      DSPIC33FJ128MC706
+    Pointer Size:   16
+    ADC Range:      0-65535
+    Opt Level:      9
+    Short,Int,Long: SIGNED: 8,16,32
+    Float,Double:   32,64
+    Compile Mode:       CCS5
+
+Output Files:
+    XREF file:   main.xsym
+    Errors:      main.err
+    Ext Symbols: main.esym
+    INHX8:       main.hex
+    Symbols:     main.sym
+    List:        main.lst
+    Debug/COFF:  main.cof
+    Project:     main.ccspjt
+    Call Tree:   main.tre
+    Statistics:  main.STA

@@ -1,0 +1,6 @@
+>>> Warning 203 "E:\2021\Dspic_Conveyor\2.Firmware\1.Conveyor\5.Control_Zigbee\Mainkit_Zigbee\mrf24j40.c" Line 73(1,1): Condition always TRUE
+>>> Warning 207 "main.c" Line 23(1,1): Code has no effect
+>>> Warning 202 "E:\2021\Dspic_Conveyor\2.Firmware\1.Conveyor\5.Control_Zigbee\Mainkit_Zigbee\mrf24j40.c" Line 120(22,32): Variable never used:   crc_return
+      Memory usage:   ROM=4%      RAM=1% - 2%
+      0 Errors,  3 Warnings.
+Build Successful.

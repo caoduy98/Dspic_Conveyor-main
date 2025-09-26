@@ -1,0 +1,6 @@
+>>> Warning 203 "E:\2021\Dspic_Conveyor\2.Firmware\1.Conveyor\2.Control_Profibus\Conveyor_Profibus\system.c" Line 416(1,1): Condition always TRUE
+>>> Warning 202 "E:\2021\Dspic_Conveyor\2.Firmware\1.Conveyor\2.Control_Profibus\Conveyor_Profibus\system.c" Line 43(10,18): Variable never used:   distance
+>>> Warning 202 "E:\2021\Dspic_Conveyor\2.Firmware\1.Conveyor\2.Control_Profibus\Conveyor_Profibus\profibus_slave.c" Line 28(9,20): Variable never used:   pfbus_group
+      Memory usage:   ROM=7%      RAM=3% - 3%
+      0 Errors,  3 Warnings.
+Build Successful.

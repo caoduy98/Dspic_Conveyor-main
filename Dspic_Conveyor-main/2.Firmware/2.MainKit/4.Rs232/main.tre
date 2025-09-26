@@ -1,0 +1,8 @@
+ÀÄ2
+   ÃÄMAIN  0/206  Ram=3
+   ³  ÃÄ@cinit1  (Inline)  Ram=0
+   ³  ÃÄ@delay_ms1  0/16  Ram=2
+   ³  ÀÄ@const957  0/38  Ram=0
+   ÃÄtimer3_isr  0/34  Ram=0
+   ÀÄrda_isr  0/64  Ram=3
+      ÀÄ@GETCH_BIU_1  0/14  Ram=0

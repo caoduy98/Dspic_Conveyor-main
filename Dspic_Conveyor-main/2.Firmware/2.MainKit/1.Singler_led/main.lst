@@ -1,0 +1,240 @@
+CCS PCD C Compiler, Version 5.025, 43599               14-Mar-21 09:05
+
+               Filename:   E:\2021\Dspic_Conveyor\2.Firmware\2.MainKit\1.Singler_led\main.lst
+
+               ROM used:   800 bytes (1%)
+                           Largest free fragment is 64736
+               RAM used:   149 (1%) at main() level
+                           149 (1%) worst case
+               Stack used: 2 locations
+               Stack size: 128
+
+*
+00000:  GOTO    222
+.................... #include <main.h> 
+.................... #include <33FJ128MC706.h> 
+.................... //////////// Standard Header file for the DSPIC33FJ128MC706 device //////////////// 
+.................... /////////////////////////////////////////////////////////////////////////// 
+.................... ////        (C) Copyright 1996, 2013 Custom Computer Services          //// 
+.................... //// This source code may only be used by licensed users of the CCS C  //// 
+.................... //// compiler.  This source code may only be distributed to other      //// 
+.................... //// licensed users of the CCS C compiler.  No other use, reproduction //// 
+.................... //// or distribution is permitted without written permission.          //// 
+.................... //// Derivative programs created using this software in object code    //// 
+.................... //// form are not restricted in any way.                               //// 
+.................... /////////////////////////////////////////////////////////////////////////// 
+.................... #device DSPIC33FJ128MC706 
+*
+00200:  AND     W0,#7,W3
+00202:  LSR     W0,#3,W0
+00204:  ADD     W0,W2,W0
+00206:  BTSC    W0.0
+00208:  ADD     W3,#8,W3
+0020A:  BCLR    W0.0
+0020C:  CP0.B   W1L
+0020E:  BSW.Z   [W0].W3
+00210:  RETURN  
+....................  
+.................... #list 
+....................  
+....................  
+.................... #FUSES NOWDT                 	//No Watch Dog Timer 
+.................... #FUSES CKSFSM                	//Clock Switching is enabled, fail Safe clock monitor is enabled 
+.................... #FUSES NOJTAG                	//JTAG disabled 
+....................  
+.................... #device ICSP=1 
+.................... #use delay(crystal=7372800) 
+00212:  CP0     W0
+00214:  BTSC.B  42.1
+00216:  BRA     220
+00218:  REPEAT  #E61
+0021A:  NOP     
+0021C:  DEC     W0,W0
+0021E:  BRA     NZ,218
+00220:  RETURN  
+....................  
+.................... #use FIXED_IO( E_outputs=PIN_E1,PIN_E0 ) 
+.................... #use FIXED_IO( D_outputs=PIN_D11,PIN_D10,PIN_D9,PIN_D8 ) 
+.................... #use FIXED_IO( F_outputs=PIN_F5,PIN_F4 ) 
+....................  
+.................... #define D12	PIN_E0 
+.................... #define D13	PIN_E1 
+.................... #define D8	PIN_D8 
+.................... #define D9	PIN_D9 
+.................... #define D10	PIN_D10 
+.................... #define D11	PIN_D11 
+.................... #define D15	PIN_F4 
+.................... #define D14	PIN_F5 
+....................  
+....................  
+....................  
+....................  
+....................  
+.................... int pin_led[] = {D8, D9, D10, D11, D12, D13, D14, D15}; 
+.................... int index_led = 0; 
+.................... void main() 
+00222:  MOV     #4780,W15
+00224:  MOV     #47FF,W0
+00226:  MOV     W0,20
+00228:  NOP     
+0022A:  BSET.B  81.7
+0022C:  CLR     810
+0022E:  SETM    32C
+00230:  SETM    36C
+00232:  MOV     #16A8,W4
+00234:  MOV     W4,800
+00236:  MOV     #16A9,W4
+00238:  MOV     W4,802
+0023A:  MOV     #16AA,W4
+0023C:  MOV     W4,804
+0023E:  MOV     #16AB,W4
+00240:  MOV     W4,806
+00242:  MOV     #16D0,W4
+00244:  MOV     W4,808
+00246:  MOV     #16D1,W4
+00248:  MOV     W4,80A
+0024A:  MOV     #1705,W4
+0024C:  MOV     W4,80C
+0024E:  MOV     #1704,W4
+00250:  MOV     W4,80E
+.................... { 
+....................  
+....................  
+....................  
+....................    while(TRUE) 
+....................    { 
+....................       //All low 
+....................       for(index_led = 0; index_led < 8; index_led++) 
+00252:  CLR     810
+00254:  MOV     810,W4
+00256:  CP      W4,#8
+00258:  BRA     GE,27E
+....................       { 
+....................          output_low(pin_led[index_led]); 
+0025A:  MOV     810,W4
+0025C:  MUL.UU  W4,#2,W0
+0025E:  MOV     #800,W4
+00260:  ADD     W0,W4,W0
+00262:  MOV     [W0],W5
+00264:  MOV     #0,W1
+00266:  MOV     W5,W0
+00268:  MOV     #2,W2
+0026A:  CALL    200
+0026E:  MOV     #0,W1
+00270:  MOV     W5,W0
+00272:  MOV     #FFFE,W2
+00274:  CALL    200
+00278:  INC     0810
+0027A:  GOTO    254
+....................       } 
+....................       delay_ms(1000); 
+0027E:  MOV     #3E8,W0
+00280:  CALL    212
+....................        
+....................       //Single led 
+....................       //All low 
+....................       for(index_led = 0; index_led < 8; index_led++) 
+00284:  CLR     810
+00286:  MOV     810,W4
+00288:  CP      W4,#8
+0028A:  BRA     GE,2B6
+....................       { 
+....................          output_high(pin_led[index_led]); 
+0028C:  MOV     810,W4
+0028E:  MUL.UU  W4,#2,W0
+00290:  MOV     #800,W4
+00292:  ADD     W0,W4,W0
+00294:  MOV     [W0],W5
+00296:  MOV     #1,W1
+00298:  MOV     W5,W0
+0029A:  MOV     #2,W2
+0029C:  CALL    200
+002A0:  MOV     #0,W1
+002A2:  MOV     W5,W0
+002A4:  MOV     #FFFE,W2
+002A6:  CALL    200
+....................          delay_ms(1000); 
+002AA:  MOV     #3E8,W0
+002AC:  CALL    212
+002B0:  INC     0810
+002B2:  GOTO    286
+....................       } 
+....................        
+....................       //All low 
+....................       for(index_led = 0; index_led < 8; index_led++) 
+002B6:  CLR     810
+002B8:  MOV     810,W4
+002BA:  CP      W4,#8
+002BC:  BRA     GE,2E2
+....................       { 
+....................          output_low(pin_led[index_led]); 
+002BE:  MOV     810,W4
+002C0:  MUL.UU  W4,#2,W0
+002C2:  MOV     #800,W4
+002C4:  ADD     W0,W4,W0
+002C6:  MOV     [W0],W5
+002C8:  MOV     #0,W1
+002CA:  MOV     W5,W0
+002CC:  MOV     #2,W2
+002CE:  CALL    200
+002D2:  MOV     #0,W1
+002D4:  MOV     W5,W0
+002D6:  MOV     #FFFE,W2
+002D8:  CALL    200
+002DC:  INC     0810
+002DE:  GOTO    2B8
+....................       } 
+....................       delay_ms(1000); 
+002E2:  MOV     #3E8,W0
+002E4:  CALL    212
+....................        
+....................       //All high 
+....................       for(index_led = 0; index_led < 8; index_led++) 
+002E8:  CLR     810
+002EA:  MOV     810,W4
+002EC:  CP      W4,#8
+002EE:  BRA     GE,314
+....................       { 
+....................          output_high(pin_led[index_led]); 
+002F0:  MOV     810,W4
+002F2:  MUL.UU  W4,#2,W0
+002F4:  MOV     #800,W4
+002F6:  ADD     W0,W4,W0
+002F8:  MOV     [W0],W5
+002FA:  MOV     #1,W1
+002FC:  MOV     W5,W0
+002FE:  MOV     #2,W2
+00300:  CALL    200
+00304:  MOV     #0,W1
+00306:  MOV     W5,W0
+00308:  MOV     #FFFE,W2
+0030A:  CALL    200
+0030E:  INC     0810
+00310:  GOTO    2EA
+....................       } 
+....................       delay_ms(1000); 
+00314:  MOV     #3E8,W0
+00316:  CALL    212
+0031A:  GOTO    252
+....................    } 
+....................  
+.................... } 
+0031E:  PWRSAV  #0
+
+Configuration Fuses:
+   Word  1L: 00CF   NOWRTB NOBSS NORBS
+          H: FF00  
+   Word  2L: 00CF   NOWRTSS NOSSS NORSS
+          H: FF00  
+   Word  3L: 0007   NOWRT NOPROTECT
+          H: FF00  
+   Word  4L: 0082   PR IESO
+          H: FF00  
+   Word  5L: 0005   XT NOOSCIO CKSFSM
+          H: FF00  
+   Word  6L: 005F   WPOSTS16 WPRES128 WINDIS NOWDT
+          H: FF00  
+   Word  7L: 00E7   PUT128 LPOL_HIGH HPOL_HIGH NOPWMPIN
+          H: FF00  
+   Word  8L: 00C3   ICSP1 NOJTAG NODEBUG
+          H: FF00  

@@ -1,0 +1,62 @@
+
+ROM used:   1472/88064 (2%)
+            1472/88064 (2%) including unused fragments
+
+            1.0 Average locations per line
+            11.0 Average locations per statement
+
+RAM used:   266/16384 (2%) at main() level
+            307/16384 (2%) worst case
+
+Stack used: 54 worst case (12 in main + 42 for interrupts)
+Stack size: 128
+
+Lines Stmts  %   Files
+----- ----- ---  -----
+   64    23  17  main.c
+   17     0   0  main.h
+  965     0   0  ..\..\..\..\..\..\..\Program Files (x86)\PICC\Devices\33FJ128MC706.h
+  163     0   0  ..\..\..\..\..\..\..\Program Files (x86)\PICC\Drivers\stdint.h
+  215   111  83  lib_modbus_master.c
+   36     0   0  lib_modbus_master.h
+   34     0   0  ..\..\..\..\..\..\..\Program Files (x86)\PICC\Drivers\stdbool.h
+----- -----
+ 1494   134 Total
+
+Page ROM  %  RAM    Vol Diff  Functions:
+---- --- --- ---    --- ----  ----------
+0     16   1    2             @delay_ms1
+0     14   0    0             @GETCH_BIU_1
+0     28   1    0    138  2.2  MODBUS_Init
+0     30   1    4     95  3.3  MODBUS_GetData
+0      8   0    0     33  1.5  MODBUS_TickCheckMs
+0    240   8   15   1008  7.2  MODBUS_WriteCoils
+0    228   8   13    898  7.3  MODBUS_WriteRegister
+0     68   2    5    234  4.6  modbus_transmitData
+0     96   3   12    582 10.0  modbus_crc
+0     40   1    0     38  1.6  timer3_isr
+0     46   2    0     45  1.7  rda2_isr
+0    146   5    0    498  5.7  MAIN
+ Inline         0             @cinit1
+
+Program metrics:
+    Functions               10
+    Statements              134
+    Comments                188
+    Volume (V)              5309
+    Difficulty (D)          45.8
+    Effort to implement (E) 243408
+    Time to implement (T)   3 hours, 45 minutes
+    Est Delivered Bugs (B)  1
+    Cyclomatic Complexity   15
+    Maintainability (MI)    117
+
+ Segment     Used  Free
+-----------  ----  ----
+00000-00002     4  0  
+00004-001FE   508  0  
+00200-0FFFE   960  64064  
+10000-157FE     0  22528  
+
+
+

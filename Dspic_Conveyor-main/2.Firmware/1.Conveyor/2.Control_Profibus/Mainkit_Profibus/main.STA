@@ -1,0 +1,72 @@
+
+ROM used:   2452/88064 (3%)
+            2452/88064 (3%) including unused fragments
+
+            1.0 Average locations per line
+            4.3 Average locations per statement
+
+RAM used:   350/16384 (2%) at main() level
+            388/16384 (2%) worst case
+
+Stack used: 52 worst case (12 in main + 40 for interrupts)
+Stack size: 128
+
+Lines Stmts  %   Files
+----- ----- ---  -----
+   62    26   5  main.c
+   41     0   0  main.h
+  965     0   0  C:\Program Files (x86)\PICC\Devices\33FJ128MC706.h
+  163     0   0  C:\Program Files (x86)\PICC\Drivers\stdint.h
+   34     0   0  C:\Program Files (x86)\PICC\Drivers\stdbool.h
+   37     0   0  C:\Program Files (x86)\PICC\Drivers\stdio.h
+  423   125  22  C:\Program Files (x86)\PICC\Drivers\string.h
+   32     0   0  C:\Program Files (x86)\PICC\Drivers\stddef.h
+   28     0   0  C:\Program Files (x86)\PICC\Drivers\ctype.h
+  176   193  34  keyboard.c
+   85   105  18  display.c
+  297   125  22  profibus_master.c
+   20     0   0  profibus_master.h
+  100     0   0  profibus_comm.h
+----- -----
+ 2463   574 Total
+
+Page ROM  %  RAM    Vol Diff  Functions:
+---- --- --- ---    --- ----  ----------
+0     16   0    2             @delay_ms1
+0    112   2    1    407  3.2  low_row
+0    262   5    5   1896  4.9  read_key
+0    160   3    1    624  7.7  KeyPad_Process
+0    328   7    1   1531  3.4  convert
+0    234   5    9    835  3.4  display_7seg
+0    104   2    0    522  1.6  Display_Process
+0     64   1    0    491  2.4  PROFIBUS_Init
+0      8   0    0     32  1.9  PROFIBUS_TickHandler
+0     10   0    3     72  2.3  PROFIBUS_SetNumberInput
+0    240   5   12   1403  9.2  PROFIBUS_CyclicData
+0     74   2    5    234  4.6  pfbus_transmitData
+0     32   1    4    125  4.7  pfbus_check_sum
+0     48   1    0     47  1.7  timer3_isr
+0    248   5    0    549  5.7  MAIN
+ Inline         0             @cinit1
+
+Program metrics:
+    Functions               14
+    Statements              574
+    Comments                467
+    Volume (V)              13566
+    Difficulty (D)          55.3
+    Effort to implement (E) 750028
+    Time to implement (T)   11 hours, 34 minutes
+    Est Delivered Bugs (B)  3
+    Cyclomatic Complexity   56
+    Maintainability (MI)    97
+
+ Segment     Used  Free
+-----------  ----  ----
+00000-00002     4  0  
+00004-001FE   508  0  
+00200-0FFFE  1940  63084  
+10000-157FE     0  22528  
+
+
+

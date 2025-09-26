@@ -1,0 +1,5 @@
+>>> Warning 203 "E:\2021\Dspic_Conveyor\2.Firmware\1.Conveyor\6.Control_Can\Conveyor_Can\system.c" Line 418(1,1): Condition always TRUE
+>>> Warning 202 "E:\2021\Dspic_Conveyor\2.Firmware\1.Conveyor\6.Control_Can\Conveyor_Can\system.c" Line 43(10,18): Variable never used:   distance
+      Memory usage:   ROM=8%      RAM=5% - 5%
+      0 Errors,  2 Warnings.
+Build Successful.

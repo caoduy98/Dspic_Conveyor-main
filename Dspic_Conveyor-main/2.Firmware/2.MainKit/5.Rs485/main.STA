@@ -1,0 +1,58 @@
+
+ROM used:   940/88064 (1%)
+            940/88064 (1%) including unused fragments
+
+            0.5 Average locations per line
+            5.9 Average locations per statement
+
+RAM used:   203/16384 (1%) at main() level
+            203/16384 (1%) worst case
+
+Stack used: 42 worst case (2 in main + 40 for interrupts)
+Stack size: 128
+
+Lines Stmts  %   Files
+----- ----- ---  -----
+   80    35  22  main.c
+   17     0   0  main.h
+  965     0   0  ..\..\..\..\..\..\..\Program Files (x86)\PICC\Devices\33FJ128MC706.h
+  163     0   0  ..\..\..\..\..\..\..\Program Files (x86)\PICC\Drivers\stdint.h
+   34     0   0  ..\..\..\..\..\..\..\Program Files (x86)\PICC\Drivers\stdbool.h
+   37     0   0  ..\..\..\..\..\..\..\Program Files (x86)\PICC\Drivers\stdio.h
+  423   125  78  ..\..\..\..\..\..\..\Program Files (x86)\PICC\Drivers\string.h
+   32     0   0  ..\..\..\..\..\..\..\Program Files (x86)\PICC\Drivers\stddef.h
+   28     0   0  ..\..\..\..\..\..\..\Program Files (x86)\PICC\Drivers\ctype.h
+----- -----
+ 1779   160 Total
+
+Page ROM  %  RAM    Vol Diff  Functions:
+---- --- --- ---    --- ----  ----------
+0     16   1    2             @delay_ms1
+0     14   1    0             @GETCH_BIU_1
+0     34   2    0     17  1.3  timer3_isr
+0     64   3    3    133  3.9  rda_isr
+0    262  14    3    760  5.2  MAIN
+0     38   2    0             @const957
+ Inline         0             @cinit1
+
+Program metrics:
+    Functions               3
+    Statements              160
+    Comments                383
+    Volume (V)              1068
+    Difficulty (D)          10.5
+    Effort to implement (E) 11229
+    Time to implement (T)   10 minutes
+    Est Delivered Bugs (B)  0
+    Cyclomatic Complexity   4
+    Maintainability (MI)    27
+
+ Segment     Used  Free
+-----------  ----  ----
+00000-00002     4  0  
+00004-001FE   508  0  
+00200-0FFFE   428  64596  
+10000-157FE     0  22528  
+
+
+

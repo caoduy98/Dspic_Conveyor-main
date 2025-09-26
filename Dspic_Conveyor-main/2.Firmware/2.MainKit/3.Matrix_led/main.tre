@@ -1,0 +1,7 @@
+ÀÄ2
+   ÃÄMAIN  0/222  Ram=0
+   ³  ÃÄ@cinit1  (Inline)  Ram=0
+   ³  ÀÄdisplay  0/78  Ram=6
+   ³     ÃÄscan_column  0/240  Ram=4
+   ³     ÀÄputData_row  0/240  Ram=4
+   ÀÄtimer3_isr  0/42  Ram=0

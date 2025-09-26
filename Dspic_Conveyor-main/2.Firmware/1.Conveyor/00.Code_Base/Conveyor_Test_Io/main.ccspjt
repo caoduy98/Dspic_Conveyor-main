@@ -1,0 +1,125 @@
+[PROJECT]
+Target=main.hex
+Processor_Text=DSPIC33FJ128MC706
+CCSVerions=5.025
+Compiler=PCD
+CCSVersion=5.025
+[Target Data]
+FileList=main.c
+[Directories]
+Include=
+[C:\Users\ngocm\Dropbox\Base_Project_Conveyor\main]
+Type=4
+[mru-list]
+1=main.c
+
+[Opened Files]
+1=main.c
+2=analog.c
+3=analog.h
+4=main.h
+5=lcd_4bit.c
+6=digital.c
+7=lcd_4bit.h
+8=system.c
+9=system.h
+10=digital.h
+11=C:\Users\ngocm\Dropbox\Dspic_Conveyor\2.Firmware\1.Conveyor\00.Code_Base\Conveyor_Modbus\lcd_4bit.c
+12=
+[main.c]
+Type=4
+
+[ProjectLog]
+Days=8
+D1=22-03-2021
+D1_L=1
+D1_L1=[81803]Project Closed.
+D2=31-03-2021
+D2_L=1
+D2_L1=[82648]Project Opened.
+D3=01-04-2021
+D3_L=3
+D3_L1=[2056]Project Closed.
+D3_L2=[78636]Project Opened.
+D3_L3=[81926]Project Closed.
+D4=04-04-2021
+D4_L=16
+D4_L1=[30298]Project Opened.
+D4_L2=[30471]Started Editing.
+D4_L3=[30763]Stopped Editing.
+TotalEdit=166
+TotalDebug=0
+D4_E=5
+D4_D=0
+D4_L4=[30844]Project Closed.
+D4_L5=[31089]Project Opened.
+D4_L6=[31218]Started Editing.
+D4_L7=[31996]Project Closed.
+D4_L8=[32027]Project Opened.
+D4_L9=[32143]Project Closed.
+D4_L10=[32786]Project Opened.
+D4_L11=[33092]Started Editing.
+D4_L12=[33873]Stopped Editing.
+D4_L13=[34154]Started Editing.
+D4_L14=[34569]Stopped Editing.
+D4_L15=[34815]Started Editing.
+D4_L16=[34950]Project Closed.
+D5=25-04-2021
+D5_L=2
+D5_L1=[61405]Project Opened.
+D5_L2=[63922]Project Closed.
+D6=29-04-2021
+D6_L=10
+D6_L1=[78446]Project Opened.
+D6_L2=[79113]Started Editing.
+D6_L3=[79756]Project Closed.
+D6_L4=[79801]Project Opened.
+D6_L5=[79846]Started Editing.
+D6_L6=[82935]Stopped Editing.
+D6_L7=[82978]Started Editing.
+D6_L8=[83912]Stopped Editing.
+D6_L9=[84028]Started Editing.
+D6_L10=[86155]Stopped Editing.
+D7=30-04-2021
+D7_L=15
+D7_L1=[409]Started Editing.
+D7_L2=[1133]Stopped Editing.
+D7_L3=[1362]Started Editing.
+D7_L4=[1690]Stopped Editing.
+D7_E=131
+D7_D=0
+D7_L5=[27008]Project Closed.
+D7_L6=[27054]Project Opened.
+D7_L7=[27443]Started Editing.
+D7_L8=[28426]Stopped Editing.
+D7_L9=[28923]Started Editing.
+D7_L10=[29509]Stopped Editing.
+D7_L11=[30222]Started Editing.
+D7_L12=[31429]Stopped Editing.
+D7_L13=[31674]Started Editing.
+D7_L14=[31864]Stopped Editing.
+D7_L15=[31864]Project Closed.
+D8=04-05-2021
+D8_L=4
+D8_L1=[73442]Project Opened.
+D8_L2=[73489]Started Editing.
+D8_L3=[74383]Stopped Editing.
+D8_E=15
+D8_D=0
+D8_L4=[74383]Project Closed.
+
+[ExtraIncludes]
+Count=0
+1=main=c:\users\ngocm\dropbox\dspic_conveyor\2.firmware\1.conveyor\1.control_modbus\conveyor_modbus\analog.c
+2=main=c:\users\ngocm\dropbox\dspic_conveyor\2.firmware\1.conveyor\1.control_modbus\conveyor_modbus\lib_modbus.c
+3=main=c:\users\ngocm\dropbox\dspic_conveyor\2.firmware\1.conveyor\1.control_modbus\conveyor_modbus\lib_modbus.c
+4=main=c:\users\ngocm\dropbox\dspic_conveyor\2.firmware\1.conveyor\1.control_modbus\conveyor_modbus\lib_modbus.c
+5=main=c:\users\ngocm\dropbox\dspic_conveyor\2.firmware\1.conveyor\1.control_modbus\conveyor_modbus\lib_modbus.c
+6=main=c:\users\ngocm\dropbox\dspic_conveyor\2.firmware\1.conveyor\1.control_modbus\conveyor_modbus\lib_modbus.c
+7=main=c:\users\ngocm\dropbox\dspic_conveyor\2.firmware\1.conveyor\1.control_modbus\conveyor_modbus\lib_modbus.c
+8=main=c:\users\ngocm\dropbox\dspic_conveyor\2.firmware\1.conveyor\1.control_modbus\conveyor_modbus\lib_modbus.c
+9=main=c:\users\ngocm\dropbox\dspic_conveyor\2.firmware\1.conveyor\1.control_modbus\conveyor_modbus\lib_modbus.c
+10=main=c:\users\ngocm\dropbox\dspic_conveyor\2.firmware\1.conveyor\1.control_modbus\conveyor_modbus\lib_modbus.c
+[Units]
+Count=1
+1=main (main)

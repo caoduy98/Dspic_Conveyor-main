@@ -1,0 +1,78 @@
+
+ROM used:   3502/88064 (4%)
+            3502/88064 (4%) including unused fragments
+
+            1.4 Average locations per line
+            5.7 Average locations per statement
+
+RAM used:   226/16384 (1%) at main() level
+            292/16384 (2%) worst case
+
+Stack used: 56 worst case (18 in main + 38 for interrupts)
+Stack size: 128
+
+Lines Stmts  %   Files
+----- ----- ---  -----
+   58    22   4  main.c
+   51     0   0  main.h
+  965     0   0  C:\Program Files (x86)\PICC\Devices\33FJ128MC706.h
+  163     0   0  C:\Program Files (x86)\PICC\Drivers\stdint.h
+   34     0   0  C:\Program Files (x86)\PICC\Drivers\stdbool.h
+   37     0   0  C:\Program Files (x86)\PICC\Drivers\stdio.h
+  423   125  20  C:\Program Files (x86)\PICC\Drivers\string.h
+   32     0   0  C:\Program Files (x86)\PICC\Drivers\stddef.h
+   28     0   0  C:\Program Files (x86)\PICC\Drivers\ctype.h
+  176   193  31  keyboard.c
+   85   105  17  display.c
+  313   174  28  mrf24j40.c
+  202     0   0  mrf24j40.h
+----- -----
+ 2567   619 Total
+
+Page ROM  %  RAM    Vol Diff  Functions:
+---- --- --- ---    --- ----  ----------
+0     16   0    2             @delay_ms1
+0     18   0    2             @delay_us1
+0    112   2    1    407  3.2  low_row
+0    262   4    5   1896  4.9  read_key
+0    160   2    1    624  7.7  KeyPad_Process
+0    328   5    1   1531  3.4  convert
+0    234   3    9    835  3.4  display_7seg
+0    104   1    0    596  0.8  Display_Process
+0      8   0    4     24  1.2  delay_loop_us
+0      8   0    2     24  1.2  HAL_Delay
+0    440   6    3   1818  4.9  MRF24J40ME_Init
+0    166   2   11    542  5.7  send_data_txfifo
+0    132   2    5    945  4.9  MRF24J40ME_SendSpeed
+0     64   1    4    218  5.0  mrf_set_channel
+0    270   4   17    969  2.9  mrf_address_rf
+0     86   1    4    327  5.4  write_spi_data
+0     90   1    4    422  5.7  read_spi_data
+0     72   1    6    247  3.5  spi_write_long_address
+0     84   1    6    279  4.2  spi_read_long_address
+0     30   0    2     98  1.6  spi_write_short_address
+0     44   1    0     35  1.6  timer3_isr
+0    262   4    3    352  4.2  MAIN
+ Inline         0             @cinit1
+
+Program metrics:
+    Functions               20
+    Statements              619
+    Comments                371
+    Volume (V)              20110
+    Difficulty (D)          67.2
+    Effort to implement (E) 1350602
+    Time to implement (T)   20 hours, 51 minutes
+    Est Delivered Bugs (B)  4
+    Cyclomatic Complexity   55
+    Maintainability (MI)    98
+
+ Segment     Used  Free
+-----------  ----  ----
+00000-00002     4  0  
+00004-001FE   508  0  
+00200-0FFFE  2990  62034  
+10000-157FE     0  22528  
+
+
+

@@ -1,0 +1,227 @@
+W0      @SCRATCH
+W0L     _RETURN_
+W0 -W1  @READ_ROM_MEMORY.P1
+W0      @delay_ms1.P2
+W0 -W1  @SPI_XFERM_1.P3
+W0 -W1  @DIV3232B.P4
+W0      @PRINTFD16_1107.P5
+W0L     @SPRINTF.P6
+W0      @delay_us1.P7
+W1      @SCRATCH
+W1      @WRITE_PACKED_MEMORY.P1
+W1      @READ_PACKED_MEMORY.P2
+W2 -W3  @DIV3232B.P1
+W2      @READ_ROM_MEMORY.P2
+W2      @WRITE_PACKED_MEMORY.P3
+W2      @READ_PACKED_MEMORY.P4
+W2      @SPI_XFERM_1.P5
+W3      @READ_ROM_MEMORY.P1
+W3      @WRITE_PACKED_MEMORY.P2
+W3      @READ_PACKED_MEMORY.P3
+W4      @PRINTFD16_1107.P1
+85A-85B rs232_errors
+85C-85D strtok.save
+85E-861 analog_input_value
+862-865 analog_output_value
+866-868 digital_input_state
+869     last_state_ss_first
+86A-86C digital_output_state
+86D     last_state_ss_magnetic
+86E-881 lcd_line1
+882-895 lcd_line2
+896-897 speed_conveyor
+898-899 distance
+89A-89B all_object
+89C-89D magnetic_object
+89E-8A7 vtarget_magnetic
+8A8-8B1 vtarget_tray_normal
+8B2-8BB vtarget_tray_magnetic
+8BC-8C1 target_magnetic
+8C2-8C7 target_tray_normal
+8C8-8CD target_tray_magnetic
+8CE     count_full_tray
+8CF.0   is_full_tray
+8CF.1   run_state
+8CF.2   set_speed
+8CF.3   auto_detect_item
+8CF.4   auto_detect_item_magnetic
+8CF.5   auto_detect_ss_tray
+8D0     SYSTEM_Process10ms.count
+8D1     state_auto
+8D2-8D5 systick
+8D6-8D9 auto_last_time_detect_item
+8DA-8DD auto_wait_tray_item
+8DE-8E1 time_wait
+8E2-8E3 @sprintf_string
+8E4-8EB modbus_register_value
+8EC-8EF modbus_coil
+8F0-92F modbus_rx_buff
+930-96F modbus_tx_buff
+970     modbus_rx_count
+971     modbus_tx_count
+972     modbus_tick
+973     lengRequest
+974-9B3 bufReqest
+9B4-9B5 tick10ms
+9B6-9B7 tick100ms
+9B8-9B9 tick500ms
+9BA-9BB tick1000ms
+9BC     DIGITAL_GetInputState.index
+9BC-9BD ANALOG_UpdateOutputValue.OutDAC
+9BC     DIGITAL_UpdateOutputState.i
+9BC     LCD_Process.i
+9BC     DIGITAL_UpdateInputState.i
+9BC     DIGITAL_SetOutputState.index
+9BC     MODBUS_Procees.bytefollow
+9BC-9BD target_init.target
+9BD     MODBUS_Procees.func
+9BD     DIGITAL_SetOutputState.state
+9BE     LCD_Gotoxy.x
+9BE-9BF target_init.pData
+9BE-9BF MODBUS_Procees.crc
+9BE     MODBUS_GetData.data
+9BE     ANALOG_UpdateOutputValue.i
+9BF     LCD_Gotoxy.y
+9C0     target_init.sizeTarget
+9C0     lcd_putchar.cX
+9C0-9C1 MODBUS_Procees.addr
+9C0     LCD_Gotoxy.address
+9C2     lcd_send_command.cX
+9C2-9C3 MODBUS_Procees.length_request
+9C4-9C5 MODBUS_Procees.value_register_write
+9C6     MODBUS_Procees.count
+9C8     lcd_send_4bit_data.cX
+9CC-9CD modbus_responseFunc03.addr_start
+9CC-9CD mudbus_responseFunc01.addr_start
+9CC-9CD modbus_responseFunc05.addr_start
+9CC-9CD modbus_responseFunc06.addr_start
+9CE-9CF modbus_responseFunc03.length
+9CE-9CF mudbus_responseFunc01.length
+9CE-9CF modbus_responseFunc06.value
+9CE-9CF modbus_responseFunc05.value
+9D0-9D1 modbus_responseFunc05.crc_tx
+9D0-9D1 modbus_responseFunc06.crc_tx
+9D0-9D1 mudbus_responseFunc01.crc_tx
+9D0-9D1 modbus_responseFunc03.crc_tx
+9D2     mudbus_responseFunc01.temp_value
+9D2     modbus_responseFunc03.i
+9D3     mudbus_responseFunc01.temp_length
+9D4     mudbus_responseFunc01.index_coil
+9D5     mudbus_responseFunc01.count
+9DA-9DB modbus_transmitData.pData
+9DA-9DB modbus_crc.pData
+9DC     modbus_crc.length
+9DC     modbus_transmitData.length
+9DD     modbus_crc.i
+9DD     modbus_transmitData.i
+9DE-9DF modbus_crc.temp
+9E0-9E1 modbus_crc.temp2
+9E2-9E3 modbus_crc.flag
+9E2     @PUTCHAR_4_.P1
+9E4     modbus_crc.j
+3F80-3FFF Stack
+
+ROM Allocation:
+000200  @const1087.call
+00021E  @const1088.call
+00023C  @const1089.call
+00025A  @const1090.call
+000278  @const1105.call
+000296  @const1109.call
+0002B4  @const1110.call
+0002D0  @const1114.call
+0002EC  @const1115.call
+00030A  timer3_isr
+000338  rda_isr
+000358  rda2_isr
+000378  ANALOG_Init
+000396  DIGITAL_UpdateInputState
+000424  DIGITAL_UpdateOutputState
+000484  DIGITAL_Init
+0004C2  target_init
+0004F4  lcd_send_4bit_data
+000556  lcd_enable
+00056C  lcd_send_command
+000594  LCD_Init
+0005F0  LCD_Clear
+0005FE  LCD_Gotoxy
+000644  lcd_putchar
+00065A  LCD_Process
+0006B8  @delay_ms1
+0006C8  DIGITAL_SetOutputState
+000724  DIGITAL_GetInputState
+00074A  SYSTEM_Init
+00083C  MODBUS_Init
+000858  @GETCH_4_
+00087E  MODBUS_GetData
+0008A0  modbus_crc
+000900  @PUTCHAR_4_
+000924  modbus_transmitData
+00095A  mudbus_responseFunc01
+000A62  modbus_responseFunc03
+000B42  modbus_responseFunc05
+000C26  modbus_responseFunc06
+000CF6  modbus_clearRxBuff
+000D02  MODBUS_Procees
+000EF0  ANALOG_UpdateInputValue
+000EF2  SYSTEM_Process10ms
+000F0A  system_control_auto
+0010A4  @SPRINTF
+0010B2  @PRINTFD16_1107
+0011B8  SYSTEM_Process100ms
+001490  ANALOG_UpdateOutputValue
+001580  SYSTEM_Process500ms
+001634  SYSTEM_Process1000ms
+001636  @cinit1
+001636  MAIN
+0016C8  @cinit2
+
+Project Directory:
+    D:\file khác\Dspic_Conveyor-main\Dspic_Conveyor-main\2.Firmware\1.Conveyor\1.Control_Modbus\Conveyor_Modbus\
+
+Project Files:
+    main.c                                                  [09-May-21 21:28  CRC=D9A85C1E]
+    main.h                                                  [09-May-21 21:28  CRC=1B3FD84B]
+    C:\Program Files (x86)\PICC\Devices\33FJ128MC706.h      [12-Nov-13 14:36  CRC=BC96E47F]
+    system.c                                                [09-May-21 21:28  CRC=475491D1]
+    C:\Program Files (x86)\PICC\Drivers\string.h            [14-Jul-11 10:13  CRC=23EDEC8F]
+    C:\Program Files (x86)\PICC\Drivers\stddef.h            [16-Jul-10 09:27  CRC=897CEC6C]
+    C:\Program Files (x86)\PICC\Drivers\ctype.h             [03-Jan-08 13:55  CRC=2D1F019F]
+    system.h                                                [09-May-21 21:28  CRC=EE4C9179]
+    C:\Program Files (x86)\PICC\Drivers\stdint.h            [30-Dec-08 09:01  CRC=9F7F640F]
+    C:\Program Files (x86)\PICC\Drivers\stdbool.h           [21-May-12 10:29  CRC=815AEDE8]
+    C:\Program Files (x86)\PICC\Drivers\stdio.h             [31-Jul-07 13:24  CRC=4E4534F4]
+    analog.c                                                [09-May-21 21:28  CRC=0324C2B5]
+    analog.h                                                [09-May-21 21:28  CRC=06A88147]
+    digital.c                                               [09-May-21 21:28  CRC=F8A29DE2]
+    digital.h                                               [09-May-21 21:28  CRC=882DAF0A]
+    lcd_4bit.c                                              [09-May-21 21:28  CRC=457B77AF]
+    lcd_4bit.h                                              [09-May-21 21:28  CRC=D872A938]
+    lib_modbus.c                                            [09-May-21 21:28  CRC=BAF33FC4]
+    lib_modbus.h                                            [09-May-21 21:28  CRC=34FCA8F6]
+
+Source signature=FE41E136
+
+Units:
+    main (main)
+
+Compiler Settings:
+    Processor:      DSPIC33FJ128MC706
+    Pointer Size:   16
+    ADC Range:      0-255
+    Opt Level:      9
+    Short,Int,Long: SIGNED: 8,16,32
+    Float,Double:   32,64
+    ICD Provisions: Yes
+
+Output Files:
+    XREF file:   main.xsym
+    Errors:      main.err
+    Ext Symbols: main.esym
+    INHX8:       main.hex
+    Symbols:     main.sym
+    List:        main.lst
+    Debug/COFF:  main.cof
+    Project:     main.ccspjt
+    Call Tree:   main.tre
+    Statistics:  main.STA

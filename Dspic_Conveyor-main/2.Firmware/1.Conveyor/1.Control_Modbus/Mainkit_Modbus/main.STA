@@ -1,0 +1,70 @@
+
+ROM used:   2406/88064 (3%)
+            2406/88064 (3%) including unused fragments
+
+            1.0 Average locations per line
+            4.3 Average locations per statement
+
+RAM used:   306/16384 (2%) at main() level
+            343/16384 (2%) worst case
+
+Stack used: 52 worst case (12 in main + 40 for interrupts)
+Stack size: 128
+
+Lines Stmts  %   Files
+----- ----- ---  -----
+   61    23   4  main.c
+   44     0   0  main.h
+  965     0   0  C:\Program Files (x86)\PICC\Devices\33FJ128MC706.h
+  163     0   0  C:\Program Files (x86)\PICC\Drivers\stdint.h
+   34     0   0  C:\Program Files (x86)\PICC\Drivers\stdbool.h
+   37     0   0  C:\Program Files (x86)\PICC\Drivers\stdio.h
+  423   125  22  C:\Program Files (x86)\PICC\Drivers\string.h
+   32     0   0  C:\Program Files (x86)\PICC\Drivers\stddef.h
+   28     0   0  C:\Program Files (x86)\PICC\Drivers\ctype.h
+  175   193  35  keyboard.c
+   85   105  19  display.c
+  215   111  20  lib_modbus_master.c
+   36     0   0  lib_modbus_master.h
+----- -----
+ 2298   557 Total
+
+Page ROM  %  RAM    Vol Diff  Functions:
+---- --- --- ---    --- ----  ----------
+0     16   0    2             @delay_ms1
+0    112   2    1    407  3.2  low_row
+0    262   5    5   1896  4.9  read_key
+0    160   3    1    624  7.7  KeyPad_Process
+0    328   7    1   1531  3.4  convert
+0    234   5    9    835  3.4  display_7seg
+0    104   2    0    463  3.0  Display_Process
+0     28   1    0    138  2.2  MODBUS_Init
+0      8   0    0     33  1.5  MODBUS_TickCheckMs
+0    228   5   13    898  7.3  MODBUS_WriteRegister
+0     68   1    5    234  4.6  modbus_transmitData
+0     96   2   12    584  9.8  modbus_crc
+0     48   1    0     47  1.7  timer3_isr
+0    202   4    3    378  4.2  MAIN
+ Inline         0             @cinit1
+
+Program metrics:
+    Functions               13
+    Statements              557
+    Comments                377
+    Volume (V)              12434
+    Difficulty (D)          58.1
+    Effort to implement (E) 722685
+    Time to implement (T)   11 hours, 9 minutes
+    Est Delivered Bugs (B)  3
+    Cyclomatic Complexity   56
+    Maintainability (MI)    118
+
+ Segment     Used  Free
+-----------  ----  ----
+00000-00002     4  0  
+00004-001FE   508  0  
+00200-0FFFE  1894  63130  
+10000-157FE     0  22528  
+
+
+

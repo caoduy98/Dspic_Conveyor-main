@@ -1,0 +1,62 @@
+
+ROM used:   1232/88064 (1%)
+            1232/88064 (1%) including unused fragments
+
+            0.7 Average locations per line
+            8.3 Average locations per statement
+
+RAM used:   315/16384 (2%) at main() level
+            349/16384 (2%) worst case
+
+Stack used: 54 worst case (12 in main + 42 for interrupts)
+Stack size: 128
+
+Lines Stmts  %   Files
+----- ----- ---  -----
+   58    24  16  main.c
+   19     0   0  main.h
+  965     0   0  ..\..\..\..\..\..\..\Program Files (x86)\PICC\Devices\33FJ128MC706.h
+  163     0   0  ..\..\..\..\..\..\..\Program Files (x86)\PICC\Drivers\stdint.h
+  297   125  84  profibus_master.c
+   34     0   0  ..\..\..\..\..\..\..\Program Files (x86)\PICC\Drivers\stdbool.h
+   20     0   0  profibus_master.h
+  100     0   0  profibus_comm.h
+----- -----
+ 1656   149 Total
+
+Page ROM  %  RAM    Vol Diff  Functions:
+---- --- --- ---    --- ----  ----------
+0     14   1    0             @GETCH_BIU_1
+0     64   3    0    491  2.4  PROFIBUS_Init
+0     30   1    4     99  3.3  PROFIBUS_GetRxData
+0      8   0    0     32  1.9  PROFIBUS_TickHandler
+0     10   0    3     72  2.3  PROFIBUS_SetNumberInput
+0    240  10   12   1403  9.2  PROFIBUS_CyclicData
+0     74   3    5    234  4.6  pfbus_transmitData
+0     32   1    4    125  4.7  pfbus_check_sum
+0     40   2    0     38  1.6  timer3_isr
+0     46   2    0     45  1.7  rda_isr
+0    162   7    2    472  5.2  MAIN
+ Inline         0             @cinit1
+
+Program metrics:
+    Functions               10
+    Statements              149
+    Comments                275
+    Volume (V)              4415
+    Difficulty (D)          38.0
+    Effort to implement (E) 167682
+    Time to implement (T)   2 hours, 35 minutes
+    Est Delivered Bugs (B)  1
+    Cyclomatic Complexity   12
+    Maintainability (MI)    143
+
+ Segment     Used  Free
+-----------  ----  ----
+00000-00002     4  0  
+00004-001FE   508  0  
+00200-0FFFE   720  64304  
+10000-157FE     0  22528  
+
+
+

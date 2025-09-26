@@ -1,0 +1,61 @@
+[PROJECT]
+Target=main.hex
+Processor_Text=DSPIC33FJ128MC706
+CCSVerions=5.025
+Compiler=PCD
+CCSVersion=5.025
+[Target Data]
+FileList=main.c
+[Directories]
+Include=
+[E:\2021\Dspic_Conveyor\2.Firmware\2.MainKit\4.Rs232\main]
+Type=4
+[mru-list]
+1=main.c
+
+[ProjectLog]
+Days=3
+D1=14-03-2021
+D1_L=6
+D1_L1=[41251]Project Opened.
+D1_L2=[41307]Started Editing.
+D1_L3=[42407]Stopped Editing.
+TotalEdit=80
+TotalDebug=0
+D1_E=19
+D1_D=0
+D1_L4=[42407]Project Closed.
+D1_L5=[43356]Project Opened.
+D1_L6=[43711]Project Closed.
+D2=24-04-2021
+D2_L=4
+D2_L1=[75296]Project Opened.
+D2_L2=[75507]Started Editing.
+D2_L3=[75835]Stopped Editing.
+D2_E=6
+D2_D=0
+D2_L4=[75835]Project Closed.
+D3=30-04-2021
+D3_L=10
+D3_L1=[51683]Project Opened.
+D3_L2=[52344]Started Editing.
+D3_L3=[52745]Stopped Editing.
+D3_L4=[52780]Started Editing.
+D3_L5=[53430]Stopped Editing.
+D3_L6=[53600]Started Editing.
+D3_L7=[54737]Stopped Editing.
+D3_L8=[54741]Started Editing.
+D3_L9=[56742]Stopped Editing.
+D3_E=55
+D3_D=0
+D3_L10=[56742]Project Closed.
+
+[Opened Files]
+1=main.h
+2=main.c
+3=
+[main.c]
+Type=4
+[Units]
+Count=1
+1=main (main)

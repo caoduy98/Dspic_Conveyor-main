@@ -1,0 +1,103 @@
+[PROJECT]
+Target=main.hex
+Processor_Text=DSPIC33FJ128MC706
+CCSVerions=5.025
+Compiler=PCD
+CCSVersion=5.025
+[Target Data]
+FileList=main.c
+[Directories]
+Include=
+[E:\2021\Dspic_Conveyor\2.Firmware\2.MainKit\4.Rs232\main]
+Type=4
+[mru-list]
+1=main.c
+
+[ProjectLog]
+Days=6
+D1=14-03-2021
+D1_L=6
+D1_L1=[41251]Project Opened.
+D1_L2=[41307]Started Editing.
+D1_L3=[42407]Stopped Editing.
+TotalEdit=662
+TotalDebug=0
+D1_E=19
+D1_D=0
+D1_L4=[42407]Project Closed.
+D1_L5=[43356]Project Opened.
+D1_L6=[43711]Project Closed.
+D2=24-04-2021
+D2_L=4
+D2_L1=[75296]Project Opened.
+D2_L2=[75507]Started Editing.
+D2_L3=[75835]Stopped Editing.
+D2_E=6
+D2_D=0
+D2_L4=[75835]Project Closed.
+D3=30-04-2021
+D3_L=10
+D3_L1=[51683]Project Opened.
+D3_L2=[52344]Started Editing.
+D3_L3=[52745]Stopped Editing.
+D3_L4=[52780]Started Editing.
+D3_L5=[53430]Stopped Editing.
+D3_L6=[53600]Started Editing.
+D3_L7=[54737]Stopped Editing.
+D3_L8=[54741]Started Editing.
+D3_L9=[56742]Stopped Editing.
+D3_E=55
+D3_D=0
+D3_L10=[56742]Project Closed.
+D4=02-05-2021
+D4_L=4
+D4_L1=[79853]Project Opened.
+D4_L2=[80608]Started Editing.
+D4_L3=[84959]Stopped Editing.
+D4_L4=[84985]Started Editing.
+D5=03-05-2021
+D5_L=12
+D5_L1=[28577]Stopped Editing.
+D5_E=581
+D5_D=0
+D5_L2=[28577]Project Closed.
+D5_L3=[43096]Project Opened.
+D5_L4=[43391]Started Editing.
+D5_L5=[43700]Stopped Editing.
+D5_L6=[44757]Started Editing.
+D5_L7=[45188]Stopped Editing.
+D5_L8=[45188]Project Closed.
+D5_L9=[45798]Project Opened.
+D5_L10=[45841]Started Editing.
+D5_L11=[46102]Stopped Editing.
+D5_L12=[46102]Project Closed.
+D6=09-05-2021
+D6_L=6
+D6_L1=[57317]Project Opened.
+D6_L2=[57331]Started Editing.
+D6_L3=[57366]Stopped Editing.
+D6_E=1
+D6_D=0
+D6_L4=[57366]Project Closed.
+D6_L5=[61022]Project Opened.
+D6_L6=[61071]Project Closed.
+
+[Opened Files]
+1=main.c
+2=display.c
+3=keyboard.c
+4=mrf24j40.c
+5=C:\Program Files (x86)\PICC\Devices\33FJ128MC706.h
+6=main.h
+7=
+[main.c]
+Type=4
+
+[ExtraIncludes]
+Count=2
+1=main=e:\2021\dspic_conveyor\2.firmware\1.conveyor\5.control_zigbee\mainkit_zigbee\mrf24j40.c
+2=main=e:\2021\dspic_conveyor\2.firmware\1.conveyor\5.control_zigbee\mainkit_zigbee\mrf24j40.h
+3=main=e:\2021\dspic_conveyor\2.firmware\1.conveyor\5.control_zigbee\mainkit_zigbee\mrf24j40.c
+[Units]
+Count=1
+1=main (main)

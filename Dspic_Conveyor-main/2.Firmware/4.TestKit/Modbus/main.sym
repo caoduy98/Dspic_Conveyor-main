@@ -1,0 +1,147 @@
+W0      @SCRATCH
+W0L     _RETURN_
+W0      @PRINTFU16_938.P1
+W0 -W1  @READ_ROM_MEMORY.P2
+W0 -W1  @DIV3232B.P3
+W0L     @SPRINTF.P4
+W0      @delay_us1.P5
+W0      @delay_ms1.P6
+W1      @SCRATCH
+W1      @WRITE_PACKED_MEMORY.P1
+W1      @READ_PACKED_MEMORY.P2
+W2      @READ_PACKED_MEMORY.P1
+W2 -W3  @DIV3232B.P2
+W2      @READ_ROM_MEMORY.P3
+W2      @WRITE_PACKED_MEMORY.P4
+W3      @READ_PACKED_MEMORY.P1
+W3      @READ_ROM_MEMORY.P2
+W3      @WRITE_PACKED_MEMORY.P3
+W4      @PRINTFU16_938.P1
+800-801 rs232_errors
+802-809 modbus_register_value
+80A-80D modbus_coil
+80E-84D modbus_rx_buff
+84E-88D modbus_tx_buff
+88E     modbus_rx_count
+88F     modbus_tx_count
+890     modbus_tick
+891     lengRequest
+892-8D1 bufReqest
+8D2     rx_uart
+8D4-8D5 systick
+8D6-8D7 systick100
+8D8-8D9 systick1000
+8DA-8ED buf_lcd
+8EE-8EF @sprintf_string
+8F0-8F1 lcd_puts.s
+8F0     lcd_gotoxy.x
+8F0     MODBUS_Procees.bytefollow
+8F1     lcd_gotoxy.y
+8F1     MODBUS_Procees.func
+8F2     lcd_gotoxy.address
+8F2-8F3 MODBUS_Procees.crc
+8F4-8F5 MODBUS_Procees.addr
+8F6-8F7 lcd_putchar.cX
+8F6-8F7 MODBUS_Procees.length_request
+8F8-8F9 MODBUS_Procees.value_register_write
+8FA     MODBUS_Procees.count
+8FA     lcd_send_command.cX
+8FC-8FD modbus_responseFunc03.addr_start
+8FC-8FD mudbus_responseFunc01.addr_start
+8FC-8FD modbus_responseFunc06.addr_start
+8FC-8FD modbus_responseFunc05.addr_start
+8FE-8FF modbus_responseFunc03.length
+8FE-8FF mudbus_responseFunc01.length
+8FE-8FF modbus_responseFunc05.value
+8FE-8FF modbus_responseFunc06.value
+900-901 modbus_responseFunc05.crc_tx
+900-901 mudbus_responseFunc01.crc_tx
+900-901 modbus_responseFunc06.crc_tx
+900     lcd_send_4bit_data.cX
+900-901 modbus_responseFunc03.crc_tx
+902     mudbus_responseFunc01.temp_value
+902     modbus_responseFunc03.i
+903     mudbus_responseFunc01.temp_length
+904     mudbus_responseFunc01.index_coil
+905     mudbus_responseFunc01.count
+90A-90B modbus_transmitData.pData
+90A-90B modbus_crc.pData
+90C     modbus_crc.length
+90C     modbus_transmitData.length
+90D     modbus_crc.i
+90D     modbus_transmitData.i
+90E-90F modbus_crc.temp
+910-911 modbus_crc.temp2
+912-913 modbus_crc.flag
+914     modbus_crc.j
+930     MODBUS_GetData.data
+4780-47FF Stack
+
+ROM Allocation:
+000200  @const935.call
+000218  @const936.call
+000234  timer3_isr
+00025A  @GETCH_BIU_1
+000268  MODBUS_GetData
+00028A  rda_isr
+0002B8  @delay_ms1
+0002C8  lcd_send_4bit_data
+00032A  lcd_enable
+000340  lcd_send_command
+000368  lcd_init
+0003C4  lcd_gotoxy
+00040A  lcd_putchar
+000420  MODBUS_Init
+00043C  modbus_crc
+00049C  modbus_transmitData
+0004D2  mudbus_responseFunc01
+0005DA  modbus_responseFunc03
+0006BA  modbus_responseFunc05
+00079E  modbus_responseFunc06
+00086E  modbus_clearRxBuff
+00087A  MODBUS_Procees
+000A50  @SPRINTF
+000A5E  @PRINTFU16_938
+000B2A  lcd_puts
+000B48  MAIN
+000B48  @cinit1
+000B7E  @cinit2
+
+Project Directory:
+    C:\Users\ngocm\Dropbox\Dspic_Conveyor\2.Firmware\4.TestKit\Modbus\
+
+Project Files:
+    main.c                                                  [25-Apr-21 10:10  CRC=6A6A1874]
+    main.h                                                  [14-Mar-21 14:09  CRC=A63B63B4]
+    ..\..\..\..\..\..\..\Program Files (x86)\PICC\Devices\33FJ128MC706.h [18-Apr-14 16:58  CRC=8B35BDC2]
+    lib_modbus.c                                            [25-Apr-21 10:11  CRC=FC1B9FE7]
+    lib_modbus.h                                            [04-Apr-21 19:13  CRC=B425156F]
+    ..\..\..\..\..\..\..\Program Files (x86)\PICC\Drivers\stdint.h [30-Dec-08 09:01  CRC=9F7F640F]
+    ..\..\..\..\..\..\..\Program Files (x86)\PICC\Drivers\stdbool.h [21-May-12 10:29  CRC=815AEDE8]
+    lcd_4bit.c                                              [14-Mar-21 20:43  CRC=77636269]
+
+Source signature=5BBD0609
+
+Units:
+    main (main)
+
+Compiler Settings:
+    Processor:      DSPIC33FJ128MC706
+    Pointer Size:   16
+    ADC Range:      0-65535
+    Opt Level:      9
+    Short,Int,Long: SIGNED: 8,16,32
+    Float,Double:   32,64
+    Compile Mode:       CCS5
+
+Output Files:
+    XREF file:   main.xsym
+    Errors:      main.err
+    Ext Symbols: main.esym
+    INHX8:       main.hex
+    Symbols:     main.sym
+    List:        main.lst
+    Debug/COFF:  main.cof
+    Project:     main.ccspjt
+    Call Tree:   main.tre
+    Statistics:  main.STA

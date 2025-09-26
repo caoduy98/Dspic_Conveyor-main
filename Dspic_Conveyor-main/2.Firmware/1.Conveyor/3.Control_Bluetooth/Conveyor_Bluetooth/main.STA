@@ -1,0 +1,111 @@
+
+ROM used:   4936/88064 (6%)
+            4936/88064 (6%) including unused fragments
+
+            1.6 Average locations per line
+            10.6 Average locations per statement
+
+RAM used:   473/16384 (3%) at main() level
+            504/16384 (3%) worst case
+
+Stack used: 60 worst case (22 in main + 38 for interrupts)
+Stack size: 128
+
+Lines Stmts  %   Files
+----- ----- ---  -----
+  120    45  10  main.c
+   54     0   0  main.h
+  965     0   0  C:\Program Files (x86)\PICC\Devices\33FJ128MC706.h
+  473   199  43  system.c
+  423     0   0  C:\Program Files (x86)\PICC\Drivers\string.h
+   32     0   0  C:\Program Files (x86)\PICC\Drivers\stddef.h
+   28     0   0  C:\Program Files (x86)\PICC\Drivers\ctype.h
+   92    36   8  system.h
+  163     0   0  C:\Program Files (x86)\PICC\Drivers\stdint.h
+   34     0   0  C:\Program Files (x86)\PICC\Drivers\stdbool.h
+   37     0   0  C:\Program Files (x86)\PICC\Drivers\stdio.h
+   90    40   9  analog.c
+   17     0   0  analog.h
+   91    38   8  digital.c
+   72     0   0  digital.h
+  144    64  14  lcd_4bit.c
+   13     0   0  lcd_4bit.h
+  175    43   9  hc05.c
+    6     0   0  hc05.h
+----- -----
+ 3029   465 Total
+
+Page ROM  %  RAM    Vol Diff  Functions:
+---- --- --- ---    --- ----  ----------
+0     16   0    2             @delay_ms1
+0     38   0    1             @PUTCHAR_4_
+0     40   0    0             @GETCH_4_
+0     50   1    8    206  3.2  target_init
+0     30   0    0    134  2.2  ANALOG_Init
+0      2   0    0      5  1.0  ANALOG_UpdateInputValue
+0    240   2    6   1343  6.8  ANALOG_UpdateOutputValue
+0    142   1    5    442  7.5  DIGITAL_UpdateInputState
+0     96   1    5    313  6.3  DIGITAL_UpdateOutputState
+0     38   0    6     85  3.6  DIGITAL_GetInputState
+0     92   1    7    210  5.8  DIGITAL_SetOutputState
+0     62   1    0    274  1.9  DIGITAL_Init
+0     92   1    0    270  1.4  LCD_Init
+0     70   1    3    391  4.2  LCD_Gotoxy
+0     14   0    0     37  1.1  LCD_Clear
+0     94   1    3    302  4.2  LCD_Process
+0     22   0    1     59  1.2  lcd_putchar
+0     22   0    0     72  1.2  lcd_enable
+0     98   1    4    231  2.8  lcd_send_4bit_data
+0     40   0    4    110  0.6  lcd_send_command
+0    242   2    0    800  2.9  SYSTEM_Init
+0     30   0    0             @const1096
+0     30   0    0             @const1097
+0     30   0    0             @const1098
+0     30   0    0             @const1099
+0     24   0    2    112  3.0  SYSTEM_Process10ms
+0    410   4    5   1769  6.9  system_control_auto
+0    730   7    3   2169  5.4  SYSTEM_Process100ms
+0     30   0    0             @const1114
+0     14   0    1             @SPRINTF
+0     30   0    0             @const1118
+0     28   0    0             @const1119
+0    262   3    0             @PRINTFD16_1116
+0     28   0    0             @const1123
+0     30   0    0             @const1124
+0    182   2    0    940  3.4  SYSTEM_Process500ms
+0      2   0    0     11  0.1  SYSTEM_Process1000ms
+0     36   0    4    105  3.4  HC05_GetChar
+0     12   0    0     59  1.8  HC05_ClearRxBuffer
+0     24   0    0     67  1.2  HC05_Init
+0    174   2    4    643  6.6  HC05_Process
+0     38   0    6    141  4.4  HC05_SendData
+0     32   0    0      5  1.0  timer2_isr
+0     46   0    0     62  1.7  timer3_isr
+0     32   0    0      5  1.0  rda_isr
+0     32   0    0      5  1.0  ic7_isr
+0     32   0    0      5  1.0  ic8_isr
+0     32   0    0      6  0.5  rda2_isr
+0    504   5    0   1194  4.4  MAIN
+ Inline         0             @cinit1
+
+Program metrics:
+    Functions               35
+    Statements              465
+    Comments                439
+    Volume (V)              21710
+    Difficulty (D)          104.5
+    Effort to implement (E) 2268807
+    Time to implement (T)   35 hours, 1 minutes
+    Est Delivered Bugs (B)  6
+    Cyclomatic Complexity   62
+    Maintainability (MI)    60
+
+ Segment     Used  Free
+-----------  ----  ----
+00000-00002     4  0  
+00004-001FE   508  0  
+00200-0FFFE  4424  60600  
+10000-157FE     0  22528  
+
+
+

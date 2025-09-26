@@ -1,0 +1,68 @@
+
+ROM used:   1692/88064 (2%)
+            1692/88064 (2%) including unused fragments
+
+            0.8 Average locations per line
+            6.5 Average locations per statement
+
+RAM used:   301/16384 (2%) at main() level
+            336/16384 (2%) worst case
+
+Stack size: 128
+
+Lines Stmts  %   Files
+----- ----- ---  -----
+  103    44  17  main.c
+   40     0   0  main.h
+  960     0   0  C:\Program Files (x86)\PICC\Devices\33FJ128MC706.h
+  163     0   0  C:\Program Files (x86)\PICC\Drivers\stdint.h
+   34     0   0  C:\Program Files (x86)\PICC\Drivers\stdbool.h
+  126    38  15  hc05.c
+   26     0   0  hc05.h
+  423   125  48  C:\Program Files (x86)\PICC\Drivers\string.h
+   32     0   0  C:\Program Files (x86)\PICC\Drivers\stddef.h
+   28     0   0  C:\Program Files (x86)\PICC\Drivers\ctype.h
+  127    55  21  lcd_4bit.c
+----- -----
+ 2062   262 Total
+
+Page ROM  %  RAM   Vol Diff  Functions:
+---- --- --- ---   --- ----  ----------
+0     38   1    0             @GETCH_1_
+0     32   1    4    85  3.3  HC05_GetChar
+0     14   0    1             @SPRINTF
+0     22   1    0    72  1.2  lcd_enable
+0     98   3    4   226  2.8  lcd_send_4bit_data
+0     40   1    4    84  1.7  lcd_send_command
+0     92   3    0   270  1.4  lcd_init
+0     70   2    3   391  4.2  lcd_gotoxy
+0     22   1    2    65  1.2  lcd_putchar
+0     30   1    4    69  2.3  lcd_puts
+0     50   1    0    38  1.6  timer3_isr
+0    364  11    0  1072  5.3  MAIN
+0     22   1    0             @const1002
+0     24   1    0             @const1003
+0    262   8    0             @PRINTFD16_957
+ Inline         0             @cinit1
+
+Program metrics:
+    Functions               10
+    Statements              262
+    Comments                354
+    Volume (V)              3636
+    Difficulty (D)          25.3
+    Effort to implement (E) 91856
+    Time to implement (T)   1 hours, 25 minutes
+    Est Delivered Bugs (B)  1
+    Cyclomatic Complexity   11
+    Maintainability (MI)    97
+
+ Segment     Used  Free
+-----------  ----  ----
+00000-00002     4  0  
+00004-001FE   508  0  
+00200-0FFFE  1180  63844  
+10000-157FE     0  22528  
+
+
+

@@ -1,0 +1,288 @@
+ÀÄ2
+   ÃÄMAIN  0/508  Ram=0
+   ³  ÃÄ@cinit1  (Inline)  Ram=0
+   ³  ÃÄSYSTEM_Init  0/242  Ram=0
+   ³  ³  ÃÄANALOG_Init  0/30  Ram=0
+   ³  ³  ÃÄDIGITAL_Init  0/62  Ram=0
+   ³  ³  ³  ÃÄDIGITAL_UpdateInputState  0/142  Ram=5
+   ³  ³  ³  ÀÄDIGITAL_UpdateOutputState  0/96  Ram=5
+   ³  ³  ÃÄtarget_init  0/50  Ram=8
+   ³  ³  ÃÄtarget_init  0/50  Ram=8
+   ³  ³  ÃÄtarget_init  0/50  Ram=8
+   ³  ³  ÃÄLCD_Init  0/92  Ram=0
+   ³  ³  ³  ÃÄlcd_send_4bit_data  0/98  Ram=4
+   ³  ³  ³  ÃÄlcd_enable  0/22  Ram=0
+   ³  ³  ³  ÃÄlcd_enable  0/22  Ram=0
+   ³  ³  ³  ÃÄlcd_enable  0/22  Ram=0
+   ³  ³  ³  ÃÄlcd_send_4bit_data  0/98  Ram=4
+   ³  ³  ³  ÃÄlcd_enable  0/22  Ram=0
+   ³  ³  ³  ÃÄlcd_send_command  0/40  Ram=4
+   ³  ³  ³  ³  ÃÄlcd_send_4bit_data  0/98  Ram=4
+   ³  ³  ³  ³  ÃÄlcd_enable  0/22  Ram=0
+   ³  ³  ³  ³  ÃÄlcd_send_4bit_data  0/98  Ram=4
+   ³  ³  ³  ³  ÀÄlcd_enable  0/22  Ram=0
+   ³  ³  ³  ÃÄlcd_send_command  0/40  Ram=4
+   ³  ³  ³  ³  ÀÄ*
+   ³  ³  ³  ÃÄlcd_send_command  0/40  Ram=4
+   ³  ³  ³  ³  ÀÄ*
+   ³  ³  ³  ÃÄlcd_send_command  0/40  Ram=4
+   ³  ³  ³  ³  ÀÄ*
+   ³  ³  ³  ÀÄlcd_send_command  0/40  Ram=4
+   ³  ³  ³     ÀÄ*
+   ³  ³  ÃÄLCD_Clear  0/14  Ram=0
+   ³  ³  ³  ÀÄlcd_send_command  0/40  Ram=4
+   ³  ³  ³     ÀÄ*
+   ³  ³  ÃÄ@const1089  0/30  Ram=0
+   ³  ³  ÃÄ@const1090  0/30  Ram=0
+   ³  ³  ÃÄLCD_Process  0/94  Ram=3
+   ³  ³  ³  ÃÄLCD_Gotoxy  0/70  Ram=3
+   ³  ³  ³  ³  ÀÄlcd_send_command  0/40  Ram=4
+   ³  ³  ³  ³     ÀÄ*
+   ³  ³  ³  ÃÄlcd_putchar  0/22  Ram=1
+   ³  ³  ³  ³  ÀÄlcd_send_command  0/40  Ram=4
+   ³  ³  ³  ³     ÀÄ*
+   ³  ³  ³  ÃÄLCD_Gotoxy  0/70  Ram=3
+   ³  ³  ³  ³  ÀÄ*
+   ³  ³  ³  ÀÄlcd_putchar  0/22  Ram=1
+   ³  ³  ³     ÀÄ*
+   ³  ³  ÃÄ@delay_ms1  0/16  Ram=2
+   ³  ³  ÃÄ@const1091  0/30  Ram=0
+   ³  ³  ÃÄ@const1092  0/30  Ram=0
+   ³  ³  ÃÄLCD_Process  0/94  Ram=3
+   ³  ³  ³  ÀÄ*
+   ³  ³  ÃÄ@delay_ms1  0/16  Ram=2
+   ³  ³  ÃÄDIGITAL_SetOutputState  0/92  Ram=7
+   ³  ³  ÃÄDIGITAL_SetOutputState  0/92  Ram=7
+   ³  ³  ÃÄDIGITAL_SetOutputState  0/92  Ram=7
+   ³  ³  ÃÄDIGITAL_SetOutputState  0/92  Ram=7
+   ³  ³  ÃÄDIGITAL_UpdateOutputState  0/96  Ram=5
+   ³  ³  ÃÄDIGITAL_GetInputState  0/38  Ram=6
+   ³  ³  ÀÄDIGITAL_GetInputState  0/38  Ram=6
+   ³  ÃÄ@delay_ms1  0/16  Ram=2
+   ³  ÃÄMRF24J40ME_Init  0/440  Ram=3
+   ³  ³  ÃÄHAL_Delay  0/8  Ram=2
+   ³  ³  ³  ÀÄ@delay_ms1  0/16  Ram=2
+   ³  ³  ÃÄHAL_Delay  0/8  Ram=2
+   ³  ³  ³  ÀÄ*
+   ³  ³  ÃÄspi_write_short_address  0/30  Ram=2
+   ³  ³  ³  ÃÄwrite_spi_data  0/86  Ram=4
+   ³  ³  ³  ÀÄwrite_spi_data  0/86  Ram=4
+   ³  ³  ÃÄspi_write_short_address  0/30  Ram=2
+   ³  ³  ³  ÀÄ*
+   ³  ³  ÃÄspi_write_short_address  0/30  Ram=2
+   ³  ³  ³  ÀÄ*
+   ³  ³  ÃÄmrf_address_rf  0/270  Ram=17
+   ³  ³  ³  ÃÄspi_write_short_address  0/30  Ram=2
+   ³  ³  ³  ³  ÀÄ*
+   ³  ³  ³  ÃÄspi_write_short_address  0/30  Ram=2
+   ³  ³  ³  ³  ÀÄ*
+   ³  ³  ³  ÃÄspi_write_short_address  0/30  Ram=2
+   ³  ³  ³  ³  ÀÄ*
+   ³  ³  ³  ÃÄspi_write_short_address  0/30  Ram=2
+   ³  ³  ³  ³  ÀÄ*
+   ³  ³  ³  ÃÄspi_write_short_address  0/30  Ram=2
+   ³  ³  ³  ³  ÀÄ*
+   ³  ³  ³  ÃÄspi_write_short_address  0/30  Ram=2
+   ³  ³  ³  ³  ÀÄ*
+   ³  ³  ³  ÃÄspi_write_short_address  0/30  Ram=2
+   ³  ³  ³  ³  ÀÄ*
+   ³  ³  ³  ÃÄspi_write_short_address  0/30  Ram=2
+   ³  ³  ³  ³  ÀÄ*
+   ³  ³  ³  ÃÄspi_write_short_address  0/30  Ram=2
+   ³  ³  ³  ³  ÀÄ*
+   ³  ³  ³  ÃÄspi_write_short_address  0/30  Ram=2
+   ³  ³  ³  ³  ÀÄ*
+   ³  ³  ³  ÃÄspi_write_short_address  0/30  Ram=2
+   ³  ³  ³  ³  ÀÄ*
+   ³  ³  ³  ÀÄspi_write_short_address  0/30  Ram=2
+   ³  ³  ³     ÀÄ*
+   ³  ³  ÃÄspi_write_long_address  0/72  Ram=6
+   ³  ³  ³  ÃÄdelay_loop_us  0/8  Ram=4
+   ³  ³  ³  ³  ÀÄ@delay_us1  0/18  Ram=2
+   ³  ³  ³  ÃÄwrite_spi_data  0/86  Ram=4
+   ³  ³  ³  ÃÄwrite_spi_data  0/86  Ram=4
+   ³  ³  ³  ÀÄwrite_spi_data  0/86  Ram=4
+   ³  ³  ÃÄspi_write_long_address  0/72  Ram=6
+   ³  ³  ³  ÀÄ*
+   ³  ³  ÃÄspi_write_long_address  0/72  Ram=6
+   ³  ³  ³  ÀÄ*
+   ³  ³  ÃÄspi_write_long_address  0/72  Ram=6
+   ³  ³  ³  ÀÄ*
+   ³  ³  ÃÄspi_write_long_address  0/72  Ram=6
+   ³  ³  ³  ÀÄ*
+   ³  ³  ÃÄspi_write_long_address  0/72  Ram=6
+   ³  ³  ³  ÀÄ*
+   ³  ³  ÃÄspi_write_long_address  0/72  Ram=6
+   ³  ³  ³  ÀÄ*
+   ³  ³  ÃÄspi_write_long_address  0/72  Ram=6
+   ³  ³  ³  ÀÄ*
+   ³  ³  ÃÄspi_write_short_address  0/30  Ram=2
+   ³  ³  ³  ÀÄ*
+   ³  ³  ÃÄspi_write_short_address  0/30  Ram=2
+   ³  ³  ³  ÀÄ*
+   ³  ³  ÃÄspi_write_short_address  0/30  Ram=2
+   ³  ³  ³  ÀÄ*
+   ³  ³  ÃÄspi_write_short_address  0/30  Ram=2
+   ³  ³  ³  ÀÄ*
+   ³  ³  ÃÄspi_write_short_address  0/30  Ram=2
+   ³  ³  ³  ÀÄ*
+   ³  ³  ÃÄspi_write_long_address  0/72  Ram=6
+   ³  ³  ³  ÀÄ*
+   ³  ³  ÃÄspi_write_short_address  0/30  Ram=2
+   ³  ³  ³  ÀÄ*
+   ³  ³  ÃÄspi_write_short_address  0/30  Ram=2
+   ³  ³  ³  ÀÄ*
+   ³  ³  ÃÄspi_read_long_address  0/84  Ram=6
+   ³  ³  ³  ÃÄdelay_loop_us  0/8  Ram=4
+   ³  ³  ³  ³  ÀÄ*
+   ³  ³  ³  ÃÄwrite_spi_data  0/86  Ram=4
+   ³  ³  ³  ÃÄwrite_spi_data  0/86  Ram=4
+   ³  ³  ³  ÃÄread_spi_data  0/90  Ram=4
+   ³  ³  ³  ÀÄdelay_loop_us  0/8  Ram=4
+   ³  ³  ³     ÀÄ*
+   ³  ³  ÃÄHAL_Delay  0/8  Ram=2
+   ³  ³  ³  ÀÄ*
+   ³  ³  ÃÄspi_write_short_address  0/30  Ram=2
+   ³  ³  ³  ÀÄ*
+   ³  ³  ÃÄspi_write_long_address  0/72  Ram=6
+   ³  ³  ³  ÀÄ*
+   ³  ³  ÃÄspi_write_long_address  0/72  Ram=6
+   ³  ³  ³  ÀÄ*
+   ³  ³  ÃÄmrf_set_channel  0/64  Ram=4
+   ³  ³  ³  ÃÄspi_write_long_address  0/72  Ram=6
+   ³  ³  ³  ³  ÀÄ*
+   ³  ³  ³  ÃÄspi_write_short_address  0/30  Ram=2
+   ³  ³  ³  ³  ÀÄ*
+   ³  ³  ³  ÀÄspi_write_short_address  0/30  Ram=2
+   ³  ³  ³     ÀÄ*
+   ³  ³  ÃÄspi_write_short_address  0/30  Ram=2
+   ³  ³  ³  ÀÄ*
+   ³  ³  ÃÄspi_write_short_address  0/30  Ram=2
+   ³  ³  ³  ÀÄ*
+   ³  ³  ÀÄHAL_Delay  0/8  Ram=2
+   ³  ³     ÀÄ*
+   ³  ÃÄMRF24J40ME_Process  0/310  Ram=5
+   ³  ³  ÃÄspi_write_short_address  0/30  Ram=2
+   ³  ³  ³  ÀÄ*
+   ³  ³  ÃÄspi_read_long_address  0/84  Ram=6
+   ³  ³  ³  ÀÄ*
+   ³  ³  ÃÄspi_read_long_address  0/84  Ram=6
+   ³  ³  ³  ÀÄ*
+   ³  ³  ÃÄspi_read_long_address  0/84  Ram=6
+   ³  ³  ³  ÀÄ*
+   ³  ³  ÃÄspi_read_long_address  0/84  Ram=6
+   ³  ³  ³  ÀÄ*
+   ³  ³  ÃÄspi_read_long_address  0/84  Ram=6
+   ³  ³  ³  ÀÄ*
+   ³  ³  ÃÄspi_read_long_address  0/84  Ram=6
+   ³  ³  ³  ÀÄ*
+   ³  ³  ÃÄspi_write_short_address  0/30  Ram=2
+   ³  ³  ³  ÀÄ*
+   ³  ³  ÃÄspi_write_short_address  0/30  Ram=2
+   ³  ³  ³  ÀÄ*
+   ³  ³  ÀÄspi_read_short_address  0/42  Ram=2
+   ³  ³     ÃÄdelay_loop_us  0/8  Ram=4
+   ³  ³     ³  ÀÄ*
+   ³  ³     ÃÄwrite_spi_data  0/86  Ram=4
+   ³  ³     ÀÄread_spi_data  0/90  Ram=4
+   ³  ÃÄSYSTEM_Process10ms  0/24  Ram=2
+   ³  ³  ÃÄDIGITAL_UpdateInputState  0/142  Ram=5
+   ³  ³  ÀÄANALOG_UpdateInputValue  0/2  Ram=0
+   ³  ÃÄSYSTEM_Process100ms  0/730  Ram=3
+   ³  ³  ÃÄDIGITAL_GetInputState  0/38  Ram=6
+   ³  ³  ÃÄDIGITAL_GetInputState  0/38  Ram=6
+   ³  ³  ÃÄDIGITAL_GetInputState  0/38  Ram=6
+   ³  ³  ÃÄDIGITAL_GetInputState  0/38  Ram=6
+   ³  ³  ÃÄDIGITAL_GetInputState  0/38  Ram=6
+   ³  ³  ÃÄDIGITAL_GetInputState  0/38  Ram=6
+   ³  ³  ÃÄDIGITAL_GetInputState  0/38  Ram=6
+   ³  ³  ÃÄDIGITAL_GetInputState  0/38  Ram=6
+   ³  ³  ÃÄsystem_control_auto  0/410  Ram=5
+   ³  ³  ³  ÃÄDIGITAL_SetOutputState  0/92  Ram=7
+   ³  ³  ³  ÃÄDIGITAL_UpdateOutputState  0/96  Ram=5
+   ³  ³  ³  ÃÄDIGITAL_SetOutputState  0/92  Ram=7
+   ³  ³  ³  ÃÄDIGITAL_UpdateOutputState  0/96  Ram=5
+   ³  ³  ³  ÃÄDIGITAL_SetOutputState  0/92  Ram=7
+   ³  ³  ³  ÃÄDIGITAL_SetOutputState  0/92  Ram=7
+   ³  ³  ³  ÃÄDIGITAL_UpdateOutputState  0/96  Ram=5
+   ³  ³  ³  ÃÄDIGITAL_SetOutputState  0/92  Ram=7
+   ³  ³  ³  ÃÄDIGITAL_SetOutputState  0/92  Ram=7
+   ³  ³  ³  ÀÄDIGITAL_UpdateOutputState  0/96  Ram=5
+   ³  ³  ÃÄ@const1107  0/30  Ram=0
+   ³  ³  ÃÄ@SPRINTF  0/14  Ram=1
+   ³  ³  ÃÄ@const1111  0/30  Ram=0
+   ³  ³  ÃÄ@SPRINTF  0/14  Ram=1
+   ³  ³  ÃÄLCD_Process  0/94  Ram=3
+   ³  ³  ³  ÀÄ*
+   ³  ³  ÃÄ@const1112  0/28  Ram=0
+   ³  ³  ÃÄ@SPRINTF  0/14  Ram=1
+   ³  ³  ÃÄ@PRINTFD16_1109  0/262  Ram=0
+   ³  ³  ³  ÃÄ@SPRINTF  0/14  Ram=1
+   ³  ³  ³  ÃÄ@SPRINTF  0/14  Ram=1
+   ³  ³  ³  ÃÄ@SPRINTF  0/14  Ram=1
+   ³  ³  ³  ÃÄ@SPRINTF  0/14  Ram=1
+   ³  ³  ³  ÃÄ@SPRINTF  0/14  Ram=1
+   ³  ³  ³  ÀÄ@SPRINTF  0/14  Ram=1
+   ³  ³  ÃÄ@const1116  0/28  Ram=0
+   ³  ³  ÃÄ@SPRINTF  0/14  Ram=1
+   ³  ³  ÃÄ@PRINTFD16_1109  0/262  Ram=0
+   ³  ³  ³  ÀÄ*
+   ³  ³  ÃÄ@const1117  0/30  Ram=0
+   ³  ³  ÃÄ@SPRINTF  0/14  Ram=1
+   ³  ³  ÃÄ@PRINTFD16_1109  0/262  Ram=0
+   ³  ³  ³  ÀÄ*
+   ³  ³  ÃÄ@const1117  0/30  Ram=0
+   ³  ³  ÃÄ@SPRINTF  0/14  Ram=1
+   ³  ³  ÃÄ@PRINTFD16_1109  0/262  Ram=0
+   ³  ³  ³  ÀÄ*
+   ³  ³  ÃÄLCD_Process  0/94  Ram=3
+   ³  ³  ³  ÀÄ*
+   ³  ³  ÃÄDIGITAL_GetInputState  0/38  Ram=6
+   ³  ³  ÃÄ@const1107  0/30  Ram=0
+   ³  ³  ÃÄ@SPRINTF  0/14  Ram=1
+   ³  ³  ÃÄ@const1111  0/30  Ram=0
+   ³  ³  ÃÄ@SPRINTF  0/14  Ram=1
+   ³  ³  ÃÄLCD_Process  0/94  Ram=3
+   ³  ³  ³  ÀÄ*
+   ³  ³  ÃÄ@const1112  0/28  Ram=0
+   ³  ³  ÃÄ@SPRINTF  0/14  Ram=1
+   ³  ³  ÃÄ@PRINTFD16_1109  0/262  Ram=0
+   ³  ³  ³  ÀÄ*
+   ³  ³  ÃÄ@const1116  0/28  Ram=0
+   ³  ³  ÃÄ@SPRINTF  0/14  Ram=1
+   ³  ³  ÃÄ@PRINTFD16_1109  0/262  Ram=0
+   ³  ³  ³  ÀÄ*
+   ³  ³  ÃÄ@const1117  0/30  Ram=0
+   ³  ³  ÃÄ@SPRINTF  0/14  Ram=1
+   ³  ³  ÃÄ@PRINTFD16_1109  0/262  Ram=0
+   ³  ³  ³  ÀÄ*
+   ³  ³  ÃÄ@const1117  0/30  Ram=0
+   ³  ³  ÃÄ@SPRINTF  0/14  Ram=1
+   ³  ³  ÃÄ@PRINTFD16_1109  0/262  Ram=0
+   ³  ³  ³  ÀÄ*
+   ³  ³  ÀÄLCD_Process  0/94  Ram=3
+   ³  ³     ÀÄ*
+   ³  ÃÄSYSTEM_Process500ms  0/182  Ram=0
+   ³  ³  ÃÄDIGITAL_GetInputState  0/38  Ram=6
+   ³  ³  ÃÄDIGITAL_SetOutputState  0/92  Ram=7
+   ³  ³  ÃÄDIGITAL_SetOutputState  0/92  Ram=7
+   ³  ³  ÃÄDIGITAL_SetOutputState  0/92  Ram=7
+   ³  ³  ÃÄDIGITAL_GetInputState  0/38  Ram=6
+   ³  ³  ÃÄDIGITAL_SetOutputState  0/92  Ram=7
+   ³  ³  ÃÄDIGITAL_SetOutputState  0/92  Ram=7
+   ³  ³  ÃÄDIGITAL_SetOutputState  0/92  Ram=7
+   ³  ³  ÃÄDIGITAL_GetInputState  0/38  Ram=6
+   ³  ³  ÃÄDIGITAL_SetOutputState  0/92  Ram=7
+   ³  ³  ÃÄDIGITAL_SetOutputState  0/92  Ram=7
+   ³  ³  ÃÄDIGITAL_SetOutputState  0/92  Ram=7
+   ³  ³  ÃÄDIGITAL_UpdateOutputState  0/96  Ram=5
+   ³  ³  ÀÄANALOG_UpdateOutputValue  0/240  Ram=6
+   ³  ÀÄSYSTEM_Process1000ms  0/2  Ram=0
+   ÃÄtimer2_isr  0/32  Ram=0
+   ÃÄtimer3_isr  0/46  Ram=0
+   ÃÄrda_isr  0/32  Ram=0
+   ÃÄic7_isr  0/32  Ram=0
+   ÃÄic8_isr  0/32  Ram=0
+   ÃÄrda2_isr  0/32  Ram=0
+   ÀÄext2_isr  0/40  Ram=0
+      ÀÄMRF24J40ME_InterruptHandle  0/6  Ram=0
